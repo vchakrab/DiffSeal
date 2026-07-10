@@ -1,9 +1,5 @@
-**The main paper (12 pages + references) is available at:**
-**The appendix is available at:**
-**`DiffDel/DiffDel-Final.pdf`**
-
-The baseline `min.py` used in this project is available at [click here] (https://www.vldb.org/pvldb/vol18/p3435-chakraborty.pdf). 
-The codebase for the same project is available at [click here] (https://github.com/HPI-Information-Systems/P2E2-Erasure). 
+**The main paper (12 pages + references) is available at: `DiffDel/DiffDel-Final.pdf`**
+**The appendix is available at: `DiffDel/DiffDel-Appendix.pdf`**
 
 # Figures and Plots Used in the Paper are Available in the Repository Folders Listed Below:
 - **`data/release_data/`** — raw experiment results used in the paper
