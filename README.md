@@ -1,5 +1,6 @@
-**The main paper (12 pages + references) is available at: `DiffDel/DiffDel-Final.pdf`**
-**The appendix is available at: `DiffDel/DiffDel-Appendix.pdf`**
+**The main paper (12 pages + references) is available at: `DiffDel/DiffDel-Final.pdf`.**
+
+**The appendix is available at: `DiffDel/DiffDel-Appendix.pdf`.**
 
 # Figures and Plots Used in the Paper are Available in the Repository Folders Listed Below:
 - **`data/release_data/`** — raw experiment results used in the paper
