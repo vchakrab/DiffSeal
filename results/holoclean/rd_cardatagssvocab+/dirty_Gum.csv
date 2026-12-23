@@ -1,0 +1,2001 @@
+year,gender,nativeborn,agegroup,educgroup,vocab,age,educ
+,female,,60+,,,,
+1978,,yes,60+,12 yrs,6,70,12
+,female,,30-39,,,,
+,female,,60+,,,,
+,male,,60+,,,,
+,female,,30-39,,,,
+,male,,,,,,
+1978,,yes,18-29,12 yrs,7,26,12
+,female,,,,,,
+1978,,yes,40-49,<12 yrs,6,41,9
+,female,,,,,,
+1978,,yes,30-39,13-15 yrs,6,33,14
+,female,yes,,,,,
+,male,yes,,,,,
+,male,,30-39,,,,
+,female,,18-29,,,,
+,male,yes,,,,,
+1978,,yes,60+,<12 yrs,7,62,8
+,male,yes,,,,,
+,female,yes,,,,,
+1978,,yes,60+,12 yrs,8,67,12
+1978,,yes,60+,<12 yrs,6,64,8
+,male,,40-49,,,,
+,female,yes,,,,,
+1982,,yes,50-59,<12 yrs,7,57,8
+,male,yes,,,,,
+,female,,,,,,
+,female,yes,,,,,
+1982,female,yes,,,,,
+,female,yes,,,,,
+1982,male,yes,,,,,
+,female,,,,,,
+,male,,18-29,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,,,,,,
+,male,yes,,,,,
+,female,,18-29,,,,
+,female,,50-59,,,,
+,female,no,,,,,
+1982,,yes,18-29,16 yrs,8,24,16
+,female,yes,,,,,
+,female,,,,,,
+,male,yes,,,,,
+1982,,yes,60+,13-15 yrs,10,68,13
+,male,yes,,,,,
+1982,female,yes,,,,,
+1982,female,yes,,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,,,,,,
+,female,yes,,,,,
+1984,male,no,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,,40-49,,,,
+,male,,,,,,
+1984,,yes,,12 yrs,,,12
+1984,female,yes,,,,,
+1984,male,yes,,,,,
+1984,female,yes,,,,,
+1984,,yes,18-29,13-15 yrs,5,25,14
+1984,,yes,40-49,<12 yrs,3,44,7
+1984,female,yes,,,,,
+1984,,yes,60+,13-15 yrs,9,60,14
+1984,female,yes,,,,,
+,female,,40-49,,,,
+,male,,30-39,,,,
+1984,,yes,30-39,12 yrs,4,35,12
+,male,,50-59,,,,
+,female,,18-29,,,,
+,female,yes,,,,,
+1984,male,yes,,,,,
+1984,female,yes,,,,,
+,female,yes,,,,,
+1984,,yes,60+,<12 yrs,5,77,8
+1984,,yes,30-39,12 yrs,6,31,12
+,female,yes,,,,,
+1987,male,yes,,,,,
+,female,,18-29,,,,
+,male,yes,,,,,
+,female,,40-49,,,,
+1987,female,no,,,,,
+1987,female,yes,,,,,
+1987,female,yes,,,,,
+1987,male,yes,,,,,
+,female,yes,,,,,
+,female,,60+,,,,
+,female,yes,,,,,
+1987,,yes,40-49,12 yrs,6,48,12
+,male,yes,,,,,
+,male,,,,,,
+,male,yes,,,,,
+1987,,yes,50-59,13-15 yrs,5,50,14
+,male,,,,,,
+,female,,30-39,,,,
+,male,,60+,,,,
+,male,yes,,,,,
+,male,,18-29,,,,
+,female,yes,,,,,
+,female,,,,,,
+,male,no,,,,,
+,male,yes,,,,,
+,female,,18-29,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,no,,,,,
+,female,,,,,,
+,female,,,,,,
+,female,no,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+1987,male,yes,,,,,
+1988,,yes,40-49,16 yrs,6,48,16
+1988,,yes,18-29,16 yrs,5,27,16
+,female,,,,,,
+1988,female,yes,,,,,
+,female,yes,,,,,
+,female,no,,,,,
+,male,yes,,,,,
+1988,,yes,60+,12 yrs,6,69,12
+,female,,60+,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+1988,female,yes,,,,,
+,female,yes,,,,,
+1988,,yes,40-49,16 yrs,5,41,16
+,female,,30-39,,,,
+,female,,50-59,,,,
+,male,yes,,,,,
+,male,,40-49,,,,
+,female,,18-29,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,,40-49,,,,
+,male,yes,,,,,
+1989,female,yes,,,,,
+,female,yes,,,,,
+1989,,yes,18-29,12 yrs,5,29,12
+1989,male,no,,,,,
+,male,yes,,,,,
+,male,,,,,,
+,female,yes,,,,,
+1989,female,yes,,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+,female,no,,,,,
+1989,male,yes,,,,,
+,male,yes,,,,,
+,male,,30-39,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+,female,,,,,,
+1990,,yes,18-29,12 yrs,3,24,12
+1990,female,yes,,,,,
+,female,yes,,,,,
+1990,,yes,18-29,12 yrs,5,21,12
+1990,,yes,50-59,>16 yrs,10,51,20
+1990,,yes,60+,12 yrs,10,70,12
+1991,female,yes,,,,,
+,female,yes,,,,,
+,female,,,,,,
+,female,,,,,,
+,female,,30-39,,,,
+,female,,30-39,,,,
+,female,,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+1991,male,yes,,,,,
+1991,,yes,18-29,<12 yrs,5,26,10
+,female,,,,,,
+1991,male,yes,,,,,
+,male,,,,,,
+,female,,60+,,,,
+1991,,yes,50-59,13-15 yrs,6,52,13
+,male,yes,,,,,
+,male,yes,,,,,
+1993,,yes,18-29,12 yrs,7,24,12
+,female,yes,,,,,
+,male,,60+,,,,
+1993,,yes,40-49,<12 yrs,6,47,6
+,female,yes,,,,,
+1993,,yes,30-39,12 yrs,6,30,12
+,male,,30-39,,,,
+1993,,yes,18-29,12 yrs,5,22,12
+,male,,,,,,
+,female,,18-29,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,,,,,,
+,male,,50-59,,,,
+1994,,yes,40-49,12 yrs,5,41,12
+,male,,,,,,
+,male,,,,,,
+,female,yes,,,,,
+1994,female,no,,,,,
+,female,,30-39,,,,
+1994,,yes,18-29,16 yrs,6,23,16
+,female,,18-29,,,,
+1994,,no,30-39,13-15 yrs,3,30,14
+1994,,yes,18-29,12 yrs,5,25,12
+,female,,,,,,
+1994,male,yes,,,,,
+,male,yes,,,,,
+,female,,,,,,
+1994,,yes,30-39,12 yrs,5,30,12
+,male,yes,,,,,
+,female,,60+,,,,
+,female,,18-29,,,,
+,female,,,,,,
+1994,male,yes,,,,,
+,male,yes,,,,,
+,male,,,,,,
+,female,yes,,,,,
+1994,female,yes,,,,,
+,female,,60+,,,,
+,female,,30-39,,,,
+1994,,yes,50-59,<12 yrs,6,59,8
+1994,female,no,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,,18-29,,,,
+,female,yes,,,,,
+,female,,,,,,
+1994,,yes,30-39,12 yrs,,32,12
+1994,,yes,40-49,13-15 yrs,7,41,14
+,male,yes,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,,,,,,
+,male,,30-39,,,,
+,female,yes,,,,,
+1996,,yes,40-49,13-15 yrs,7,49,14
+1996,,yes,30-39,13-15 yrs,5,34,13
+,male,,60+,,,,
+,female,,,,,,
+,male,,60+,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,,18-29,,,,
+,male,,,,,,
+1996,male,yes,,,,,
+1996,,yes,30-39,16 yrs,8,32,16
+1996,female,yes,,,,,
+,male,yes,,,,,
+1996,,yes,30-39,<12 yrs,1,32,7
+,female,yes,,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+,male,,,,,,
+1996,,yes,18-29,12 yrs,3,19,12
+,male,,,,,,
+,male,yes,,,,,
+,female,,,,,,
+,female,,60+,,,,
+,female,yes,,,,,
+,female,,,,,,
+1998,,yes,60+,12 yrs,2,80,12
+,female,,,,,,
+,female,,,,,,
+,female,yes,,,,,
+1998,,yes,40-49,16 yrs,7,41,16
+,female,,40-49,,,,
+,male,yes,,,,,
+1998,,yes,18-29,13-15 yrs,5,26,14
+,male,,,,,,
+,male,,,,,,
+,female,,30-39,,,,
+1998,female,yes,,,,,
+1998,male,yes,,,,,
+1998,female,yes,,,,,
+,female,,50-59,,,,
+,male,,,,,,
+1998,,yes,60+,12 yrs,6,73,12
+,male,yes,,,,,
+,male,yes,,,,,
+,male,,,,,,
+,female,,60+,,,,
+2000,,yes,60+,13-15 yrs,6,60,13
+2000,,yes,40-49,13-15 yrs,4,42,13
+,female,yes,,,,,
+2000,,no,30-39,12 yrs,3,31,12
+,female,yes,,,,,
+,female,,18-29,,,,
+2000,,yes,30-39,16 yrs,10,39,16
+,female,yes,,,,,
+,female,,,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+2000,,yes,60+,>16 yrs,10,66,17
+,male,,,,,,
+2000,female,no,,,,,
+,female,,60+,,,,
+,female,yes,,,,,
+2000,,yes,18-29,>16 yrs,7,29,18
+,male,,,,,,
+,female,,40-49,,,,
+,male,yes,,,,,
+,male,,,,,,
+,male,yes,,,,,
+,female,,,,,,
+,female,,,,,,
+2004,,yes,18-29,16 yrs,5,28,16
+,female,,30-39,,,,
+,male,,50-59,,,,
+2004,female,yes,,,,,
+,female,,50-59,,,,
+2004,female,yes,,,,,
+2004,,yes,40-49,>16 yrs,9,43,20
+,female,,30-39,,,,
+2004,male,yes,,,,,
+,female,,40-49,,,,
+,female,yes,,,,,
+2004,male,yes,,,,,
+,male,yes,,,,,
+,male,,,,,,
+,female,,,,,,
+,female,,,,,,
+,female,,,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+2004,,yes,60+,>16 yrs,10,61,18
+,male,,50-59,,,,
+,male,,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,,18-29,,,,
+,female,,18-29,,,,
+,female,no,,,,,
+,male,,50-59,,,,
+,female,no,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,no,,,,,
+,male,,60+,,,,
+,female,,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+2006,male,yes,,,,,
+,female,yes,,,,,
+,male,,40-49,,,,
+2006,female,yes,,,,,
+,male,,18-29,,,,
+2006,,yes,50-59,13-15 yrs,6,56,14
+,female,,,,,,
+2006,male,yes,,,,,
+,male,,18-29,,,,
+2006,male,yes,,,,,
+2006,female,yes,,,,,
+2006,,yes,18-29,<12 yrs,4,20,9
+,female,yes,,,,,
+,female,,40-49,,,,
+,female,yes,,,,,
+2006,female,yes,,,,,
+,female,,30-39,,,,
+,male,yes,,,,,
+2008,,no,40-49,13-15 yrs,6,47,15
+,male,,30-39,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+,male,,50-59,,,,
+2008,,yes,60+,<12 yrs,4,89,9
+,female,,60+,,,,
+,female,,,,,,
+,female,,30-39,,,,
+,female,,18-29,,,,
+,male,yes,,,,,
+,female,,30-39,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,male,,60+,,,,
+,male,,30-39,,,,
+,female,,,,,,
+,male,yes,,,,,
+,male,,60+,,,,
+2008,,yes,50-59,12 yrs,6,51,12
+,female,,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+2010,female,yes,,,,,
+2010,male,yes,,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+2010,,yes,40-49,16 yrs,8,40,16
+2010,,yes,18-29,12 yrs,6,25,12
+2010,,yes,40-49,>16 yrs,9,41,17
+,female,yes,,,,,
+,male,,,,,,
+2010,,yes,50-59,12 yrs,7,54,12
+2010,male,yes,,,,,
+2010,female,yes,,,,,
+2010,,yes,30-39,>16 yrs,5,38,20
+,male,,,,,,
+,male,,,,,,
+,male,yes,,,,,
+2010,,yes,30-39,12 yrs,6,39,12
+2010,,yes,40-49,<12 yrs,6,47,11
+,male,,60+,,,,
+2010,,yes,18-29,13-15 yrs,5,20,13
+,female,,60+,,,,
+2010,,yes,60+,16 yrs,5,76,16
+,female,,,,,,
+,male,yes,,,,,
+2012,,yes,50-59,<12 yrs,0,50,10
+,female,,,,,,
+,female,,50-59,,,,
+,female,yes,,,,,
+,male,,,,,,
+,female,,18-29,,,,
+,female,yes,,,,,
+2012,,yes,60+,<12 yrs,5,66,7
+2012,,yes,30-39,13-15 yrs,4,30,14
+,male,,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,,,,,,
+,female,no,,,,,
+,female,,30-39,,,,
+,female,yes,,,,,
+,male,,,,,,
+,female,yes,,,,,
+,male,,60+,,,,
+,female,,,,,,
+2012,male,yes,,,,,
+,male,yes,,,,,
+,female,,40-49,,,,
+2012,female,yes,,,,,
+2012,,yes,60+,12 yrs,7,71,12
+2014,female,no,,,,,
+2014,female,yes,,,,,
+,male,,60+,,,,
+,male,yes,,,,,
+,female,,,,,,
+,female,yes,,,,,
+,female,,,,,,
+2014,,yes,50-59,16 yrs,7,54,16
+,male,,,,,,
+2014,female,yes,,,,,
+,female,,,,,,
+,female,yes,,,,,
+2014,,yes,60+,16 yrs,9,60,16
+2014,male,yes,,,,,
+,female,,,,,,
+,female,,60+,,,,
+,female,,,,,,
+,female,,,,,,
+2014,male,yes,,,,,
+,male,yes,,,,,
+,female,,,,,,
+2014,female,yes,,,,,
+,female,,,,,,
+2014,male,yes,,,,,
+2014,,yes,18-29,12 yrs,3,28,12
+2014,male,yes,,,,,
+,female,,,,,,
+,male,yes,,,,,
+,male,,18-29,,,,
+2016,male,no,,,,,
+2016,,yes,60+,16 yrs,9,79,16
+,male,,,,,,
+,male,yes,,,,,
+2016,female,yes,,,,,
+2016,female,yes,,,,,
+,male,yes,,,,,
+,male,,,,,,
+,female,yes,,,,,
+,male,,30-39,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,male,yes,,,,,
+2016,male,yes,,,,,
+,male,,,,,,
+,male,,,,,,
+,male,,60+,,,,
+,male,,18-29,,,,
+,female,yes,,,,,
+,male,,,,,,
+2016,female,yes,,,,,
+,female,yes,,,,,
+2016,male,yes,,,,,
+,female,,60+,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,yes,,,,,
+,male,yes,,,,,
+,female,no,,,,,
+2016,,yes,50-59,13-15 yrs,5,54,14
+,male,yes,,,,,
+,male,yes,,,,,
+,female,yes,,,,,
+,female,,30-39,,,,
+2016,female,yes,,,,,
+,male,,50-59,,,,
+2012,male,yes,30-39,12 yrs,5,35,12
+1993,female,yes,60+,12 yrs,5,66,12
+1994,female,yes,40-49,16 yrs,10,41,16
+1996,male,yes,40-49,13-15 yrs,7,40,14
+1978,male,yes,60+,12 yrs,6,60,12
+2012,female,yes,50-59,12 yrs,6,52,12
+2012,female,yes,18-29,13-15 yrs,5,24,13
+2000,male,yes,18-29,16 yrs,7,27,16
+2008,female,yes,50-59,16 yrs,5,58,16
+1998,male,yes,40-49,<12 yrs,3,42,9
+1994,male,yes,18-29,12 yrs,8,19,12
+1987,male,yes,30-39,16 yrs,7,37,16
+1990,female,yes,60+,13-15 yrs,7,63,13
+1996,female,yes,60+,12 yrs,6,69,12
+1982,female,yes,60+,<12 yrs,,75,5
+2014,male,yes,60+,13-15 yrs,8,89,15
+1978,female,yes,18-29,13-15 yrs,6,23,14
+1982,male,yes,40-49,<12 yrs,,49,9
+1994,male,yes,60+,13-15 yrs,8,67,14
+1988,male,yes,60+,13-15 yrs,6,78,13
+2012,female,yes,30-39,13-15 yrs,5,32,13
+1987,male,yes,18-29,12 yrs,6,28,12
+2016,female,yes,60+,13-15 yrs,6,62,14
+1988,female,yes,60+,<12 yrs,8,73,11
+1982,male,yes,18-29,<12 yrs,5,28,7
+2010,male,yes,60+,12 yrs,6,75,12
+1989,female,yes,50-59,13-15 yrs,8,56,15
+2010,female,yes,60+,12 yrs,8,72,12
+2006,male,yes,40-49,16 yrs,,41,16
+1996,female,yes,50-59,16 yrs,10,51,16
+1998,male,yes,18-29,16 yrs,6,29,16
+1978,female,yes,30-39,12 yrs,10,39,12
+2010,female,yes,40-49,>16 yrs,6,44,18
+1990,female,yes,60+,<12 yrs,4,80,8
+1996,female,yes,30-39,12 yrs,5,35,12
+2016,male,yes,50-59,16 yrs,5,56,16
+2014,female,yes,60+,13-15 yrs,6,71,14
+1988,female,no,18-29,16 yrs,4,27,16
+1996,female,yes,60+,12 yrs,,71,12
+1984,female,yes,18-29,13-15 yrs,4,21,14
+2012,female,no,60+,13-15 yrs,5,65,13
+1988,male,yes,18-29,16 yrs,7,28,16
+1978,female,yes,18-29,12 yrs,4,28,12
+1991,female,yes,30-39,12 yrs,3,32,12
+2000,female,yes,30-39,12 yrs,4,37,12
+1982,male,yes,30-39,13-15 yrs,7,30,15
+2006,female,yes,18-29,13-15 yrs,5,19,13
+1989,female,yes,60+,12 yrs,9,66,12
+1996,female,yes,60+,12 yrs,5,69,12
+1989,female,yes,60+,<12 yrs,4,60,10
+1991,female,yes,30-39,16 yrs,7,39,16
+2014,female,yes,40-49,12 yrs,4,49,12
+2014,female,yes,30-39,13-15 yrs,6,31,13
+1996,male,yes,18-29,12 yrs,4,24,12
+1990,female,yes,18-29,13-15 yrs,5,22,15
+2010,female,yes,50-59,12 yrs,7,52,12
+2014,male,yes,60+,>16 yrs,6,65,17
+2004,female,yes,30-39,13-15 yrs,5,36,14
+2004,female,yes,60+,>16 yrs,9,66,18
+1996,female,yes,18-29,12 yrs,4,27,12
+1988,female,yes,30-39,12 yrs,4,38,12
+1987,male,yes,18-29,12 yrs,6,19,12
+2004,male,yes,50-59,13-15 yrs,9,52,15
+1982,male,yes,18-29,<12 yrs,3,27,11
+2014,female,yes,60+,16 yrs,10,81,16
+1987,male,yes,40-49,12 yrs,6,49,12
+1987,male,yes,18-29,<12 yrs,5,22,11
+2014,female,yes,60+,<12 yrs,7,72,11
+1978,female,yes,18-29,16 yrs,8,28,16
+1996,female,yes,30-39,13-15 yrs,6,36,14
+1998,male,yes,18-29,<12 yrs,4,28,11
+1989,female,yes,18-29,<12 yrs,6,18,11
+2006,male,yes,40-49,16 yrs,8,49,16
+1987,female,yes,60+,12 yrs,10,62,12
+2016,female,yes,50-59,13-15 yrs,4,51,14
+1984,female,yes,60+,13-15 yrs,7,63,13
+1982,female,yes,18-29,<12 yrs,2,22,11
+2008,female,no,18-29,13-15 yrs,6,19,14
+2006,male,yes,30-39,13-15 yrs,8,38,14
+2008,female,no,18-29,<12 yrs,9,18,6
+1987,male,yes,60+,13-15 yrs,4,80,13
+2000,female,yes,60+,<12 yrs,2,62,6
+1990,female,yes,18-29,<12 yrs,3,22,9
+1994,female,yes,40-49,12 yrs,5,47,12
+1993,female,yes,40-49,13-15 yrs,4,47,13
+2014,female,yes,50-59,>16 yrs,4,56,17
+1982,female,yes,60+,<12 yrs,3,82,8
+2000,female,yes,40-49,<12 yrs,4,45,10
+1982,female,yes,18-29,<12 yrs,3,25,9
+2016,female,yes,60+,12 yrs,7,66,12
+1993,male,yes,30-39,16 yrs,10,36,16
+1984,female,yes,18-29,12 yrs,8,24,12
+1994,male,yes,60+,13-15 yrs,6,72,13
+1991,female,yes,60+,<12 yrs,2,79,8
+2016,male,yes,60+,>16 yrs,9,74,19
+1984,male,yes,40-49,12 yrs,5,43,12
+2014,female,no,50-59,<12 yrs,3,54,6
+1984,female,yes,30-39,12 yrs,8,37,12
+2004,female,yes,30-39,16 yrs,7,38,16
+1984,female,yes,60+,12 yrs,2,72,12
+1991,female,yes,30-39,13-15 yrs,5,34,14
+1978,female,no,60+,<12 yrs,2,74,3
+1991,female,yes,60+,<12 yrs,4,85,9
+2010,female,yes,60+,<12 yrs,6,63,9
+1991,male,yes,60+,<12 yrs,,73,7
+1994,female,yes,50-59,16 yrs,7,51,16
+2014,female,yes,60+,16 yrs,9,64,16
+2010,male,yes,40-49,16 yrs,7,45,16
+1994,male,yes,50-59,16 yrs,9,52,16
+2012,female,yes,18-29,16 yrs,6,28,16
+2004,male,yes,60+,13-15 yrs,8,67,14
+1989,male,yes,18-29,13-15 yrs,6,25,14
+1998,female,yes,60+,12 yrs,8,67,12
+2014,female,yes,18-29,12 yrs,4,24,12
+2000,male,yes,30-39,13-15 yrs,7,30,14
+1990,female,yes,50-59,<12 yrs,,51,8
+2006,female,yes,60+,<12 yrs,4,71,11
+1984,female,yes,60+,<12 yrs,4,67,9
+1991,male,yes,50-59,<12 yrs,4,55,10
+1987,female,yes,18-29,16 yrs,7,27,16
+2000,male,yes,60+,<12 yrs,5,60,8
+2004,female,yes,50-59,13-15 yrs,8,51,14
+2014,female,yes,60+,12 yrs,9,74,12
+2016,female,yes,30-39,<12 yrs,5,33,11
+1994,female,yes,,12 yrs,5,,12
+1994,female,yes,18-29,16 yrs,7,24,16
+2004,female,yes,50-59,12 yrs,7,57,12
+1996,female,yes,30-39,13-15 yrs,5,38,13
+1996,male,yes,50-59,>16 yrs,,51,18
+1994,female,yes,30-39,13-15 yrs,6,39,13
+2010,male,yes,60+,13-15 yrs,6,62,13
+1989,female,,50-59,12 yrs,,54,12
+2010,female,yes,18-29,13-15 yrs,5,28,13
+1994,female,yes,30-39,12 yrs,3,33,12
+2000,female,yes,18-29,13-15 yrs,,24,14
+1978,female,yes,18-29,13-15 yrs,8,27,13
+1994,male,yes,18-29,<12 yrs,9,19,11
+2014,female,yes,50-59,13-15 yrs,6,56,13
+1991,female,yes,30-39,12 yrs,5,32,12
+2006,female,yes,40-49,13-15 yrs,5,48,13
+1987,female,yes,50-59,12 yrs,1,55,12
+1987,male,yes,50-59,<12 yrs,5,53,11
+2010,female,yes,30-39,12 yrs,6,32,12
+1990,female,yes,30-39,13-15 yrs,6,32,14
+2006,female,yes,60+,12 yrs,5,70,12
+1984,female,yes,40-49,12 yrs,4,46,12
+2014,female,yes,60+,12 yrs,7,85,12
+2000,female,yes,18-29,13-15 yrs,8,29,15
+2014,female,yes,60+,>16 yrs,8,61,17
+1996,male,yes,40-49,16 yrs,6,40,16
+1987,female,yes,60+,<12 yrs,,61,6
+2016,male,yes,18-29,13-15 yrs,9,21,15
+2006,female,yes,18-29,13-15 yrs,8,23,13
+2006,male,yes,18-29,<12 yrs,6,25,8
+2008,male,yes,60+,16 yrs,9,65,16
+2016,male,yes,50-59,12 yrs,4,52,12
+1989,female,yes,18-29,16 yrs,6,25,16
+2014,female,yes,60+,>16 yrs,9,70,18
+2012,male,yes,18-29,12 yrs,5,28,12
+2000,male,no,60+,12 yrs,6,74,12
+1978,male,yes,40-49,12 yrs,7,41,12
+2004,male,yes,30-39,16 yrs,8,30,16
+1987,female,yes,30-39,12 yrs,8,33,12
+1994,male,yes,60+,<12 yrs,4,77,10
+2004,male,yes,18-29,13-15 yrs,4,19,14
+2004,female,yes,40-49,16 yrs,9,49,16
+1996,female,yes,60+,<12 yrs,5,68,10
+1982,male,yes,60+,<12 yrs,2,63,5
+1982,male,yes,30-39,13-15 yrs,6,31,14
+1982,female,yes,40-49,16 yrs,7,41,16
+2016,male,yes,40-49,16 yrs,7,43,16
+2006,male,yes,50-59,13-15 yrs,6,56,14
+1984,female,yes,18-29,<12 yrs,7,24,10
+1982,male,yes,40-49,<12 yrs,6,40,11
+2004,female,yes,60+,13-15 yrs,6,84,13
+1978,female,yes,30-39,16 yrs,7,38,16
+1996,male,yes,18-29,<12 yrs,,19,11
+1978,male,yes,50-59,12 yrs,6,52,12
+2012,female,yes,40-49,>16 yrs,9,42,18
+2008,female,yes,50-59,16 yrs,7,59,16
+2016,female,yes,18-29,<12 yrs,5,20,11
+2004,male,yes,30-39,16 yrs,9,30,16
+2012,female,yes,30-39,16 yrs,5,37,16
+1994,female,no,40-49,<12 yrs,5,47,10
+1993,male,yes,60+,>16 yrs,9,66,20
+1984,female,yes,60+,<12 yrs,7,67,11
+2014,male,yes,60+,16 yrs,9,65,16
+1994,male,yes,60+,<12 yrs,,77,2
+2004,female,yes,30-39,12 yrs,7,33,12
+2000,female,yes,30-39,16 yrs,7,35,16
+2008,female,yes,50-59,<12 yrs,3,56,8
+1978,female,yes,40-49,<12 yrs,6,47,11
+1982,female,yes,18-29,13-15 yrs,6,29,13
+1982,female,yes,60+,>16 yrs,6,66,18
+2010,female,yes,30-39,12 yrs,7,37,12
+1984,female,yes,60+,12 yrs,7,68,12
+1982,male,yes,50-59,<12 yrs,5,56,6
+1984,female,yes,30-39,13-15 yrs,6,33,14
+2000,female,yes,40-49,12 yrs,4,48,12
+1984,female,yes,50-59,12 yrs,5,59,12
+2010,male,yes,40-49,12 yrs,8,41,12
+1996,female,yes,18-29,12 yrs,3,29,12
+1984,male,yes,50-59,12 yrs,6,59,12
+2008,female,no,30-39,13-15 yrs,5,31,14
+2010,male,no,40-49,13-15 yrs,7,44,14
+2016,female,yes,40-49,>16 yrs,6,48,18
+1996,male,yes,18-29,12 yrs,2,25,12
+2016,female,yes,30-39,12 yrs,4,33,12
+1982,male,yes,30-39,12 yrs,5,35,12
+1991,male,yes,60+,<12 yrs,3,62,8
+1987,female,yes,60+,<12 yrs,4,78,4
+1993,female,yes,40-49,12 yrs,8,44,12
+2012,female,yes,40-49,13-15 yrs,5,40,14
+1987,male,yes,18-29,13-15 yrs,8,27,13
+1978,female,yes,50-59,<12 yrs,2,57,9
+2016,female,yes,18-29,13-15 yrs,6,20,13
+2012,female,yes,18-29,12 yrs,7,28,12
+1990,male,yes,40-49,12 yrs,7,45,12
+2012,female,yes,18-29,13-15 yrs,7,27,15
+2006,female,yes,30-39,13-15 yrs,7,33,14
+1982,male,yes,60+,12 yrs,6,67,12
+2008,female,yes,30-39,>16 yrs,6,38,18
+2010,male,yes,30-39,16 yrs,8,34,16
+2004,female,yes,50-59,16 yrs,7,51,16
+2008,male,yes,50-59,16 yrs,8,52,16
+2004,male,yes,18-29,16 yrs,7,24,16
+1978,male,yes,60+,13-15 yrs,8,62,14
+2008,female,yes,50-59,>16 yrs,9,57,18
+1990,female,yes,18-29,13-15 yrs,7,20,13
+2016,female,yes,30-39,12 yrs,6,31,12
+1990,female,yes,60+,13-15 yrs,8,65,14
+2000,male,no,30-39,13-15 yrs,1,37,14
+1996,male,yes,30-39,12 yrs,4,34,12
+1978,female,yes,60+,12 yrs,7,62,12
+1998,female,yes,40-49,12 yrs,6,44,12
+1998,female,no,60+,<12 yrs,,87,8
+2010,female,yes,60+,12 yrs,5,74,12
+1996,female,no,18-29,13-15 yrs,5,26,14
+2014,male,yes,30-39,<12 yrs,5,36,11
+2006,female,yes,60+,<12 yrs,4,71,11
+1996,female,yes,40-49,12 yrs,2,44,12
+1978,female,yes,30-39,12 yrs,7,34,12
+1982,male,yes,18-29,13-15 yrs,9,24,14
+1996,male,yes,40-49,16 yrs,7,44,16
+1996,male,no,18-29,16 yrs,3,27,16
+1993,female,yes,,16 yrs,8,,16
+1978,female,yes,50-59,13-15 yrs,8,57,14
+2004,male,yes,50-59,12 yrs,5,52,12
+2006,female,yes,50-59,12 yrs,7,52,12
+1993,female,yes,60+,13-15 yrs,2,81,13
+2000,female,yes,60+,12 yrs,6,71,12
+2004,male,yes,40-49,>16 yrs,7,40,20
+1996,female,yes,60+,12 yrs,7,60,12
+2010,female,yes,60+,16 yrs,8,77,16
+1982,female,yes,60+,>16 yrs,7,62,17
+1982,female,yes,30-39,<12 yrs,9,35,11
+2004,male,yes,50-59,13-15 yrs,8,50,14
+2014,female,yes,40-49,13-15 yrs,6,49,14
+1987,female,yes,18-29,13-15 yrs,5,23,14
+1990,male,yes,60+,13-15 yrs,7,67,13
+1982,female,yes,30-39,13-15 yrs,9,32,15
+1996,male,yes,60+,13-15 yrs,9,67,13
+1989,male,yes,18-29,13-15 yrs,7,26,14
+1978,male,yes,50-59,<12 yrs,5,58,11
+1998,female,yes,50-59,>16 yrs,7,53,17
+1996,female,yes,60+,<12 yrs,7,86,10
+1994,female,no,40-49,13-15 yrs,6,45,14
+2014,male,yes,30-39,>16 yrs,8,36,18
+1982,male,yes,60+,12 yrs,3,67,12
+2004,female,yes,30-39,>16 yrs,7,36,17
+1994,male,yes,30-39,<12 yrs,3,31,11
+1996,male,yes,50-59,<12 yrs,5,55,9
+2008,female,yes,40-49,12 yrs,7,47,12
+1987,male,yes,18-29,12 yrs,6,19,12
+1991,female,yes,30-39,16 yrs,9,38,16
+1978,male,yes,30-39,>16 yrs,7,31,17
+1998,male,yes,18-29,16 yrs,7,23,16
+1978,male,yes,18-29,12 yrs,3,21,12
+1989,male,yes,30-39,13-15 yrs,5,36,14
+2014,male,no,30-39,13-15 yrs,5,34,15
+2012,male,yes,60+,13-15 yrs,2,87,15
+2016,female,no,50-59,12 yrs,0,58,12
+1998,female,yes,40-49,>16 yrs,9,44,18
+2008,male,yes,50-59,<12 yrs,4,54,10
+1989,female,yes,18-29,<12 yrs,6,23,10
+1990,male,yes,60+,12 yrs,7,67,12
+1990,female,yes,18-29,13-15 yrs,7,20,14
+1994,female,yes,30-39,12 yrs,5,31,12
+1988,male,yes,40-49,13-15 yrs,6,49,15
+1990,female,yes,30-39,13-15 yrs,7,39,14
+2016,male,no,60+,13-15 yrs,9,62,13
+1984,female,yes,60+,<12 yrs,4,77,10
+2014,female,yes,50-59,12 yrs,5,51,12
+1982,male,yes,30-39,13-15 yrs,4,31,13
+2010,female,yes,40-49,<12 yrs,4,45,8
+1998,female,yes,30-39,16 yrs,7,37,16
+1984,female,yes,18-29,12 yrs,9,20,12
+2000,female,yes,40-49,12 yrs,4,41,12
+2000,female,yes,30-39,13-15 yrs,6,32,14
+2000,male,yes,60+,13-15 yrs,6,73,15
+2014,male,yes,50-59,>16 yrs,8,50,17
+1996,female,yes,40-49,12 yrs,6,43,12
+2016,male,no,40-49,16 yrs,7,43,16
+2000,male,yes,40-49,12 yrs,7,45,12
+1994,female,yes,60+,12 yrs,3,60,12
+1991,female,no,18-29,12 yrs,6,26,12
+1996,male,yes,18-29,13-15 yrs,5,28,14
+2004,male,no,18-29,<12 yrs,1,27,9
+2006,male,no,18-29,12 yrs,5,19,12
+1996,male,yes,50-59,16 yrs,8,53,16
+1996,male,yes,30-39,>16 yrs,7,31,17
+1989,female,yes,18-29,12 yrs,8,22,12
+2010,male,yes,60+,16 yrs,7,67,16
+2010,female,yes,50-59,12 yrs,8,58,12
+1990,male,yes,40-49,>16 yrs,10,42,20
+1993,female,yes,40-49,13-15 yrs,9,45,15
+1996,male,yes,40-49,12 yrs,4,40,12
+2016,male,no,30-39,13-15 yrs,3,33,13
+1982,male,yes,30-39,<12 yrs,2,34,8
+2016,male,yes,30-39,>16 yrs,6,33,19
+1988,female,yes,60+,16 yrs,9,60,16
+2012,male,yes,18-29,12 yrs,4,19,12
+2014,female,yes,30-39,<12 yrs,1,30,9
+1993,male,yes,30-39,>16 yrs,8,39,18
+2004,female,no,30-39,16 yrs,4,38,16
+2004,male,yes,18-29,13-15 yrs,6,25,15
+1994,male,no,30-39,>16 yrs,10,30,20
+2000,male,no,40-49,<12 yrs,2,44,5
+1994,male,yes,30-39,13-15 yrs,7,39,13
+1996,male,yes,50-59,12 yrs,6,54,12
+2008,female,yes,60+,12 yrs,5,69,12
+2004,male,yes,30-39,16 yrs,9,32,16
+2004,male,yes,40-49,13-15 yrs,6,49,14
+2008,female,yes,30-39,16 yrs,7,33,16
+2000,male,yes,50-59,<12 yrs,1,58,10
+1994,male,yes,50-59,12 yrs,6,58,12
+1988,male,yes,18-29,<12 yrs,5,23,10
+1990,female,yes,30-39,12 yrs,9,37,12
+1993,female,yes,18-29,16 yrs,7,23,16
+2006,female,yes,18-29,13-15 yrs,5,26,14
+1982,male,yes,40-49,12 yrs,6,46,12
+2016,male,yes,60+,12 yrs,6,68,12
+2016,male,yes,50-59,16 yrs,9,58,16
+1978,male,yes,40-49,13-15 yrs,6,43,14
+1996,male,yes,30-39,13-15 yrs,6,32,13
+2000,male,no,18-29,16 yrs,7,26,16
+1978,male,yes,50-59,16 yrs,7,51,16
+2010,female,yes,30-39,<12 yrs,2,30,7
+2004,male,no,18-29,13-15 yrs,1,22,14
+2012,male,no,50-59,>16 yrs,6,51,17
+2012,female,yes,50-59,>16 yrs,9,58,18
+2014,male,yes,60+,13-15 yrs,5,70,14
+1996,male,yes,50-59,>16 yrs,9,54,18
+2006,female,no,18-29,<12 yrs,7,28,5
+1984,male,yes,60+,<12 yrs,,74,8
+2004,male,yes,40-49,12 yrs,6,46,12
+2008,female,yes,40-49,<12 yrs,,43,9
+1978,female,yes,30-39,13-15 yrs,5,31,14
+1990,male,yes,60+,<12 yrs,,62,8
+2014,female,yes,60+,13-15 yrs,5,68,14
+1984,female,yes,18-29,13-15 yrs,10,26,15
+2006,female,yes,60+,13-15 yrs,6,69,13
+2010,female,yes,40-49,12 yrs,6,41,12
+1987,male,yes,50-59,16 yrs,9,54,16
+2000,female,no,18-29,12 yrs,8,19,12
+1996,male,yes,40-49,13-15 yrs,6,41,14
+1987,male,no,18-29,12 yrs,5,23,12
+1998,male,yes,40-49,16 yrs,4,42,16
+1987,female,yes,60+,<12 yrs,,87,8
+2012,male,yes,18-29,16 yrs,8,24,16
+2014,female,yes,30-39,12 yrs,6,30,12
+1996,male,yes,30-39,13-15 yrs,10,36,15
+1988,male,yes,50-59,13-15 yrs,,56,13
+2010,female,yes,50-59,12 yrs,5,56,12
+1996,male,yes,40-49,13-15 yrs,5,48,14
+1987,male,yes,30-39,12 yrs,4,30,12
+1988,male,yes,60+,12 yrs,5,63,12
+2000,male,yes,50-59,13-15 yrs,8,56,14
+1994,female,yes,18-29,>16 yrs,7,26,17
+1982,female,yes,30-39,12 yrs,5,33,12
+2004,female,yes,30-39,16 yrs,7,32,16
+1988,male,no,30-39,>16 yrs,5,38,18
+1987,female,yes,60+,<12 yrs,4,66,9
+2012,female,yes,60+,13-15 yrs,4,62,14
+2016,male,yes,50-59,>16 yrs,10,55,19
+1990,male,yes,30-39,13-15 yrs,9,31,14
+2016,male,no,50-59,13-15 yrs,6,52,15
+2004,female,no,30-39,16 yrs,7,35,16
+1994,female,yes,40-49,13-15 yrs,6,44,13
+2016,male,yes,60+,<12 yrs,5,72,11
+2016,female,yes,60+,12 yrs,6,81,12
+1993,male,no,30-39,13-15 yrs,9,37,14
+1978,male,yes,30-39,13-15 yrs,7,37,13
+1978,male,yes,30-39,12 yrs,6,32,12
+2014,male,yes,60+,13-15 yrs,4,60,13
+1987,male,yes,18-29,<12 yrs,,28,10
+2000,female,yes,40-49,13-15 yrs,5,43,13
+1984,male,no,60+,12 yrs,4,68,12
+2006,female,yes,60+,<12 yrs,5,74,10
+1978,female,yes,60+,12 yrs,10,71,12
+1996,male,yes,60+,16 yrs,9,60,16
+2004,male,no,30-39,<12 yrs,4,36,11
+1982,female,no,30-39,13-15 yrs,6,31,13
+2006,female,yes,60+,13-15 yrs,5,83,14
+1994,female,yes,60+,<12 yrs,2,81,8
+1984,male,yes,50-59,<12 yrs,5,54,8
+1998,female,yes,30-39,16 yrs,9,39,16
+2000,male,no,60+,<12 yrs,5,71,8
+2000,male,yes,30-39,13-15 yrs,7,36,14
+1987,female,yes,,<12 yrs,,,0
+2014,female,yes,30-39,16 yrs,8,32,16
+1996,female,yes,60+,13-15 yrs,,88,13
+2000,male,yes,18-29,16 yrs,6,25,16
+1982,female,yes,30-39,13-15 yrs,8,31,15
+1987,male,yes,30-39,12 yrs,,37,12
+1990,male,yes,18-29,13-15 yrs,6,22,15
+1982,female,yes,60+,12 yrs,2,61,12
+1990,female,,30-39,<12 yrs,5,38,0
+2014,male,no,60+,12 yrs,8,63,12
+1994,female,yes,30-39,13-15 yrs,8,38,15
+1994,female,yes,30-39,13-15 yrs,4,33,13
+1996,male,yes,40-49,13-15 yrs,6,43,15
+2006,female,yes,50-59,13-15 yrs,6,52,14
+2000,male,yes,30-39,13-15 yrs,6,38,14
+1984,male,yes,60+,<12 yrs,4,64,7
+1993,female,yes,30-39,<12 yrs,4,30,11
+1988,female,yes,30-39,<12 yrs,6,34,9
+1978,male,yes,60+,>16 yrs,8,61,17
+1998,male,yes,60+,<12 yrs,4,60,11
+1998,female,no,30-39,13-15 yrs,,30,14
+2004,male,yes,50-59,12 yrs,4,50,12
+1988,male,yes,18-29,>16 yrs,8,25,17
+1996,female,yes,40-49,>16 yrs,7,42,17
+1994,female,yes,40-49,<12 yrs,6,47,11
+2006,female,yes,30-39,12 yrs,6,35,12
+1982,female,yes,18-29,13-15 yrs,6,22,14
+2016,male,yes,60+,16 yrs,9,71,16
+2006,female,yes,50-59,16 yrs,9,50,16
+1994,male,yes,30-39,13-15 yrs,7,31,14
+1994,male,yes,18-29,13-15 yrs,7,28,15
+1996,female,yes,60+,12 yrs,6,74,12
+2014,male,yes,60+,13-15 yrs,4,79,14
+2014,male,yes,60+,12 yrs,5,67,12
+1984,female,yes,30-39,13-15 yrs,8,36,15
+2012,female,no,60+,12 yrs,9,64,12
+2008,male,no,18-29,12 yrs,7,25,12
+2004,male,yes,18-29,<12 yrs,5,19,11
+1994,male,yes,50-59,12 yrs,7,51,12
+2008,male,yes,40-49,>16 yrs,8,47,19
+1988,male,yes,40-49,13-15 yrs,8,45,14
+2014,female,yes,30-39,12 yrs,7,35,12
+2012,female,yes,60+,12 yrs,6,62,12
+1990,female,no,18-29,<12 yrs,6,19,11
+1978,female,yes,40-49,>16 yrs,9,42,20
+1989,female,yes,50-59,12 yrs,9,58,12
+2006,male,yes,50-59,13-15 yrs,1,59,14
+2012,female,yes,30-39,13-15 yrs,6,37,14
+2004,male,yes,50-59,16 yrs,9,55,16
+2014,female,yes,18-29,13-15 yrs,4,25,15
+1993,female,yes,50-59,13-15 yrs,6,50,14
+1996,female,yes,30-39,<12 yrs,,30,5
+1989,female,yes,60+,13-15 yrs,3,82,14
+1987,female,yes,40-49,13-15 yrs,6,40,14
+2006,female,no,18-29,<12 yrs,,29,10
+2014,female,yes,30-39,>16 yrs,8,34,20
+1994,male,yes,18-29,13-15 yrs,5,25,14
+1988,female,yes,60+,<12 yrs,7,69,8
+1998,female,yes,30-39,13-15 yrs,6,37,13
+2006,female,yes,60+,<12 yrs,5,68,11
+2014,female,yes,40-49,12 yrs,6,44,12
+1991,female,yes,60+,<12 yrs,4,64,8
+1990,female,no,40-49,13-15 yrs,7,40,14
+2014,male,yes,50-59,13-15 yrs,7,54,15
+1991,female,yes,40-49,12 yrs,7,43,12
+1984,female,yes,60+,12 yrs,,67,12
+2014,female,yes,18-29,13-15 yrs,5,29,14
+1989,female,yes,50-59,<12 yrs,4,56,9
+1994,female,yes,50-59,>16 yrs,10,57,17
+2000,male,yes,18-29,13-15 yrs,5,28,14
+1984,female,yes,18-29,16 yrs,8,28,16
+1996,female,yes,18-29,16 yrs,7,27,16
+1996,female,yes,60+,12 yrs,5,69,12
+2000,male,yes,18-29,<12 yrs,4,19,9
+1994,female,yes,60+,12 yrs,8,60,12
+1989,female,yes,18-29,13-15 yrs,8,21,13
+2016,female,yes,60+,13-15 yrs,6,65,15
+1998,female,yes,30-39,13-15 yrs,6,31,14
+1987,male,yes,40-49,16 yrs,7,43,16
+2000,male,yes,40-49,16 yrs,5,47,16
+1987,female,yes,18-29,<12 yrs,4,19,10
+1996,male,yes,30-39,>16 yrs,,37,17
+1991,female,yes,60+,<12 yrs,5,80,8
+1994,male,yes,60+,12 yrs,7,70,12
+1994,female,yes,18-29,<12 yrs,7,19,11
+2016,female,no,60+,<12 yrs,0,76,3
+2004,female,yes,40-49,16 yrs,6,48,16
+1978,female,yes,50-59,12 yrs,3,57,12
+2006,male,yes,40-49,16 yrs,,43,16
+1990,male,yes,30-39,13-15 yrs,3,32,14
+1996,male,yes,40-49,13-15 yrs,6,48,15
+2010,male,yes,18-29,<12 yrs,4,24,9
+1989,female,yes,18-29,16 yrs,7,28,16
+1998,male,yes,18-29,13-15 yrs,5,28,15
+1991,male,no,18-29,13-15 yrs,7,25,14
+1987,female,yes,30-39,12 yrs,8,31,12
+1978,male,yes,40-49,13-15 yrs,6,40,14
+1990,male,yes,30-39,13-15 yrs,5,30,13
+1984,female,yes,60+,<12 yrs,5,69,3
+1993,female,yes,30-39,<12 yrs,6,30,10
+1982,male,yes,18-29,13-15 yrs,7,28,14
+1998,female,yes,30-39,13-15 yrs,7,36,14
+2008,male,yes,18-29,13-15 yrs,6,24,13
+2016,male,yes,50-59,>16 yrs,10,57,20
+1988,female,yes,30-39,>16 yrs,6,35,17
+1987,female,no,30-39,13-15 yrs,5,38,14
+2012,male,yes,18-29,13-15 yrs,7,29,13
+2000,female,yes,18-29,12 yrs,7,29,12
+1996,male,yes,30-39,>16 yrs,9,37,17
+2016,male,yes,50-59,13-15 yrs,6,57,13
+1994,male,yes,60+,16 yrs,8,66,16
+2006,female,no,30-39,12 yrs,6,36,12
+1988,female,yes,40-49,<12 yrs,4,47,5
+1984,female,yes,40-49,<12 yrs,8,42,9
+2006,female,yes,18-29,<12 yrs,8,18,11
+2014,female,no,60+,13-15 yrs,8,81,14
+2016,male,yes,40-49,12 yrs,8,40,12
+2004,male,yes,60+,13-15 yrs,6,84,13
+1991,female,yes,60+,<12 yrs,4,72,4
+1982,female,yes,50-59,13-15 yrs,6,56,13
+1984,female,yes,30-39,>16 yrs,7,31,17
+1988,female,yes,18-29,12 yrs,9,29,12
+2006,male,yes,40-49,>16 yrs,9,45,20
+1982,female,no,60+,<12 yrs,,64,5
+1989,male,yes,60+,12 yrs,6,71,12
+1988,female,yes,18-29,16 yrs,7,28,16
+1994,female,yes,30-39,<12 yrs,3,35,9
+2008,female,yes,50-59,13-15 yrs,8,50,13
+2008,female,yes,60+,13-15 yrs,7,60,15
+1989,female,yes,60+,<12 yrs,,67,11
+2016,male,yes,18-29,12 yrs,6,25,12
+2006,female,yes,40-49,12 yrs,6,46,12
+1993,male,yes,18-29,16 yrs,7,24,16
+2014,female,yes,30-39,13-15 yrs,5,31,13
+2012,female,yes,18-29,13-15 yrs,8,25,15
+1994,male,yes,50-59,12 yrs,4,52,12
+2016,female,yes,50-59,12 yrs,4,59,12
+1989,female,no,50-59,12 yrs,0,51,12
+1982,male,yes,18-29,12 yrs,1,26,12
+2000,female,yes,40-49,>16 yrs,8,40,18
+2016,male,yes,40-49,16 yrs,6,47,16
+1982,male,yes,18-29,<12 yrs,1,18,9
+1996,female,yes,18-29,12 yrs,5,21,12
+1978,female,yes,60+,12 yrs,5,74,12
+1984,female,yes,40-49,<12 yrs,7,45,8
+1993,female,yes,18-29,16 yrs,8,28,16
+2014,male,yes,30-39,12 yrs,6,39,12
+1978,female,yes,60+,13-15 yrs,7,64,13
+1996,female,yes,60+,<12 yrs,,83,11
+1987,female,yes,18-29,12 yrs,4,22,12
+2012,female,yes,60+,12 yrs,6,63,12
+2014,female,yes,40-49,13-15 yrs,8,48,15
+1996,female,yes,40-49,12 yrs,,43,12
+2008,male,yes,30-39,<12 yrs,6,33,11
+2006,female,no,30-39,<12 yrs,2,34,2
+1994,female,yes,18-29,<12 yrs,5,29,9
+1996,male,yes,18-29,12 yrs,6,20,12
+1993,male,yes,50-59,>16 yrs,9,52,17
+1993,female,yes,30-39,12 yrs,5,32,12
+2000,male,no,30-39,16 yrs,5,32,16
+1982,female,yes,18-29,<12 yrs,3,29,11
+1998,female,yes,18-29,<12 yrs,4,27,10
+1994,female,yes,40-49,13-15 yrs,8,49,13
+2014,male,yes,60+,12 yrs,6,63,12
+1982,male,yes,60+,13-15 yrs,7,70,15
+1990,male,no,30-39,<12 yrs,,37,6
+2004,male,yes,60+,<12 yrs,6,85,10
+1988,female,yes,40-49,12 yrs,9,45,12
+1978,male,yes,30-39,13-15 yrs,6,31,15
+1998,male,yes,30-39,13-15 yrs,4,37,13
+1996,female,yes,30-39,12 yrs,6,30,12
+1991,male,yes,18-29,12 yrs,6,22,12
+1984,male,yes,50-59,13-15 yrs,,55,14
+1994,female,no,30-39,12 yrs,4,35,12
+1994,male,yes,18-29,16 yrs,4,27,16
+2000,female,yes,30-39,13-15 yrs,4,37,15
+1989,male,yes,18-29,12 yrs,4,20,12
+1991,female,yes,18-29,<12 yrs,5,29,11
+1991,female,yes,60+,13-15 yrs,3,76,15
+1982,male,yes,18-29,<12 yrs,6,19,10
+1988,female,yes,60+,12 yrs,,69,12
+2014,female,yes,30-39,13-15 yrs,5,35,14
+1990,male,yes,50-59,12 yrs,7,53,12
+1994,female,yes,40-49,12 yrs,6,43,12
+2006,male,yes,60+,12 yrs,6,76,12
+1989,male,yes,18-29,13-15 yrs,4,28,14
+2000,male,yes,30-39,12 yrs,5,30,12
+2000,male,yes,18-29,>16 yrs,7,25,17
+1989,female,yes,40-49,12 yrs,8,48,12
+1978,female,yes,60+,12 yrs,6,69,12
+1994,male,yes,18-29,<12 yrs,,18,8
+1984,male,yes,60+,>16 yrs,3,60,20
+2008,female,yes,30-39,13-15 yrs,9,36,14
+1988,male,yes,18-29,12 yrs,,24,12
+1978,male,yes,18-29,<12 yrs,4,24,10
+1993,male,yes,60+,13-15 yrs,9,67,14
+1990,female,yes,60+,12 yrs,7,81,12
+2008,female,yes,60+,13-15 yrs,6,70,14
+2004,male,yes,18-29,12 yrs,5,18,12
+2016,female,yes,30-39,>16 yrs,9,36,18
+1996,female,yes,30-39,13-15 yrs,5,33,15
+2000,male,yes,40-49,13-15 yrs,6,44,13
+1984,male,yes,18-29,<12 yrs,4,24,11
+2004,female,yes,50-59,12 yrs,9,51,12
+1990,female,yes,60+,12 yrs,,77,12
+1991,male,yes,50-59,>16 yrs,8,50,18
+2016,male,yes,60+,16 yrs,10,64,16
+1982,female,yes,18-29,12 yrs,5,25,12
+1982,male,yes,18-29,12 yrs,7,23,12
+2000,female,yes,40-49,16 yrs,6,47,16
+2014,female,yes,50-59,13-15 yrs,8,50,14
+2014,female,yes,50-59,12 yrs,4,54,12
+1994,male,yes,50-59,13-15 yrs,8,57,13
+2004,male,yes,60+,12 yrs,0,69,12
+1989,female,yes,60+,12 yrs,8,61,12
+1991,male,yes,60+,13-15 yrs,8,69,14
+1984,male,yes,30-39,12 yrs,7,37,12
+1982,male,yes,18-29,12 yrs,6,22,12
+1987,female,yes,60+,12 yrs,7,74,12
+2004,female,no,18-29,16 yrs,5,29,16
+2006,female,yes,30-39,16 yrs,5,38,16
+2012,female,yes,30-39,12 yrs,5,36,12
+2014,male,no,18-29,<12 yrs,3,25,10
+2016,male,yes,40-49,16 yrs,9,46,16
+1996,male,yes,18-29,12 yrs,5,25,12
+2012,male,yes,60+,12 yrs,5,77,12
+1993,male,yes,18-29,13-15 yrs,6,25,15
+2000,female,yes,40-49,,6,46,
+2016,female,yes,60+,12 yrs,9,60,12
+2004,male,yes,40-49,12 yrs,6,49,12
+2016,male,yes,40-49,13-15 yrs,6,46,14
+1998,male,yes,30-39,12 yrs,,32,12
+2008,female,yes,50-59,16 yrs,8,53,16
+1998,female,no,40-49,13-15 yrs,4,43,14
+2014,female,yes,18-29,>16 yrs,7,27,18
+1998,male,yes,30-39,13-15 yrs,5,37,13
+1987,female,yes,40-49,12 yrs,6,47,12
+1994,male,yes,30-39,12 yrs,7,30,12
+2004,male,yes,40-49,13-15 yrs,9,44,13
+2012,female,no,30-39,12 yrs,4,39,12
+2016,male,yes,30-39,12 yrs,1,37,12
+1982,male,yes,30-39,<12 yrs,2,30,11
+1989,female,yes,50-59,<12 yrs,5,51,11
+2012,male,yes,50-59,13-15 yrs,7,55,14
+1984,male,yes,30-39,13-15 yrs,3,35,15
+1982,male,yes,50-59,13-15 yrs,7,56,13
+1993,female,no,30-39,16 yrs,8,31,16
+1990,male,yes,60+,>16 yrs,,65,20
+2014,female,yes,30-39,>16 yrs,6,30,20
+1988,female,yes,18-29,12 yrs,5,21,12
+1989,male,yes,18-29,13-15 yrs,6,21,14
+2008,female,no,30-39,12 yrs,3,35,12
+1984,female,yes,60+,12 yrs,4,85,12
+1996,female,yes,60+,<12 yrs,4,68,9
+2004,female,yes,40-49,12 yrs,6,44,12
+2006,female,yes,60+,<12 yrs,6,85,10
+1982,female,yes,40-49,12 yrs,6,40,12
+2016,male,no,30-39,16 yrs,4,33,16
+1996,female,yes,60+,13-15 yrs,5,74,14
+2016,female,yes,60+,12 yrs,6,62,12
+2010,female,no,60+,>16 yrs,10,64,18
+2004,male,yes,30-39,12 yrs,6,38,12
+1988,male,yes,30-39,13-15 yrs,7,39,13
+2016,male,yes,60+,<12 yrs,5,77,2
+1996,female,yes,60+,12 yrs,8,63,12
+2012,male,yes,18-29,13-15 yrs,6,21,14
+2016,male,yes,60+,<12 yrs,4,75,6
+1994,female,yes,30-39,13-15 yrs,5,31,14
+1996,female,yes,40-49,13-15 yrs,8,41,14
+1982,female,yes,50-59,<12 yrs,5,51,10
+1994,female,yes,18-29,13-15 yrs,8,22,15
+2010,female,yes,60+,13-15 yrs,8,80,15
+1988,male,yes,60+,<12 yrs,,79,8
+2004,male,yes,30-39,12 yrs,6,35,12
+1984,female,yes,18-29,12 yrs,5,22,12
+2016,female,yes,18-29,13-15 yrs,6,29,13
+1989,female,yes,40-49,13-15 yrs,8,43,14
+2010,male,yes,40-49,12 yrs,5,46,12
+2000,male,yes,18-29,13-15 yrs,,26,13
+2006,male,yes,18-29,<12 yrs,6,28,11
+1987,female,yes,50-59,<12 yrs,6,53,9
+1989,female,yes,60+,<12 yrs,5,68,8
+2016,female,yes,50-59,>16 yrs,9,53,17
+1988,male,yes,60+,13-15 yrs,9,65,14
+1990,female,yes,30-39,13-15 yrs,8,31,15
+2016,female,yes,60+,13-15 yrs,10,80,15
+2004,male,yes,40-49,12 yrs,5,48,12
+2004,male,yes,60+,16 yrs,9,84,16
+2010,female,yes,50-59,13-15 yrs,7,58,13
+2012,female,no,50-59,12 yrs,4,50,12
+2004,female,yes,30-39,<12 yrs,3,33,7
+2016,female,yes,50-59,<12 yrs,4,53,11
+2012,female,yes,50-59,12 yrs,6,55,12
+1988,female,yes,50-59,<12 yrs,6,52,9
+2012,male,no,60+,13-15 yrs,9,71,14
+1987,male,yes,18-29,<12 yrs,5,23,8
+2010,female,yes,40-49,12 yrs,4,46,12
+1988,male,yes,50-59,13-15 yrs,4,56,13
+2010,male,yes,40-49,13-15 yrs,5,41,14
+1987,female,yes,40-49,<12 yrs,,47,9
+2016,male,yes,30-39,12 yrs,7,37,12
+2000,male,yes,40-49,12 yrs,5,44,12
+1978,male,yes,50-59,12 yrs,8,59,12
+2010,female,yes,18-29,12 yrs,6,21,12
+1987,male,no,18-29,>16 yrs,9,28,19
+1978,female,yes,60+,<12 yrs,3,74,8
+1982,female,yes,50-59,<12 yrs,7,54,11
+1978,female,yes,18-29,<12 yrs,2,21,10
+1978,female,yes,18-29,12 yrs,5,19,12
+2006,male,yes,40-49,>16 yrs,7,49,18
+2004,female,yes,18-29,13-15 yrs,9,27,14
+1984,female,yes,30-39,13-15 yrs,7,36,13
+2004,male,yes,50-59,>16 yrs,8,50,17
+2010,male,yes,50-59,>16 yrs,6,51,18
+2006,female,yes,50-59,<12 yrs,4,51,11
+1993,male,no,18-29,13-15 yrs,7,24,14
+2000,female,yes,40-49,12 yrs,4,47,12
+1982,female,yes,30-39,<12 yrs,,37,5
+1998,male,no,18-29,13-15 yrs,6,29,15
+2010,female,yes,60+,<12 yrs,8,67,11
+1987,female,yes,30-39,16 yrs,9,39,16
+2014,female,yes,60+,12 yrs,5,71,12
+1991,female,yes,40-49,12 yrs,4,41,12
+2000,male,yes,40-49,16 yrs,8,46,16
+2014,male,yes,30-39,12 yrs,4,33,12
+1990,male,yes,50-59,>16 yrs,8,57,17
+1987,male,yes,40-49,13-15 yrs,5,45,13
+2016,female,yes,30-39,13-15 yrs,6,37,15
+1987,female,yes,18-29,<12 yrs,1,28,11
+1989,male,yes,60+,<12 yrs,7,82,8
+1996,female,no,40-49,16 yrs,5,43,16
+1998,male,yes,50-59,>16 yrs,10,51,17
+1989,female,yes,30-39,>16 yrs,7,35,18
+2014,female,yes,50-59,13-15 yrs,10,55,15
+1982,male,yes,60+,12 yrs,7,70,12
+2010,female,yes,30-39,<12 yrs,5,39,8
+1996,female,yes,40-49,13-15 yrs,8,46,15
+2012,male,yes,60+,13-15 yrs,4,68,14
+1990,female,yes,30-39,13-15 yrs,7,33,14
+2014,female,yes,30-39,>16 yrs,7,36,18
+1994,male,yes,40-49,13-15 yrs,8,43,14
+1989,male,yes,18-29,<12 yrs,2,25,11
+2006,male,yes,50-59,13-15 yrs,5,51,14
+1987,female,yes,60+,<12 yrs,,65,7
+1984,female,yes,30-39,<12 yrs,6,34,10
+2008,female,yes,60+,12 yrs,6,76,12
+2014,female,yes,40-49,13-15 yrs,7,41,15
+2012,male,yes,30-39,<12 yrs,6,33,9
+1978,female,yes,60+,<12 yrs,4,72,8
+1996,female,yes,40-49,12 yrs,5,40,12
+1996,female,yes,30-39,>16 yrs,8,39,18
+1982,female,yes,30-39,16 yrs,10,30,16
+1987,male,yes,30-39,>16 yrs,10,30,20
+2012,male,yes,18-29,16 yrs,6,24,16
+2000,female,no,50-59,13-15 yrs,5,53,15
+1988,female,yes,50-59,12 yrs,8,59,12
+2008,female,yes,60+,13-15 yrs,9,72,14
+2008,male,yes,40-49,12 yrs,3,49,12
+1996,male,no,30-39,<12 yrs,4,36,6
+1998,female,yes,40-49,<12 yrs,1,48,4
+2006,male,yes,18-29,12 yrs,5,28,12
+2004,male,yes,18-29,13-15 yrs,5,21,15
+1978,female,yes,40-49,12 yrs,6,48,12
+1990,male,yes,40-49,13-15 yrs,7,41,15
+1984,female,yes,30-39,13-15 yrs,7,38,15
+1984,male,yes,30-39,13-15 yrs,9,36,15
+1982,female,no,30-39,13-15 yrs,7,34,14
+1982,female,yes,50-59,16 yrs,7,52,16
+2012,male,yes,18-29,12 yrs,5,24,12
+2016,male,yes,50-59,12 yrs,5,59,12
+1987,male,yes,18-29,16 yrs,,25,16
+1987,male,yes,60+,<12 yrs,2,75,4
+1998,female,yes,60+,<12 yrs,3,74,8
+1990,female,yes,40-49,>16 yrs,10,49,17
+1988,female,yes,18-29,13-15 yrs,3,28,14
+1984,female,yes,60+,<12 yrs,6,76,9
+2006,female,yes,60+,16 yrs,9,86,16
+1982,female,yes,30-39,12 yrs,2,33,12
+2004,female,yes,40-49,12 yrs,6,42,12
+1993,female,no,40-49,16 yrs,6,49,16
+2014,female,no,50-59,>16 yrs,7,57,20
+1978,female,no,30-39,12 yrs,7,38,12
+2014,female,yes,30-39,12 yrs,6,34,12
+1994,female,yes,18-29,13-15 yrs,6,28,13
+1988,female,yes,18-29,<12 yrs,4,27,10
+1996,female,yes,18-29,<12 yrs,6,28,11
+1984,female,yes,18-29,16 yrs,6,23,16
+2006,female,yes,50-59,<12 yrs,,55,9
+2010,female,yes,50-59,12 yrs,9,52,12
+2010,male,yes,60+,13-15 yrs,8,68,13
+1998,male,yes,18-29,<12 yrs,3,29,10
+2006,female,no,60+,<12 yrs,,89,5
+2016,female,yes,60+,>16 yrs,10,60,19
+2014,male,yes,30-39,<12 yrs,5,32,9
+1994,male,yes,30-39,13-15 yrs,5,39,13
+2010,female,no,60+,<12 yrs,,71,8
+1994,female,yes,60+,<12 yrs,,69,11
+1998,female,yes,18-29,13-15 yrs,6,20,14
+2006,male,yes,60+,>16 yrs,,77,20
+1990,female,yes,40-49,12 yrs,6,42,12
+1982,female,yes,60+,16 yrs,9,64,16
+1978,female,yes,60+,<12 yrs,1,61,8
+1993,female,yes,60+,<12 yrs,2,82,10
+1987,female,yes,40-49,<12 yrs,3,45,8
+1998,female,,40-49,12 yrs,5,48,12
+2016,female,yes,30-39,13-15 yrs,7,32,13
+2016,male,yes,30-39,13-15 yrs,7,31,14
+2010,male,yes,60+,<12 yrs,,67,6
+1994,female,yes,40-49,16 yrs,7,46,16
+2016,male,yes,60+,13-15 yrs,8,67,14
+1996,female,yes,40-49,13-15 yrs,1,41,13
+2000,male,yes,30-39,16 yrs,7,39,16
+2012,female,yes,60+,>16 yrs,9,69,18
+1990,male,yes,50-59,>16 yrs,9,53,18
+2004,female,yes,18-29,13-15 yrs,9,28,13
+2006,female,yes,18-29,16 yrs,6,27,16
+1998,male,yes,60+,16 yrs,,76,16
+2004,male,yes,50-59,13-15 yrs,6,50,14
+2010,female,no,40-49,13-15 yrs,6,46,14
+2016,female,yes,60+,12 yrs,6,75,12
+2004,female,yes,50-59,16 yrs,9,55,16
+1982,female,yes,18-29,12 yrs,6,29,12
+1993,male,yes,60+,>16 yrs,8,70,18
+2012,male,yes,60+,13-15 yrs,5,64,14
+2000,female,yes,60+,>16 yrs,10,79,18
+2000,female,yes,30-39,13-15 yrs,3,33,15
+1994,female,yes,60+,12 yrs,7,78,12
+1994,female,yes,60+,12 yrs,5,74,12
+1993,male,yes,30-39,>16 yrs,10,31,18
+2008,female,no,18-29,<12 yrs,0,25,11
+2006,female,yes,18-29,>16 yrs,8,28,18
+2014,female,yes,40-49,12 yrs,6,41,12
+1984,female,yes,30-39,13-15 yrs,7,32,13
+1982,female,yes,60+,<12 yrs,,61,8
+1994,female,yes,30-39,13-15 yrs,6,34,14
+2000,male,yes,30-39,16 yrs,7,36,16
+2000,male,yes,50-59,12 yrs,,57,12
+2006,male,yes,40-49,13-15 yrs,6,44,13
+2008,male,yes,50-59,16 yrs,10,56,16
+1978,female,yes,30-39,12 yrs,8,31,12
+1990,male,,50-59,<12 yrs,10,54,0
+2014,male,yes,60+,13-15 yrs,5,65,13
+2000,female,yes,18-29,13-15 yrs,4,25,14
+1987,male,yes,50-59,13-15 yrs,7,55,13
+1982,male,yes,30-39,12 yrs,5,36,12
+1987,female,yes,50-59,13-15 yrs,10,51,15
+2008,female,no,60+,>16 yrs,7,75,20
+1994,female,yes,40-49,16 yrs,8,42,16
+1984,female,yes,60+,<12 yrs,,76,9
+1987,male,no,30-39,16 yrs,7,31,16
+2000,female,yes,60+,,9,65,
+2014,female,yes,30-39,13-15 yrs,5,39,14
+1978,female,yes,60+,<12 yrs,2,76,8
+1993,female,yes,18-29,12 yrs,6,29,12
+1994,male,yes,60+,<12 yrs,4,80,7
+1994,female,yes,40-49,13-15 yrs,4,46,13
+2000,male,yes,40-49,16 yrs,9,45,16
+2000,female,yes,60+,13-15 yrs,8,66,15
+2016,female,yes,60+,16 yrs,10,80,16
+1998,male,yes,40-49,16 yrs,6,42,16
+2004,female,yes,60+,>16 yrs,10,62,19
+2006,male,no,40-49,>16 yrs,6,45,18
+1994,male,no,30-39,13-15 yrs,6,33,14
+1993,male,yes,18-29,12 yrs,5,20,12
+1996,male,yes,30-39,13-15 yrs,6,31,13
+1993,male,yes,18-29,12 yrs,4,20,12
+1998,male,no,30-39,13-15 yrs,10,37,15
+1991,female,yes,50-59,12 yrs,4,58,12
+2016,female,yes,18-29,16 yrs,9,22,16
+2008,female,yes,18-29,12 yrs,4,19,12
+1988,female,yes,60+,<12 yrs,4,79,9
+2014,male,yes,30-39,16 yrs,6,35,16
+2012,male,yes,50-59,13-15 yrs,6,57,13
+1990,male,yes,60+,<12 yrs,5,66,2
+1978,male,no,30-39,<12 yrs,4,37,6
+1978,female,yes,50-59,<12 yrs,2,58,8
+1991,female,yes,60+,13-15 yrs,,65,14
+1978,female,yes,30-39,16 yrs,8,37,16
+1978,male,yes,18-29,13-15 yrs,5,29,14
+1987,male,yes,30-39,<12 yrs,9,39,8
+2014,female,yes,60+,>16 yrs,7,76,20
+2008,female,yes,60+,<12 yrs,3,62,6
+2010,female,yes,60+,<12 yrs,,88,10
+1982,female,yes,18-29,<12 yrs,6,26,10
+1987,male,yes,50-59,16 yrs,7,55,16
+2008,female,yes,50-59,12 yrs,8,52,12
+1991,male,yes,60+,>16 yrs,,69,20
+1993,female,yes,40-49,13-15 yrs,9,48,13
+2004,male,yes,40-49,12 yrs,7,42,12
+1996,female,yes,18-29,<12 yrs,5,21,9
+2004,female,yes,60+,13-15 yrs,8,76,14
+2008,male,yes,60+,12 yrs,4,62,12
+2014,male,yes,40-49,13-15 yrs,8,40,14
+2004,male,no,60+,>16 yrs,9,75,20
+2014,male,yes,60+,<12 yrs,4,64,11
+2012,female,yes,30-39,16 yrs,5,37,16
+1996,male,yes,30-39,<12 yrs,4,30,9
+1990,female,yes,30-39,<12 yrs,4,30,8
+1990,male,yes,18-29,12 yrs,7,28,12
+1978,male,yes,60+,13-15 yrs,10,62,13
+1982,male,yes,50-59,12 yrs,9,54,12
+2004,female,yes,60+,13-15 yrs,7,65,15
+1991,male,yes,18-29,12 yrs,,25,12
+2004,female,yes,50-59,16 yrs,7,56,16
+2004,male,yes,18-29,13-15 yrs,6,28,14
+1994,female,yes,50-59,13-15 yrs,8,53,14
+1978,female,yes,30-39,12 yrs,6,34,12
+2000,female,yes,18-29,12 yrs,3,24,12
+1989,female,yes,60+,12 yrs,8,85,12
+1982,female,yes,40-49,16 yrs,10,40,16
+1998,male,yes,50-59,12 yrs,4,50,12
+1998,male,yes,40-49,<12 yrs,6,41,10
+1987,male,yes,60+,<12 yrs,5,72,6
+2012,female,yes,50-59,12 yrs,6,56,12
+2006,female,no,30-39,13-15 yrs,1,35,13
+2010,female,yes,18-29,13-15 yrs,3,20,13
+1993,female,yes,50-59,13-15 yrs,7,51,14
+1989,male,yes,30-39,<12 yrs,3,37,10
+1987,male,yes,18-29,<12 yrs,4,28,10
+2010,male,yes,40-49,12 yrs,6,45,12
+1996,female,yes,40-49,13-15 yrs,5,46,13
+1994,male,yes,60+,12 yrs,4,73,12
+1978,female,no,60+,16 yrs,6,73,16
+1994,female,yes,60+,>16 yrs,9,75,18
+1984,male,yes,60+,>16 yrs,7,74,17
+2016,female,yes,60+,13-15 yrs,3,89,15
+1984,female,yes,60+,>16 yrs,10,67,18
+1989,female,yes,40-49,13-15 yrs,7,46,15
+1987,male,yes,30-39,12 yrs,4,30,12
+1989,female,no,18-29,13-15 yrs,,28,15
+2014,male,yes,60+,12 yrs,6,65,12
+1988,male,yes,30-39,13-15 yrs,6,35,14
+2014,male,yes,60+,<12 yrs,5,78,8
+2008,male,yes,18-29,12 yrs,6,20,12
+2000,female,yes,30-39,13-15 yrs,7,34,14
+1994,female,yes,30-39,>16 yrs,9,31,19
+2000,female,yes,30-39,12 yrs,6,36,12
+1993,female,yes,60+,13-15 yrs,9,74,13
+1984,male,no,18-29,>16 yrs,8,20,18
+1984,female,no,60+,13-15 yrs,10,66,14
+2006,female,yes,40-49,12 yrs,6,45,12
+1989,female,yes,40-49,13-15 yrs,7,42,13
+2004,male,yes,50-59,13-15 yrs,6,55,14
+1978,male,no,60+,<12 yrs,8,69,4
+1987,female,yes,18-29,13-15 yrs,7,22,15
+1998,male,yes,50-59,13-15 yrs,6,59,13
+1993,male,yes,60+,13-15 yrs,4,72,14
+2004,female,yes,18-29,13-15 yrs,6,25,15
+1984,female,yes,40-49,12 yrs,6,43,12
+1996,female,yes,18-29,13-15 yrs,8,25,15
+1978,male,yes,40-49,<12 yrs,2,47,3
+1987,male,yes,30-39,<12 yrs,7,39,11
+2012,female,yes,50-59,>16 yrs,10,51,18
+1993,male,yes,60+,12 yrs,,69,12
+1989,female,yes,30-39,13-15 yrs,5,33,13
+2012,female,yes,50-59,16 yrs,10,59,16
+1998,male,yes,30-39,<12 yrs,2,36,11
+1998,female,yes,40-49,13-15 yrs,6,41,14
+2012,female,yes,40-49,>16 yrs,8,40,18
+1988,female,yes,30-39,16 yrs,8,39,16
+2006,female,yes,60+,13-15 yrs,7,70,13
+1978,male,yes,40-49,>16 yrs,9,44,20
+1990,male,yes,30-39,13-15 yrs,6,36,14
+1987,female,yes,60+,12 yrs,0,63,12
+1988,female,yes,60+,12 yrs,5,61,12
+1988,male,yes,18-29,12 yrs,10,29,12
+1988,female,yes,40-49,<12 yrs,,49,8
+2016,male,yes,50-59,12 yrs,5,55,12
+2010,female,yes,40-49,12 yrs,6,48,12
+2016,male,yes,50-59,12 yrs,5,58,12
+1987,female,no,50-59,<12 yrs,3,52,8
+1994,female,yes,50-59,16 yrs,10,53,16
+1991,female,yes,60+,12 yrs,7,61,12
+2000,female,yes,40-49,16 yrs,9,42,16
+1984,female,yes,30-39,13-15 yrs,5,34,14
+2016,male,yes,40-49,13-15 yrs,5,40,13
+1996,female,yes,18-29,13-15 yrs,7,29,15
+2016,female,yes,30-39,12 yrs,5,39,12
+1984,male,yes,18-29,>16 yrs,7,27,19
+1984,female,yes,60+,<12 yrs,3,63,7
+2008,male,yes,40-49,13-15 yrs,5,40,14
+2008,male,yes,60+,13-15 yrs,4,71,13
+1994,male,yes,18-29,13-15 yrs,6,23,13
+1988,male,yes,18-29,>16 yrs,7,29,17
+1978,male,yes,30-39,12 yrs,4,32,12
+2006,female,yes,40-49,13-15 yrs,8,49,13
+1978,female,yes,50-59,<12 yrs,1,59,8
+2004,male,yes,18-29,13-15 yrs,7,27,13
+2008,female,no,50-59,12 yrs,8,50,12
+1978,female,yes,18-29,12 yrs,6,23,12
+1989,male,yes,18-29,12 yrs,6,21,12
+2014,male,yes,40-49,>16 yrs,9,42,20
+1996,female,no,18-29,13-15 yrs,5,28,13
+1988,female,yes,18-29,12 yrs,5,25,12
+2014,female,yes,40-49,12 yrs,3,49,12
+1993,female,yes,40-49,13-15 yrs,4,47,14
+1993,male,yes,30-39,12 yrs,6,38,12
+2004,female,yes,30-39,13-15 yrs,7,32,14
+2000,female,yes,40-49,12 yrs,6,45,12
+1996,male,yes,60+,<12 yrs,,84,7
+1996,male,yes,60+,12 yrs,5,60,12
+2000,female,yes,40-49,12 yrs,,43,12
+2000,female,yes,18-29,12 yrs,6,26,12
+1991,male,yes,30-39,12 yrs,6,34,12
+2010,male,yes,18-29,>16 yrs,3,25,17
+1994,female,yes,50-59,13-15 yrs,8,59,13
+2004,male,yes,18-29,12 yrs,6,26,12
+1994,female,yes,40-49,<12 yrs,,42,11
+1990,male,yes,60+,16 yrs,9,70,16
+1982,female,yes,60+,<12 yrs,,68,3
+1994,male,yes,18-29,13-15 yrs,6,22,15
+2016,male,no,40-49,13-15 yrs,3,47,14
+1991,female,yes,60+,12 yrs,5,75,12
+1989,male,no,18-29,13-15 yrs,6,22,15
+1998,female,yes,40-49,12 yrs,7,41,12
+1987,female,yes,18-29,<12 yrs,1,22,9
+1996,female,yes,30-39,12 yrs,6,38,12
+1994,male,yes,40-49,>16 yrs,10,48,19
+2010,female,yes,30-39,12 yrs,5,33,12
+1989,female,yes,30-39,12 yrs,8,36,12
+2016,female,yes,40-49,16 yrs,5,42,16
+1988,male,yes,40-49,12 yrs,6,45,12
+1987,female,yes,60+,12 yrs,9,79,12
+1988,female,yes,30-39,12 yrs,6,32,12
+1994,male,yes,30-39,<12 yrs,6,33,10
+2004,male,no,18-29,<12 yrs,5,24,11
+2014,male,yes,50-59,13-15 yrs,6,59,13
+1978,female,yes,60+,13-15 yrs,6,64,15
+1998,female,yes,40-49,12 yrs,7,44,12
+2012,male,yes,18-29,<12 yrs,7,20,10
+1988,female,yes,40-49,<12 yrs,5,44,11
+1994,female,yes,60+,12 yrs,8,89,12
+1988,female,yes,30-39,12 yrs,7,30,12
+1982,male,yes,60+,12 yrs,7,60,12
+2016,male,yes,40-49,13-15 yrs,7,48,13
+1978,female,yes,30-39,<12 yrs,4,33,9
+2000,female,yes,60+,12 yrs,6,63,12
+1982,male,yes,40-49,<12 yrs,7,47,10
+1989,male,yes,50-59,>16 yrs,9,54,17
+1993,female,yes,30-39,<12 yrs,0,35,10
+1993,female,yes,30-39,12 yrs,6,39,12
+1993,female,yes,40-49,13-15 yrs,7,45,14
+1991,female,yes,30-39,12 yrs,8,34,12
+2012,male,yes,50-59,>16 yrs,8,52,20
+2016,female,yes,50-59,>16 yrs,2,50,18
+2014,male,yes,60+,16 yrs,6,70,16
+2010,female,yes,40-49,12 yrs,4,48,12
+2000,female,yes,60+,13-15 yrs,5,76,13
+1982,male,yes,18-29,12 yrs,3,29,12
+2006,male,yes,60+,<12 yrs,,73,3
+2010,male,yes,40-49,12 yrs,6,47,12
+2006,female,yes,18-29,12 yrs,5,22,12
+1991,female,yes,60+,12 yrs,7,68,12
+1987,female,yes,30-39,16 yrs,7,30,16
+2000,female,yes,60+,16 yrs,5,69,16
+2016,male,yes,50-59,13-15 yrs,4,51,15
+1990,male,yes,18-29,>16 yrs,9,27,18
+1978,male,yes,18-29,13-15 yrs,6,21,15
+1978,male,yes,40-49,13-15 yrs,8,44,13
+1987,male,yes,30-39,13-15 yrs,3,34,14
+1990,male,no,40-49,12 yrs,5,49,12
+1996,female,yes,50-59,13-15 yrs,5,51,14
+1987,female,yes,30-39,<12 yrs,6,31,11
+1994,male,yes,60+,<12 yrs,6,77,8
+2016,male,yes,60+,<12 yrs,4,78,10
+1994,female,yes,40-49,13-15 yrs,6,43,14
+2008,male,yes,30-39,16 yrs,5,36,16
+1987,male,yes,40-49,13-15 yrs,7,44,14
+1987,male,yes,40-49,16 yrs,5,43,16
+1989,male,yes,40-49,<12 yrs,,42,10
+1984,male,yes,40-49,<12 yrs,,46,3
+2010,male,yes,40-49,13-15 yrs,6,49,13
+1998,male,yes,30-39,>16 yrs,,31,17
+2010,female,yes,60+,13-15 yrs,6,75,14
+1991,male,yes,30-39,>16 yrs,9,39,18
+2006,female,yes,50-59,12 yrs,7,52,12
+2016,female,yes,30-39,13-15 yrs,5,37,14
+2016,female,yes,60+,12 yrs,7,83,12
+2012,male,yes,50-59,13-15 yrs,8,51,14
+1996,male,no,18-29,16 yrs,10,22,16
+2006,male,yes,50-59,>16 yrs,9,51,18
+1982,male,yes,30-39,16 yrs,7,32,16
+1987,male,yes,50-59,<12 yrs,,50,8
+1991,female,yes,30-39,12 yrs,3,33,12
+2008,female,yes,18-29,12 yrs,5,27,12
+2000,female,yes,18-29,12 yrs,3,24,12
+1984,male,yes,60+,12 yrs,6,62,12
+2016,female,yes,60+,12 yrs,6,65,12
+1978,male,yes,30-39,13-15 yrs,9,33,14
+1988,female,yes,40-49,13-15 yrs,7,45,14
+2014,female,yes,18-29,<12 yrs,2,22,10
+1987,male,yes,30-39,16 yrs,8,31,16
+2012,male,yes,60+,16 yrs,9,65,16
+1990,male,yes,18-29,13-15 yrs,4,26,13
+1984,male,yes,60+,12 yrs,6,60,12
+2014,male,yes,40-49,12 yrs,,40,12
+2004,female,yes,50-59,16 yrs,8,51,16
+1996,male,yes,18-29,16 yrs,7,25,16
+1994,female,yes,60+,12 yrs,3,61,12
+2012,male,yes,30-39,<12 yrs,4,31,11
+1989,female,yes,50-59,12 yrs,6,52,12
+1994,female,yes,30-39,12 yrs,5,34,12
+1978,female,yes,18-29,12 yrs,4,24,12
+1978,female,yes,30-39,13-15 yrs,4,33,14
+1998,female,yes,50-59,<12 yrs,3,56,10
+1994,female,yes,60+,12 yrs,10,66,12
+2012,female,no,40-49,16 yrs,3,45,16
+2016,female,yes,50-59,16 yrs,10,51,16
+1994,female,yes,60+,<12 yrs,,83,8
+1996,female,yes,60+,<12 yrs,5,70,10
+1993,male,yes,40-49,<12 yrs,3,49,7
+2016,female,yes,40-49,16 yrs,8,49,16
+1996,female,yes,60+,<12 yrs,1,84,8
+2010,male,yes,60+,16 yrs,10,73,16
+1998,female,yes,30-39,12 yrs,7,30,12
+1994,female,yes,60+,<12 yrs,,77,8
+1996,male,yes,40-49,13-15 yrs,7,41,14
+1982,male,yes,60+,<12 yrs,,79,7
+1991,female,yes,30-39,12 yrs,9,35,12
+2016,male,yes,18-29,13-15 yrs,6,27,14
+1990,female,yes,18-29,12 yrs,5,23,12
+1989,male,yes,40-49,13-15 yrs,10,42,15
+1987,female,yes,60+,12 yrs,5,68,12
+2012,male,yes,50-59,13-15 yrs,6,57,14
+1989,female,yes,40-49,>16 yrs,9,47,18
+2000,male,yes,50-59,12 yrs,4,56,12
+1982,female,yes,18-29,13-15 yrs,7,27,15
+1991,male,yes,60+,<12 yrs,8,82,10
+1987,female,yes,50-59,12 yrs,6,59,12
+1994,female,yes,40-49,<12 yrs,5,40,10
+1978,female,yes,40-49,<12 yrs,3,48,8
+2008,male,yes,60+,<12 yrs,4,76,6
+2010,male,yes,50-59,<12 yrs,5,52,10
+1996,male,yes,50-59,16 yrs,6,50,16
+1982,female,yes,60+,<12 yrs,8,68,11
+2000,male,yes,40-49,16 yrs,10,44,16
+2008,male,yes,30-39,13-15 yrs,7,32,14
+2016,male,yes,50-59,16 yrs,5,56,16
+1982,female,yes,40-49,<12 yrs,4,44,8
+1998,male,yes,18-29,12 yrs,8,20,12
+2006,male,yes,60+,>16 yrs,8,69,18
+1994,male,yes,40-49,16 yrs,10,40,16
+1984,female,yes,60+,>16 yrs,8,66,18
+2012,female,yes,50-59,<12 yrs,0,57,9
+1994,male,yes,60+,16 yrs,7,71,16
+1990,male,yes,18-29,12 yrs,4,24,12
+1978,female,yes,18-29,12 yrs,5,21,12
+1982,male,yes,18-29,13-15 yrs,3,28,14
+1982,female,yes,50-59,13-15 yrs,6,53,14
+1984,female,yes,40-49,<12 yrs,9,48,11
+1987,male,yes,40-49,>16 yrs,5,42,20
+1996,female,yes,30-39,12 yrs,2,36,12
+2000,female,yes,50-59,<12 yrs,6,55,11
+1998,female,yes,18-29,13-15 yrs,7,26,14
+1982,male,yes,30-39,<12 yrs,1,39,11
+2006,female,no,60+,12 yrs,,65,12
+1993,female,yes,18-29,>16 yrs,8,29,18
+1989,female,yes,30-39,16 yrs,5,30,16
+2000,female,yes,50-59,12 yrs,7,59,12
+1991,male,yes,60+,12 yrs,6,70,12
+1994,female,yes,40-49,>16 yrs,10,43,18
+1984,female,yes,50-59,16 yrs,7,52,16
+1996,female,yes,18-29,13-15 yrs,6,29,13
+2016,male,yes,30-39,16 yrs,5,33,16
+2008,female,yes,60+,<12 yrs,3,63,8
+1993,female,yes,30-39,16 yrs,1,31,16
+2008,female,no,30-39,16 yrs,8,30,16
+1996,female,yes,30-39,<12 yrs,5,31,11
+1982,male,yes,18-29,>16 yrs,9,29,20
+2004,male,yes,40-49,16 yrs,7,40,16
+2010,female,yes,40-49,16 yrs,8,46,16
+1984,male,yes,18-29,12 yrs,2,24,12
+2010,female,yes,40-49,16 yrs,10,47,16
+1978,female,yes,60+,16 yrs,7,79,16
+1996,female,yes,60+,<12 yrs,4,74,10
+1998,female,yes,18-29,12 yrs,5,25,12
+2008,male,yes,40-49,12 yrs,5,47,12
+2012,male,yes,18-29,<12 yrs,8,21,11
+2016,female,yes,30-39,12 yrs,6,31,12
+1996,female,yes,50-59,>16 yrs,9,53,18
+1996,male,yes,30-39,>16 yrs,8,39,17
+1978,female,yes,18-29,16 yrs,6,24,16
+2008,male,no,40-49,>16 yrs,6,42,18
+1984,female,yes,60+,13-15 yrs,10,60,14
+1990,female,yes,60+,16 yrs,9,72,16
+2006,female,yes,40-49,13-15 yrs,6,49,13
+2006,female,yes,40-49,12 yrs,3,45,12
+1994,female,yes,60+,12 yrs,8,78,12
+1998,female,yes,60+,12 yrs,6,69,12
+1996,male,yes,60+,13-15 yrs,10,64,15
+2010,female,yes,50-59,>16 yrs,9,55,18
+1978,male,yes,50-59,>16 yrs,10,53,20
+2008,male,yes,60+,>16 yrs,8,68,18
+1982,male,yes,60+,13-15 yrs,7,60,14
+1994,female,yes,18-29,16 yrs,5,26,16
+1982,female,yes,30-39,12 yrs,6,38,12
+1994,female,no,18-29,>16 yrs,0,25,17
+2016,female,yes,50-59,13-15 yrs,4,51,15
+2008,male,yes,18-29,13-15 yrs,6,19,13
+2016,female,yes,60+,>16 yrs,7,73,18
+1982,male,yes,60+,12 yrs,8,80,12
+1987,male,yes,18-29,12 yrs,4,21,12
+1989,male,yes,30-39,>16 yrs,10,36,20
+2004,female,yes,30-39,16 yrs,9,38,16
+2012,male,yes,60+,12 yrs,5,62,12
+1987,female,yes,18-29,13-15 yrs,8,21,14
+2000,female,yes,60+,<12 yrs,7,72,5
+1987,female,yes,40-49,12 yrs,6,47,12
+1993,female,yes,60+,13-15 yrs,7,69,13
+1982,male,yes,18-29,12 yrs,2,23,12
+1982,female,yes,40-49,<12 yrs,7,42,10
+2016,male,yes,30-39,12 yrs,4,32,12
+1988,female,yes,60+,12 yrs,1,89,12
+2014,female,yes,40-49,12 yrs,8,43,12
+1989,male,yes,50-59,12 yrs,6,50,12
+1993,female,no,40-49,16 yrs,5,46,16
+1998,female,yes,30-39,12 yrs,6,39,12
+2008,female,yes,60+,16 yrs,9,81,16
+1988,male,yes,30-39,12 yrs,7,34,12
+2000,female,yes,60+,>16 yrs,10,63,19
+2014,male,no,18-29,16 yrs,5,25,16
+1994,female,no,50-59,16 yrs,4,55,16
+1988,male,yes,60+,<12 yrs,5,75,6
+2016,male,yes,60+,12 yrs,6,65,12
+1978,female,yes,30-39,>16 yrs,8,34,18
+2016,male,yes,60+,>16 yrs,5,69,18
+1998,male,yes,30-39,13-15 yrs,6,30,14
+1987,female,no,18-29,16 yrs,6,26,16
+1996,male,yes,60+,<12 yrs,2,75,11
+1982,male,yes,18-29,16 yrs,7,24,16
+1988,male,yes,30-39,13-15 yrs,6,37,14
+1989,female,yes,18-29,<12 yrs,6,21,11
+1993,female,yes,30-39,13-15 yrs,6,33,13
+1982,female,yes,18-29,<12 yrs,2,29,7
+1989,male,yes,30-39,12 yrs,5,34,12
+2016,male,yes,60+,16 yrs,9,60,16
+1994,female,yes,50-59,<12 yrs,3,53,10
+1994,female,yes,50-59,16 yrs,8,57,16
+2000,male,yes,18-29,<12 yrs,2,19,10
+2016,female,yes,50-59,>16 yrs,8,57,20
+1991,male,yes,30-39,16 yrs,,37,16
+1984,female,yes,40-49,<12 yrs,6,48,9
+2014,female,yes,30-39,12 yrs,6,31,12
+1984,female,yes,18-29,12 yrs,6,21,12
+1982,male,yes,18-29,12 yrs,4,27,12
+2004,female,yes,40-49,>16 yrs,7,48,18
+1982,male,yes,18-29,13-15 yrs,8,21,14
+2006,female,yes,60+,12 yrs,5,69,12
+1987,female,yes,50-59,>16 yrs,7,53,17
+1994,male,yes,30-39,12 yrs,5,37,12
+1993,male,yes,50-59,<12 yrs,,52,6
+1982,female,yes,50-59,<12 yrs,,53,9
+2016,female,yes,18-29,12 yrs,5,28,12
+2000,female,yes,50-59,13-15 yrs,6,50,15
+1978,male,yes,50-59,16 yrs,9,58,16
+1994,female,yes,18-29,16 yrs,6,25,16
+1982,female,yes,30-39,>16 yrs,7,36,17
+1993,male,yes,60+,12 yrs,8,87,12
+1982,female,yes,18-29,<12 yrs,2,27,7
+1994,male,yes,40-49,16 yrs,9,45,16
+1991,female,yes,18-29,<12 yrs,2,28,8
+1978,female,yes,18-29,13-15 yrs,8,20,13
+1982,male,yes,50-59,<12 yrs,6,54,8
+1988,female,yes,50-59,12 yrs,8,53,12
+2016,female,yes,30-39,13-15 yrs,7,39,13
+2012,male,no,30-39,>16 yrs,5,35,18
+1994,male,yes,18-29,<12 yrs,2,25,11
+1998,female,yes,60+,13-15 yrs,9,64,15
+2004,male,yes,30-39,12 yrs,8,36,12
+1996,female,yes,50-59,12 yrs,5,56,12
+1994,male,yes,30-39,12 yrs,5,38,12
+1996,male,yes,60+,<12 yrs,2,72,10
+2006,male,yes,60+,<12 yrs,,74,10
+1988,female,yes,18-29,<12 yrs,2,22,11
+1991,female,yes,30-39,12 yrs,7,31,12
+2004,female,yes,60+,12 yrs,8,63,12
+1978,female,yes,40-49,13-15 yrs,5,45,15
+1998,male,yes,50-59,<12 yrs,1,54,3
+2006,male,yes,50-59,12 yrs,6,50,12
+2016,female,yes,60+,13-15 yrs,10,68,13
+1987,female,yes,30-39,12 yrs,6,34,12
+2006,female,yes,40-49,13-15 yrs,7,43,14
+1990,male,yes,30-39,>16 yrs,7,38,20
+2016,male,no,60+,12 yrs,5,77,12
+1993,female,yes,40-49,13-15 yrs,6,46,13
+2006,female,yes,60+,12 yrs,8,70,12
+1982,female,yes,40-49,<12 yrs,7,41,11
+2010,female,yes,50-59,16 yrs,4,56,16
+1978,female,yes,60+,16 yrs,6,73,16
+1991,female,yes,50-59,16 yrs,10,50,16
+2010,female,no,30-39,<12 yrs,,38,0
+2004,male,yes,60+,>16 yrs,9,69,18
+1984,male,yes,18-29,13-15 yrs,4,24,13
+2014,female,yes,18-29,12 yrs,6,29,12
+1978,female,yes,30-39,<12 yrs,3,34,8
+1984,female,yes,60+,<12 yrs,5,72,10
+1987,male,yes,18-29,<12 yrs,2,29,11
+2016,male,yes,50-59,16 yrs,9,53,16
+1990,male,no,50-59,16 yrs,9,54,16
+1998,female,yes,40-49,12 yrs,6,45,12
+1987,female,yes,30-39,16 yrs,7,37,16
+1998,female,yes,30-39,13-15 yrs,7,30,13
+2006,male,yes,40-49,16 yrs,,44,16
+1984,female,yes,60+,12 yrs,5,84,12
+1987,male,yes,40-49,12 yrs,6,46,12
+1984,female,yes,60+,<12 yrs,7,63,10
+1998,male,yes,18-29,12 yrs,6,19,12
+1987,female,yes,40-49,<12 yrs,7,42,10
+2016,female,yes,50-59,16 yrs,7,52,16
+1994,female,yes,50-59,13-15 yrs,,58,13
+2014,female,yes,40-49,12 yrs,7,41,12
+2006,female,yes,40-49,13-15 yrs,7,47,14
+1998,male,yes,30-39,12 yrs,4,30,12
+2012,female,yes,40-49,13-15 yrs,8,45,15
+1982,female,yes,40-49,16 yrs,10,40,16
+1984,male,no,60+,12 yrs,8,75,12
+2012,male,yes,60+,13-15 yrs,8,64,14
+1998,female,yes,30-39,12 yrs,5,32,12
+2014,female,yes,40-49,13-15 yrs,5,41,14
+1978,female,yes,50-59,<12 yrs,6,57,10
+1996,female,yes,40-49,16 yrs,7,40,16
+1982,male,yes,18-29,13-15 yrs,7,28,14
+1990,female,yes,60+,<12 yrs,,75,7
+2004,female,yes,40-49,<12 yrs,5,47,9
+1984,male,yes,60+,<12 yrs,4,68,1
+2016,female,yes,60+,16 yrs,7,62,16
+2000,male,yes,18-29,>16 yrs,7,26,18
+1989,female,no,30-39,<12 yrs,2,39,5
+1989,male,no,18-29,13-15 yrs,6,20,13
+1987,male,yes,40-49,16 yrs,8,45,16
+2000,female,yes,60+,<12 yrs,5,60,11
+2008,female,yes,50-59,>16 yrs,5,53,18
+2014,female,yes,60+,<12 yrs,6,76,9
+1987,female,yes,30-39,13-15 yrs,5,38,13
+1996,male,yes,40-49,13-15 yrs,6,40,14
+1987,male,yes,40-49,<12 yrs,2,46,6
+2016,male,yes,30-39,13-15 yrs,7,38,14
+2004,male,yes,40-49,16 yrs,9,47,16
+1982,male,yes,18-29,<12 yrs,8,22,11
+1996,female,yes,30-39,13-15 yrs,6,31,14
+2004,female,yes,30-39,16 yrs,6,31,16
+2012,female,no,30-39,<12 yrs,3,33,9
+1984,female,yes,50-59,<12 yrs,0,56,5
+2006,female,yes,40-49,<12 yrs,4,42,9
+2016,male,no,50-59,<12 yrs,7,54,9
+1996,male,yes,30-39,16 yrs,8,35,16
+2012,female,yes,60+,>16 yrs,10,70,17
+1978,female,yes,18-29,12 yrs,4,24,12
+2012,male,yes,50-59,12 yrs,5,53,12
+1993,female,yes,60+,12 yrs,4,66,12
+2004,female,yes,40-49,13-15 yrs,6,44,14
+1984,female,yes,30-39,12 yrs,5,37,12
+1991,female,yes,50-59,12 yrs,,57,12
+2012,male,yes,60+,>16 yrs,10,64,18
+1978,female,yes,30-39,16 yrs,9,30,16
+1987,male,yes,30-39,16 yrs,9,38,16
+2004,female,yes,50-59,12 yrs,7,57,12
+1994,female,yes,18-29,12 yrs,5,27,12
+1984,female,yes,60+,<12 yrs,,80,10
+1994,male,yes,30-39,13-15 yrs,6,31,14
+2010,male,yes,30-39,12 yrs,7,34,12
+2000,male,no,18-29,13-15 yrs,5,26,13
+2012,female,yes,60+,12 yrs,9,71,12
+2006,female,no,40-49,16 yrs,8,40,16
+1996,female,yes,18-29,<12 yrs,5,27,11
+1984,female,yes,50-59,13-15 yrs,4,51,13
+1994,female,yes,40-49,13-15 yrs,4,49,13
+1996,female,yes,60+,13-15 yrs,10,76,14
+2010,male,yes,50-59,13-15 yrs,6,55,13
+1987,female,yes,18-29,13-15 yrs,7,29,14
+2006,female,yes,18-29,13-15 yrs,7,21,15
+1987,male,yes,60+,12 yrs,7,77,12
+2014,male,yes,60+,13-15 yrs,6,66,15
+1996,male,yes,30-39,12 yrs,5,31,12
+1996,male,yes,18-29,12 yrs,4,23,12
+2004,male,yes,40-49,<12 yrs,8,45,11
+1984,female,yes,50-59,16 yrs,6,51,16
+1994,female,yes,60+,>16 yrs,10,60,20
+2004,female,yes,60+,13-15 yrs,6,71,15
+2000,female,no,18-29,<12 yrs,3,19,11
+2016,female,yes,60+,13-15 yrs,9,61,14
+1994,female,no,50-59,16 yrs,3,59,16
+1991,male,yes,18-29,12 yrs,8,29,12
+1978,female,yes,18-29,12 yrs,7,29,12
+2008,male,yes,50-59,>16 yrs,8,59,18
+1991,female,,,,,,
+2012,female,yes,60+,13-15 yrs,7,60,15
+1987,female,yes,40-49,<12 yrs,4,42,10
+2016,male,no,50-59,12 yrs,3,52,12
+2014,female,yes,60+,16 yrs,5,63,16
+1990,female,yes,50-59,12 yrs,,52,12
+2010,male,no,18-29,13-15 yrs,3,19,13
+1998,female,yes,40-49,>16 yrs,6,48,20
+1978,female,yes,18-29,12 yrs,6,25,12
+1984,female,no,30-39,16 yrs,7,37,16
+1982,female,yes,50-59,16 yrs,5,50,16
+1982,female,yes,40-49,12 yrs,6,41,12
+1990,female,yes,50-59,>16 yrs,9,52,18
+2012,male,yes,60+,13-15 yrs,3,61,15
+2012,male,yes,30-39,12 yrs,4,33,12
+1998,female,yes,50-59,12 yrs,8,54,12
+2016,female,no,40-49,12 yrs,1,44,12
+2010,male,yes,60+,12 yrs,4,83,12
+2006,male,yes,30-39,16 yrs,8,34,16
+2010,female,yes,40-49,>16 yrs,8,41,18
+2000,male,yes,50-59,>16 yrs,8,50,17
+1994,female,yes,30-39,<12 yrs,2,31,8
+1982,female,no,50-59,13-15 yrs,7,59,13
+2012,female,yes,40-49,13-15 yrs,5,45,14
+2004,male,yes,60+,12 yrs,6,70,12
+1978,male,yes,60+,16 yrs,9,66,16
+2014,female,yes,30-39,>16 yrs,5,38,17
+2004,female,no,40-49,16 yrs,9,45,16
+1996,female,yes,60+,<12 yrs,6,75,5
+2012,male,yes,18-29,16 yrs,9,22,16
+1994,female,yes,50-59,12 yrs,4,51,12
+1978,male,yes,18-29,13-15 yrs,6,29,15
+1996,male,yes,50-59,<12 yrs,3,55,10
+1996,female,yes,18-29,16 yrs,7,29,16
+1984,male,yes,30-39,13-15 yrs,6,34,14
+1994,male,yes,40-49,12 yrs,5,43,12
+1998,male,yes,18-29,13-15 yrs,7,28,14
+1994,male,yes,30-39,<12 yrs,7,34,11
+2010,male,yes,30-39,13-15 yrs,5,37,13
+1987,female,yes,18-29,<12 yrs,6,28,9
+1988,female,yes,60+,12 yrs,6,61,12
+1988,female,yes,30-39,13-15 yrs,5,38,13
+1996,female,yes,18-29,13-15 yrs,,26,13
+2016,male,yes,30-39,<12 yrs,2,32,9
+1991,male,yes,40-49,<12 yrs,5,44,11
+2010,female,yes,40-49,13-15 yrs,8,43,13
+1990,female,yes,30-39,13-15 yrs,8,35,14
+1993,male,no,40-49,>16 yrs,8,40,18
+2012,female,yes,40-49,>16 yrs,8,40,18
+1988,female,no,18-29,<12 yrs,,23,6
+1989,male,yes,40-49,<12 yrs,,47,4
+2004,male,no,30-39,>16 yrs,5,32,17
+1982,male,no,30-39,<12 yrs,2,35,9
+1990,male,no,60+,,,74,
+2016,male,yes,40-49,>16 yrs,9,47,18
+1998,female,yes,50-59,16 yrs,8,51,16
+2010,male,yes,18-29,12 yrs,5,26,12
+1993,female,yes,60+,13-15 yrs,,76,14
+2016,male,yes,30-39,>16 yrs,10,39,18
+2000,female,yes,40-49,16 yrs,9,41,16
+2004,female,yes,60+,<12 yrs,8,70,9
+2010,male,yes,40-49,12 yrs,6,41,12
+2016,female,yes,18-29,12 yrs,5,21,12
+1988,female,yes,50-59,<12 yrs,6,50,11
+2016,female,yes,50-59,13-15 yrs,6,57,14
+1994,female,yes,40-49,12 yrs,5,44,12
+2000,male,yes,50-59,12 yrs,5,52,12
+2014,male,yes,60+,<12 yrs,3,87,10
+2012,female,yes,60+,>16 yrs,8,61,17
+1990,female,yes,18-29,12 yrs,5,22,12
+2016,female,no,60+,>16 yrs,7,61,17
+1982,female,yes,60+,<12 yrs,4,68,8
+1978,female,yes,18-29,12 yrs,5,21,12
+1990,female,yes,40-49,16 yrs,7,47,16
+1998,female,yes,60+,<12 yrs,3,83,8
+1978,male,yes,60+,<12 yrs,0,60,7
+1996,female,yes,40-49,12 yrs,6,41,12
+2016,male,yes,40-49,16 yrs,7,43,16
+1996,female,yes,30-39,12 yrs,5,33,12
+1991,female,yes,30-39,<12 yrs,9,37,9
+1998,male,yes,60+,<12 yrs,,70,3
+1994,female,yes,40-49,13-15 yrs,7,48,13
+1978,female,yes,60+,12 yrs,10,61,12
+1978,male,yes,18-29,16 yrs,6,24,16
+1978,female,yes,18-29,13-15 yrs,6,26,15
+1990,female,yes,18-29,13-15 yrs,6,25,13
+1994,female,yes,50-59,12 yrs,9,57,12
+1984,female,yes,30-39,13-15 yrs,5,31,13
+1991,male,no,40-49,>16 yrs,9,44,17
+1990,female,yes,60+,16 yrs,6,78,16
+1996,male,yes,18-29,13-15 yrs,2,28,15
+1989,male,yes,60+,12 yrs,8,64,12
+1991,male,yes,60+,12 yrs,6,63,12
+1978,female,yes,18-29,12 yrs,6,27,12
+1998,male,yes,40-49,16 yrs,7,48,16
+1996,female,yes,50-59,<12 yrs,3,56,3
+1987,male,yes,60+,13-15 yrs,5,68,14
+1982,female,yes,50-59,<12 yrs,7,58,10
+1988,female,no,50-59,12 yrs,5,50,12
+1990,female,yes,40-49,13-15 yrs,7,49,14
+1996,female,yes,,13-15 yrs,7,,14
+1982,female,yes,30-39,<12 yrs,6,34,10
+1978,female,yes,18-29,12 yrs,8,28,12
+1994,female,yes,30-39,13-15 yrs,6,37,14
+1998,female,yes,60+,12 yrs,8,72,12
+1989,male,yes,50-59,13-15 yrs,8,58,14

@@ -1,0 +1,8 @@
+dataset,name,requests,zone,min_mask,all_pct_of_min
+rd_aerhealthinsurance+,HealthIns,100,9.0,4.52,199.11504424778764
+rd_crimedatasetspoliceshootingstbldf+,PoliceShootings,100,9.0,7.0,128.57142857142858
+rd_cardatagssvocab+,GSSvocab,100,7.0,6.11,114.56628477905073
+rd_openintrocomics+,Comics,100,7.0,6.0,116.66666666666667
+rd_aergss7402+,GSS7402,100,6.11,3.9,156.66666666666666
+rd_ecdatvietnamh+,VietNamH,100,8.0,8.0,100.0
+rd_insurancedatadataohlsson+,Ohlsson,100,8.0,4.27,187.3536299765808

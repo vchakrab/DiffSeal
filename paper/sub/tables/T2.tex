@@ -1,0 +1,20 @@
+\definecolor{zebrablue}{RGB}{234,240,248}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}\setlength{\extrarowheight}{2.4pt}
+\begin{tabular}{@{}llrrrrcrr!{\vrule width 0.9pt}rrrrrrrrrrr!{\vrule width 0.9pt}rcrrrrrrrr@{}}
+\toprule
+ & \multicolumn{8}{c!{\vrule width 0.9pt}}{Dataset} & \multicolumn{11}{c!{\vrule width 0.9pt}}{Overheads of a request} & \multicolumn{10}{c}{Requests (\%) above $\alpha P$} \\
+\cmidrule(lr){2-9}\cmidrule(lr){10-20}\cmidrule(l){21-30}
+ & & & & & & & & & \multicolumn{2}{c}{Hypergr.} & \multicolumn{5}{c}{Time (ms)} & Offl. & \multicolumn{3}{c!{\vrule width 0.9pt}}{Memory (KB)} & \multicolumn{2}{c}{Model} & \multicolumn{4}{c}{Imputer} & \multicolumn{4}{c}{HoloClean} \\
+\cmidrule(lr){10-11}\cmidrule(lr){12-16}\cmidrule(lr){17-17}\cmidrule(lr){18-20}\cmidrule(lr){21-22}\cmidrule(lr){23-26}\cmidrule(l){27-30}
+\rule{0pt}{8pt} & Content & Tuples & Attr. & $|\Sigma|$ & Tgt. & $P$ & Dens. & $|\Mdet|$ & $|V|$ & $|E|$ & Min & E & G & E$_\delta$ & G$_\delta$ & E (s) & Min & E & G & One & Min/E/G & One & Min & E & G & One & Min & E & G \\
+\midrule
+HealthIns & Health insurance & 8{,}802 & 11 & 41 & 3 & .28--.54 & 2.1 & 4.5 & 10 & 32 & 26.7 & 19.7 & 18.2 & 176 & 29.0 & 0.9 & 426 & 69.6 & 448 & \cellcolor[RGB]{219,219,219}16 & 0 & \cellcolor[RGB]{218,218,218}16 & \cellcolor[RGB]{246,246,246}2.3 & \cellcolor[RGB]{240,240,240}6.5 & \cellcolor[RGB]{240,240,240}6.5 & \cellcolor[RGB]{238,238,238}7 & 0 & 0 & 0 \\
+\rowcolor{zebrablue}PoliceShootings & Police shootings & 6{,}421 & 12 & 38 & 2 & .16--.52 & 1.3 & 7.0 & 10 & 34 & 20.0 & 16.1 & 18.2 & 222 & 26.3 & 1.0 & 422 & 67.1 & 496 & \cellcolor[RGB]{119,119,119}\textcolor{white}{47} & 0 & \cellcolor[RGB]{179,179,179}30 & \cellcolor[RGB]{242,242,242}4.8 & \cellcolor[RGB]{240,240,240}6.0 & \cellcolor[RGB]{241,241,241}5.7 & \cellcolor[RGB]{192,192,192}26 & 0 & 0 & 0 \\
+GSSvocab & Social survey & 28{,}867 & 8 & 103 & 6 & .07--.57 & 4.2 & 6.1 & 8 & 52 & 53.0 & 32.0 & 53.9 & 214 & 82.4 & 10.6 & 516 & 151 & 788 & \cellcolor[RGB]{108,108,108}\textcolor{white}{50} & 0 & \cellcolor[RGB]{123,123,123}\textcolor{white}{46} & 0 & \cellcolor[RGB]{248,248,248}0.7 & \cellcolor[RGB]{249,249,249}0.3 & \cellcolor[RGB]{138,138,138}\textcolor{white}{41} & 0 & \cellcolor[RGB]{248,248,248}1 & \cellcolor[RGB]{248,248,248}1 \\
+\rowcolor{zebrablue}Comics & Comic characters & 21{,}821 & 8 & 59 & 4 & .27--.50 & 3.9 & 6.0 & 8 & 47 & 35.0 & 22.5 & 25.9 & 140 & 42.9 & 1.6 & 450 & 85.8 & 527 & \cellcolor[RGB]{214,214,214}18 & 0 & \cellcolor[RGB]{222,222,222}14 & 0 & \cellcolor[RGB]{243,243,243}4.3 & \cellcolor[RGB]{245,245,245}3.0 & \cellcolor[RGB]{236,236,236}8 & \cellcolor[RGB]{236,236,236}8 & \cellcolor[RGB]{236,236,236}8 & \cellcolor[RGB]{240,240,240}6 \\
+GSS7402 & Women (GSS) & 9{,}120 & 9 & 21 & 4 & .19--.59 & 1.3 & 3.9 & 7 & 15 & 12.2 & 9.7 & 10.1 & 59.6 & 13.4 & 0.1 & 394 & 28.8 & 409 & \cellcolor[RGB]{223,223,223}14 & 0 & \cellcolor[RGB]{233,233,233}9.8 & \cellcolor[RGB]{247,247,247}1.1 & \cellcolor[RGB]{243,243,243}4.4 & \cellcolor[RGB]{243,243,243}4.2 & \cellcolor[RGB]{236,236,236}8 & \cellcolor[RGB]{245,245,245}3 & \cellcolor[RGB]{245,245,245}3 & \cellcolor[RGB]{243,243,243}4 \\
+\rowcolor{zebrablue}VietNamH & Households & 5{,}999 & 9 & 46 & 4 & .18--.59 & 3.6 & 8.0 & 9 & 44 & 24.5 & 18.6 & 31.5 & 399 & 48.8 & 2.2 & 432 & 64.8 & 647 & \cellcolor[RGB]{137,137,137}\textcolor{white}{41} & 0 & \cellcolor[RGB]{185,185,185}28 & 0 & \cellcolor[RGB]{247,247,247}1.7 & \cellcolor[RGB]{247,247,247}1.6 & \cellcolor[RGB]{148,148,148}38 & 0 & \cellcolor[RGB]{243,243,243}4 & \cellcolor[RGB]{243,243,243}4 \\
+Ohlsson & Motor insurance & 64{,}548 & 9 & 47 & 4 & .06--.30 & 1.7 & 4.3 & 9 & 41 & 38.1 & 23.7 & 23.4 & 83.7 & 30.6 & 1.2 & 439 & 75.7 & 457 & \cellcolor[RGB]{228,228,228}12 & 0 & \cellcolor[RGB]{234,234,234}9.1 & \cellcolor[RGB]{247,247,247}1.7 & \cellcolor[RGB]{244,244,244}4.0 & \cellcolor[RGB]{247,247,247}1.8 & \cellcolor[RGB]{247,247,247}2 & \cellcolor[RGB]{236,236,236}8 & \cellcolor[RGB]{245,245,245}3 & \cellcolor[RGB]{238,238,238}7 \\
+\bottomrule
+\end{tabular}

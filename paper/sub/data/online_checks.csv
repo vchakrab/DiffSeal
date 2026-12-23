@@ -1,0 +1,8 @@
+dataset,dist_tests,dist_differ,dist_maxdiff,worlds,worlds_differ,nb_tests,nb_differ
+rd_aerhealthinsurance+,900,0,2.220446049250313e-16,800,0,30,0
+rd_crimedatasetspoliceshootingstbldf+,900,0,2.220446049250313e-16,800,0,30,0
+rd_cardatagssvocab+,900,0,2.220446049250313e-16,800,0,30,0
+rd_openintrocomics+,900,0,2.220446049250313e-16,800,0,30,0
+rd_aergss7402+,900,0,4.163336342344337e-17,800,0,30,0
+rd_ecdatvietnamh+,900,0,2.220446049250313e-16,800,0,30,0
+rd_insurancedatadataohlsson+,900,0,3.3306690738754696e-16,800,0,30,0

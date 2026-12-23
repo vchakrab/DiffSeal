@@ -1,0 +1,27 @@
+{
+ "name": "rd_insurancedatadataohlsson+",
+ "source": "Motorcycle insurance policies and claims of a Swedish insurer (R package insuranceData, data set dataOhlsson; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/insuranceData/dataOhlsson.html)",
+ "cite": "rdatasets",
+ "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/insuranceData/dataOhlsson.csv",
+ "sha256": "782c34d4cf4ccc72b2b70a48db0faf0cdcf59a4d459099e11399cbff6edc253d",
+ "rows": 64548,
+ "attributes": 9,
+ "cells": 580932,
+ "rdrs": 47,
+ "conditional": 34,
+ "rdr_source": "discovered (exhaustive, |LHS|<=2)",
+ "gold": 0,
+ "gold_retained": 0,
+ "gamma_frac": 0.0,
+ "columns": [
+  "agarald",
+  "kon",
+  "zon",
+  "mcklass",
+  "fordald",
+  "bonuskl",
+  "duration",
+  "antskad",
+  "skadkost"
+ ]
+}

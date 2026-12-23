@@ -1,0 +1,2001 @@
+date,manner_of_death,armed,age,gender,race,city,state,signs_of_mental_illness,threat_level,flee,body_camera
+2015-01-02,shot,gun,53,m,a,shelton,,true,attack,not fleeing,false
+2015-01-08,shot,gun,49,m,,syracuse,ut,false,attack,not fleeing,true
+2015-01-14,shot,gun,34,m,,chesapeake,va,true,attack,not fleeing,false
+2015-02-10,shot,gun,45,m,w,new castle,,true,attack,car,false
+2015-02-13,shot,gun,27,m,w,mclemoresville,,false,attack,not fleeing,false
+2015-02-20,shot,gun,38,m,b,homewood,,false,attack,not fleeing,false
+2015-03-03,shot,knife,25,m,w,tempe,,false,attack,not fleeing,false
+2015-03-11,shot,gun,31,m,,memphis,tn,true,attack,not fleeing,false
+2015-03-11,shot,gun,54,m,,bay minette,al,false,attack,not fleeing,false
+2015-03-16,shot,gun,28,m,,st. paul,mn,true,attack,not fleeing,false
+2015-03-19,shot,gun,36,m,,bakersfield,ca,false,attack,not fleeing,false
+2015-03-21,shot,gun,42,m,,columbus,oh,false,attack,not fleeing,false
+2015-03-27,shot,gun,56,m,,encinitas,ca,true,attack,not fleeing,false
+2015-04-04,shot,gun,34,m,w,edgewood,,true,attack,car,false
+2015-04-07,shot,gun,32,m,w,pottawatomie county,,false,attack,car,false
+2015-04-09,shot,gun,28,m,w,boiling springs,,false,attack,not fleeing,false
+2015-04-12,shot,gun,36,m,b,indianapolis,,false,attack,foot,true
+2015-04-15,shot,toy weapon,52,m,h,montclair,,true,attack,not fleeing,false
+2015-04-19,shot,knife,44,m,,sidney,ne,false,attack,not fleeing,false
+2015-04-22,shot,knife,51,m,,bisbee,az,false,other,not fleeing,false
+2015-04-23,shot,unarmed,19,m,,long beach,ca,false,other,not fleeing,false
+2015-04-25,shot,machete,25,m,w,victoria,,true,other,not fleeing,true
+2015-04-28,shot,gun,58,m,,mansfield,oh,false,attack,not fleeing,false
+2015-04-28,shot,gun,27,m,,marion,il,true,attack,not fleeing,false
+2015-04-29,shot,gun,27,m,,elk grove,ca,false,attack,not fleeing,false
+2015-05-05,shot,gun,46,m,w,pulaski,,true,attack,not fleeing,false
+2015-05-08,shot,gun,58,m,,constantia,ny,true,attack,not fleeing,false
+2015-05-17,shot,gun,34,m,,san diego,ca,true,attack,foot,true
+2015-05-19,shot,gun,17,m,,grand junction,co,false,attack,other,false
+2015-05-22,shot,toy weapon,40,m,w,somerset,,false,attack,not fleeing,false
+2015-05-27,shot and tasered,unarmed,20,m,o,long beach,,false,other,not fleeing,false
+2015-06-14,shot,gun,15,m,w,cocoa,,true,attack,not fleeing,false
+2015-06-17,shot,gun,48,m,,hobbs,nm,true,attack,not fleeing,false
+2015-06-22,shot,gun,20,m,b,pittsburgh,,false,attack,car,false
+2015-06-23,shot,gun,32,m,,omaha,ne,false,attack,not fleeing,false
+2015-07-09,shot,sword,21,m,b,kansas city,,false,other,not fleeing,false
+2015-07-10,shot,gun,25,m,,chicago,il,false,attack,not fleeing,false
+2015-07-16,shot,gun,24,m,o,chattanooga,,true,attack,not fleeing,false
+2015-07-18,shot,knife,22,m,,fort collins,co,true,attack,not fleeing,false
+2015-07-24,shot and tasered,knife,30,m,,pinnacle,nc,false,other,not fleeing,false
+2015-07-26,shot,gun,33,m,b,shreveport,,false,attack,not fleeing,false
+2015-07-28,shot,knife,41,m,w,manila,,false,other,not fleeing,false
+2015-07-31,shot,gun,33,m,h,albuquerque,,false,attack,not fleeing,true
+2015-08-06,shot,gun,22,m,,el paso,tx,false,attack,car,false
+2015-08-07,shot,toy weapon,30,m,,fresno,ca,true,attack,not fleeing,false
+2015-08-14,shot,unarmed,30,m,,district heights,md,true,attack,foot,false
+2015-08-14,shot and tasered,box cutter,53,m,,bolton,ct,false,attack,car,false
+2015-08-16,shot,gun,47,m,,kerrville,tx,false,attack,not fleeing,false
+2015-08-17,shot,unarmed,40,m,h,san jose,,false,other,foot,false
+2015-08-25,shot,gun,53,m,w,thonotosassa,,false,attack,not fleeing,false
+2015-09-05,shot,metal pipe,32,m,h,ontario,,true,other,not fleeing,true
+2015-09-08,shot,gun,19,m,n,fairbanks,,false,attack,not fleeing,false
+2015-09-17,shot,gun,50,m,w,beaverton,,false,attack,not fleeing,false
+2015-09-25,shot and tasered,box cutter,33,m,,chicago,il,false,other,not fleeing,false
+2015-10-12,shot,gun,,m,,lawton,ok,false,attack,not fleeing,false
+2015-10-15,shot,gun,25,m,b,columbus,,false,attack,not fleeing,false
+2015-10-15,shot,gun,50,f,w,las vegas,,true,attack,car,false
+2015-10-16,shot,gun,27,m,,houston,tx,true,attack,not fleeing,false
+2015-10-18,shot,gun,31,m,b,palm beach gardens,,false,undetermined,not fleeing,false
+2015-10-24,shot,taser,49,m,w,kenai peninsula,,false,attack,not fleeing,false
+2015-10-29,shot,gun,,m,,columbus,oh,false,other,not fleeing,false
+2015-11-04,shot,gun,30,m,,springfield,mo,false,attack,foot,false
+2015-11-10,shot,gun,22,m,w,dillon,,false,attack,not fleeing,false
+2015-11-13,shot,undetermined,25,m,h,jurupa valley,,false,undetermined,,false
+2015-11-17,shot,gun,28,m,b,miami,,true,attack,foot,false
+2015-11-22,shot,gun,45,m,,reno,nv,false,attack,not fleeing,false
+2015-12-08,shot,gun,33,m,b,cleveland,,false,attack,not fleeing,false
+2015-12-09,shot,gun,66,m,,leitchfield,ky,false,attack,not fleeing,false
+2015-12-12,shot,unknown weapon,,m,,aurora,,false,attack,,false
+2015-12-21,shot,unarmed,,m,b,breaux bridge,,true,other,not fleeing,false
+2016-01-05,shot,gun,33,m,,charlotte,nc,false,attack,not fleeing,false
+2016-01-10,shot,chain saw,37,m,w,kelso,,true,other,not fleeing,false
+2016-01-13,shot,gun,29,m,w,sevierville,,false,other,foot,true
+2016-01-13,shot,gun,60,m,,cle elum,wa,true,attack,not fleeing,false
+2016-01-16,shot,toy weapon,44,m,w,beaverton,,false,other,not fleeing,false
+2016-01-17,shot,gun,52,m,b,st. louis,,false,attack,not fleeing,false
+2016-01-26,shot,gun,55,m,,burns,or,false,other,not fleeing,false
+2016-01-27,shot,toy weapon,40,m,,lenoir city,tn,true,other,not fleeing,false
+2016-01-27,shot,vehicle,31,f,b,dearborn,,true,other,car,false
+2016-01-30,shot,gun,64,m,,rossville,ga,true,attack,not fleeing,false
+2016-02-06,shot,gun,16,m,,los angeles,ca,false,attack,car,true
+2016-02-11,shot,ax,45,m,w,lancaster,,false,other,not fleeing,false
+2016-02-13,shot,unarmed,24,m,b,beckville,,false,other,other,false
+2016-02-13,shot and tasered,gun,29,m,b,urbandale,,false,attack,not fleeing,true
+2016-02-21,shot,undetermined,32,m,b,inglewood,,false,other,not fleeing,false
+2016-03-06,shot,gun,51,m,w,azle,,true,attack,not fleeing,false
+2016-03-07,shot,gun,42,m,w,billings,,false,attack,not fleeing,false
+2016-03-13,shot,gun,26,m,w,piedmont,,false,attack,car,false
+2016-03-13,shot,gun,28,m,b,landover,,false,other,not fleeing,false
+2016-03-18,shot,gun,60,m,,idaho falls,id,false,other,not fleeing,false
+2016-03-20,shot,gun,62,m,h,fort wayne,,false,attack,foot,false
+2016-03-22,shot,pick-axe,25,m,h,miami,,true,other,not fleeing,false
+2016-03-26,shot,gun,36,m,,grundy,va,true,other,not fleeing,false
+2016-03-26,shot,gun,46,m,,tampa,fl,true,attack,not fleeing,false
+2016-04-06,shot,ax,60,m,,oak hill,oh,false,other,not fleeing,false
+2016-04-06,shot,ax,40,f,,gallatin,tn,false,attack,not fleeing,true
+2016-04-16,shot,gun,53,m,,antioch,il,false,attack,not fleeing,false
+2016-04-19,shot,gun,41,m,,charlotte,nc,true,attack,not fleeing,false
+2016-04-26,shot,gun,44,m,w,kingsbury,,false,other,other,false
+2016-04-30,shot,knife,33,m,w,spanish fork,,false,other,foot,false
+2016-05-09,shot,toy weapon,33,m,b,el paso,,false,other,not fleeing,false
+2016-05-10,shot,knife,28,m,b,taunton,,true,attack,not fleeing,false
+2016-05-11,shot,,33,m,,san diego,ca,false,other,car,true
+2016-05-11,shot,gun,24,m,,greeley,co,false,attack,car,false
+2016-05-26,shot,gun,29,m,w,st. paul,,false,attack,not fleeing,false
+2016-05-26,shot,gun,19,m,h,solvang,,false,attack,car,false
+2016-05-26,shot,gun,25,m,,socorro,nm,false,attack,car,false
+2016-05-29,shot,knife,32,m,w,deland,,false,other,not fleeing,false
+2016-06-01,shot,gun,51,m,,berea,ky,false,attack,foot,false
+2016-06-02,shot,gun,18,m,,charlotte,nc,false,other,not fleeing,true
+2016-06-09,shot,gun,52,m,,port arthur,tx,false,other,foot,false
+2016-06-11,shot,gun,27,m,,tupelo,ms,false,attack,car,false
+2016-06-23,shot,gun,29,m,,hanover,,false,undetermined,not fleeing,false
+2016-06-27,shot,toy weapon,63,m,,washington,dc,true,attack,not fleeing,true
+2016-06-27,shot,gun,26,m,w,laguna pueblo,,false,attack,not fleeing,false
+2016-06-29,shot,gun,37,m,b,fort madison,,false,attack,foot,false
+2016-07-10,shot,gun,38,m,,houston,tx,false,other,not fleeing,true
+2016-07-16,shot,gun,31,m,,lake asbury,fl,true,attack,not fleeing,false
+2016-07-28,shot,unarmed,27,m,,compton,ca,false,attack,other,false
+2016-08-11,shot,knife,33,m,h,vista,,false,other,other,false
+2016-08-12,shot,undetermined,22,m,,mesa,az,false,other,car,false
+2016-08-16,shot,gun,36,m,w,rome,,false,other,car,false
+2016-08-16,shot,toy weapon,53,m,,apache junction,az,false,other,not fleeing,false
+2016-08-18,shot,gun,37,m,h,bakersfield,,false,attack,car,false
+2016-08-18,shot,undetermined,36,m,w,hays,,false,other,car,false
+2016-08-18,shot,gun,29,m,,ruidoso,nm,false,other,not fleeing,false
+2016-08-19,shot,toy weapon,31,m,w,new london,,true,attack,not fleeing,true
+2016-08-19,shot,gun,29,m,w,reno,,false,attack,car,false
+2016-08-20,shot,scissors,71,m,,indio,ca,true,other,not fleeing,true
+2016-08-23,shot,vehicle,49,m,,myra,tx,false,attack,car,false
+2016-08-29,shot,gun,35,f,w,kingman,,false,attack,not fleeing,false
+2016-08-30,shot,unarmed,22,m,b,tampa,,false,other,not fleeing,false
+2016-09-01,shot,,60,m,w,sylvania township,,true,other,not fleeing,false
+2016-09-01,shot,gun,23,m,h,florence,,false,other,foot,false
+2016-09-03,shot,undetermined,25,m,w,east wenatchee,,false,undetermined,not fleeing,false
+2016-09-07,shot,undetermined,35,m,w,titusville,,false,other,not fleeing,false
+2016-09-23,shot,gun,30,m,h,san antonio,,false,other,foot,false
+2016-10-05,shot,machete,28,m,w,boulder,,true,other,not fleeing,false
+2016-10-05,shot,gun,35,m,w,moncks corner,,false,attack,car,false
+2016-10-19,shot,vehicle,28,m,h,henderson,,false,attack,car,false
+2016-10-21,shot,gun,23,f,n,muckleshoot indian reservation,,true,other,not fleeing,false
+2016-10-25,shot,knife,37,m,,lincoln,ca,true,other,not fleeing,false
+2016-11-06,shot,metal pipe,31,m,w,maurice river,,false,other,foot,false
+2016-11-07,shot,gun,31,m,b,philadelphia,,false,attack,other,false
+2016-11-08,shot,gun,23,m,h,denver,,false,attack,other,false
+2016-11-23,shot,gun,19,m,,chicago,il,false,other,foot,true
+2016-11-26,shot,,20,m,,surprise,az,false,attack,car,true
+2016-12-01,shot,gun,38,m,b,tacoma,,false,attack,not fleeing,false
+2016-12-01,shot,gun,,m,h,tucson,,false,attack,,false
+2016-12-06,shot,gun,52,m,,portland,or,false,attack,not fleeing,false
+2016-12-08,shot,gun,,m,,allen,,false,attack,not fleeing,false
+2016-12-11,shot,knife,30,m,,laredo,tx,false,attack,not fleeing,false
+2016-12-11,shot and tasered,knife,53,m,w,york,,true,other,not fleeing,false
+2016-12-15,shot and tasered,gun,60,m,w,hacienda heights,,false,attack,not fleeing,false
+2016-12-23,shot and tasered,vehicle,31,m,,bend,or,true,other,not fleeing,false
+2016-12-24,shot,scissors,48,m,a,pico rivera,,true,attack,not fleeing,false
+2017-01-03,shot and tasered,knife,63,m,b,brooklyn,,true,other,not fleeing,false
+2017-01-16,shot and tasered,gun and knife,32,m,,herndon,va,false,attack,not fleeing,false
+2017-01-26,shot,gun,24,m,,atlanta,ga,false,other,car,true
+2017-02-07,shot,,51,m,,richmond,ky,false,other,,false
+2017-02-14,shot,gun,64,m,w,shelbyville,,false,attack,not fleeing,false
+2017-02-17,shot,unarmed,30,m,w,grand prarie,,true,attack,not fleeing,true
+2017-02-21,shot,gun,39,m,,colorado springs,co,false,other,other,false
+2017-02-22,shot,knife,41,m,b,conroe,,false,attack,not fleeing,false
+2017-02-22,shot,knife,30,f,,austin,tx,true,other,car,false
+2017-02-24,shot,gun,33,f,,lake jackson,tx,false,attack,car,false
+2017-03-11,shot,gun,30,m,b,east baton rouge,,false,attack,,false
+2017-03-13,shot,knife,23,m,,napa,ca,true,other,not fleeing,false
+2017-03-14,shot,gun,18,m,,westminster,co,false,attack,not fleeing,false
+2017-03-14,shot,unarmed,16,f,,hayward,ca,false,other,,false
+2017-03-16,shot,gun,58,m,w,deltona,,true,attack,not fleeing,false
+2017-03-19,shot,gun,19,m,w,cape canaveral,,false,attack,foot,false
+2017-03-24,shot,gun,26,m,h,cisco,,false,other,foot,false
+2017-03-26,shot,gun,54,m,,little rock,ar,false,attack,foot,false
+2017-03-29,shot,,27,m,w,whitewright,,false,other,car,false
+2017-04-05,shot,gun,19,m,h,goshen,,false,attack,car,false
+2017-04-10,shot,gun,30,m,w,cleveland,,false,other,not fleeing,false
+2017-04-20,shot and tasered,knife,55,m,,san antonio,tx,false,other,,false
+2017-04-26,shot,,32,m,w,columbus,,false,other,car,false
+2017-04-26,shot and tasered,taser,57,m,,jacksonville,fl,false,other,not fleeing,false
+2017-05-09,shot,unarmed,39,m,,lexington,sc,false,other,foot,false
+2017-05-15,shot,knife,34,m,h,del mar,,true,attack,foot,false
+2017-05-16,shot,knife,25,m,,tempe,az,false,other,,false
+2017-05-29,shot,gun,37,m,w,arundel,,false,other,not fleeing,false
+2017-06-02,shot,unarmed,34,m,,petal,ms,false,attack,not fleeing,false
+2017-06-08,shot,gun,33,f,,long beach,ca,false,attack,not fleeing,false
+2017-06-21,shot,undetermined,33,m,,nevada,mo,false,other,car,false
+2017-06-30,shot,gun,33,m,h,westminster,,false,other,foot,false
+2017-07-06,shot,unarmed,27,m,b,mamou,,false,other,not fleeing,false
+2017-07-10,shot,,26,m,w,mt airy,,false,attack,not fleeing,false
+2017-07-27,shot,knife,31,m,,wenatchee,wa,false,other,not fleeing,false
+2017-08-01,shot,gun,33,m,h,yuba city,,false,attack,not fleeing,false
+2017-08-03,shot,gun,15,m,,gary,in,false,attack,foot,false
+2017-08-13,shot,machete,41,m,,cosby,tn,false,attack,foot,false
+2017-08-17,shot,undetermined,65,m,w,crenshaw county,,false,undetermined,not fleeing,false
+2017-08-21,shot,gun,64,m,w,pardeeville,,false,attack,not fleeing,false
+2017-08-22,shot,knife,30,f,b,st. louis,,false,attack,not fleeing,false
+2017-09-04,shot,knife,44,m,w,toledo,,false,attack,not fleeing,false
+2017-09-10,shot,gun,32,m,,plano,tx,false,attack,not fleeing,false
+2017-09-15,shot,unarmed,32,m,h,san jose,,false,other,car,false
+2017-09-16,shot,knife,21,,,atlanta,ga,true,other,not fleeing,false
+2017-09-18,shot,gun,33,m,,piedmont,al,true,other,not fleeing,false
+2017-09-19,shot,gun,55,m,,independence,va,true,attack,not fleeing,false
+2017-09-28,shot,gun,30,m,n,topeka,,false,attack,foot,true
+2017-10-05,shot,gun,40,m,w,leeds,,false,attack,,false
+2017-10-08,shot,gun,46,m,w,pinetop-lakeside,,false,attack,not fleeing,false
+2017-10-11,shot,,61,m,,biloxi,ms,false,attack,car,false
+2017-10-13,shot,gun,57,m,w,wayne county,,false,attack,not fleeing,false
+2017-10-13,shot,gun,42,m,,charlottesville,va,false,attack,foot,false
+2017-10-17,shot,,24,m,,hampton,va,false,other,not fleeing,false
+2017-10-24,shot and tasered,screwdriver,34,m,,houston,tx,false,other,not fleeing,false
+2017-10-26,shot,gun,34,m,w,horseheads,,false,attack,car,false
+2017-10-29,shot,,23,m,b,king of prussia,,false,other,not fleeing,false
+2017-11-02,shot,gun,71,m,w,lakeland,,true,attack,not fleeing,false
+2017-11-06,shot,gun,48,m,,barstow,ca,false,attack,car,false
+2017-11-08,shot,gun,32,m,,clinton,tn,false,attack,foot,false
+2017-11-08,shot,knife,14,m,n,odanah,,false,other,not fleeing,false
+2017-11-17,shot,unarmed,25,m,,albuquerque,nm,false,other,car,false
+2017-12-02,shot,knife,37,m,,colton,ca,true,other,not fleeing,false
+2017-12-06,shot,gun,71,m,,coral springs,,true,undetermined,not fleeing,false
+2017-12-06,shot,gun,49,m,,cheyenne,wy,false,attack,not fleeing,false
+2017-12-07,shot,,34,m,,tucson,az,false,attack,car,false
+2017-12-09,shot,gun,16,m,,dover,de,false,attack,not fleeing,false
+2017-12-10,shot,taser,28,m,n,oklahoma city,,false,attack,not fleeing,false
+2017-12-15,shot,,30,m,,wilmington,,false,other,car,false
+2017-12-28,shot,gun,37,m,,birmingham,,false,attack,not fleeing,false
+2017-12-29,shot,undetermined,35,m,,columbus,,false,other,car,false
+2018-01-02,shot,gun,49,m,,ozark,ar,true,attack,not fleeing,false
+2018-01-06,shot,baseball bat,39,m,,mcloud,ok,false,other,not fleeing,false
+2018-01-07,shot,knife,27,m,h,santa maria,,true,other,not fleeing,false
+2018-01-20,shot,gun,44,m,w,dunwoody,,false,other,not fleeing,false
+2018-01-22,shot,unarmed,37,m,,sallisaw,ok,false,other,not fleeing,false
+2018-01-25,shot,knife,19,m,h,san antonio,,false,attack,other,false
+2018-01-26,shot,gun,23,m,,austin,tx,false,attack,car,false
+2018-01-26,shot,knife,42,m,,alton,il,false,attack,not fleeing,false
+2018-02-13,shot,gun,48,f,w,willits,,false,other,car,false
+2018-02-21,shot,gun,37,m,b,jackson,,false,attack,foot,false
+2018-03-01,shot,machete,40,m,,henrico,va,false,other,car,false
+2018-03-06,shot,gun,36,m,,terre haute,in,true,attack,not fleeing,false
+2018-03-07,shot,unarmed,84,f,w,bexar county,,false,other,not fleeing,false
+2018-03-12,shot,gun,16,m,w,midland,,true,attack,foot,false
+2018-03-22,shot,unarmed,35,m,,greenspoint,tx,true,attack,not fleeing,false
+2018-04-04,shot,gun,30,m,,mesa,az,false,attack,foot,false
+2018-04-05,shot,gun,59,m,w,reynoldsville,,false,other,foot,true
+2018-04-06,shot,knife,23,m,,searcy county,ar,false,attack,foot,false
+2018-04-12,shot,gun,45,m,b,washington,,false,attack,other,false
+2018-04-14,shot,gun,44,m,h,phoenix,,false,attack,not fleeing,false
+2018-04-21,shot,knife,48,m,w,boone,,false,other,,false
+2018-04-24,shot,gun,27,m,b,louisville,,false,attack,,true
+2018-04-30,shot,knife,64,m,b,columbus,,false,other,not fleeing,false
+2018-05-01,shot,samurai sword,49,m,w,league city,,false,other,not fleeing,false
+2018-05-02,shot,gun,24,m,b,columbus,,false,attack,car,false
+2018-05-06,shot,taser,32,m,,east point,ga,false,attack,car,false
+2018-05-07,shot,gun,49,f,,yuma,az,false,other,not fleeing,false
+2018-05-17,shot,gun,34,m,,norman,ok,false,attack,not fleeing,false
+2018-05-22,shot,knife,49,m,,mathis,tx,false,other,not fleeing,false
+2018-05-27,shot,knife,42,m,,san diego,ca,true,other,not fleeing,true
+2018-06-22,shot,knife,37,m,,fairfield,oh,false,attack,not fleeing,false
+2018-07-03,shot,gun,33,m,,chicago,il,false,other,foot,true
+2018-07-04,shot,knife,32,m,n,pueblo,,false,attack,not fleeing,false
+2018-07-17,shot,gun,51,m,,lenoir,nc,false,attack,not fleeing,false
+2018-07-20,shot,toy weapon,37,m,h,fresno,,false,attack,not fleeing,false
+2018-07-20,shot,gun,45,m,h,riverside,,false,attack,car,false
+2018-07-21,shot,gun and car,39,m,,tucson,az,false,attack,foot,false
+2018-07-21,shot,toy weapon,50,m,h,anaheim,,true,other,foot,false
+2018-07-22,shot,gun,18,m,,hanover,co,false,attack,not fleeing,false
+2018-07-28,shot,gun,33,m,,aberdeen,nc,false,attack,not fleeing,false
+2018-08-01,shot,gun,27,m,,oxon hill,md,false,other,foot,false
+2018-08-02,shot,toy weapon,18,m,w,apopka,,false,attack,not fleeing,false
+2018-08-03,shot,gun,34,m,,pine bluff,ar,false,attack,not fleeing,false
+2018-08-13,shot,gun,31,m,w,creston,,true,other,not fleeing,false
+2018-08-24,shot,knife,41,m,,bakersfield,ca,false,other,,false
+2018-08-26,shot,gun,41,f,,blacksburg,sc,true,attack,not fleeing,false
+2018-09-11,shot,gun,57,m,,georgetown,ky,false,attack,,false
+2018-09-13,shot,box cutter,36,m,,henderson,nv,false,attack,not fleeing,true
+2018-09-14,shot,gun,31,m,w,cumming,,false,attack,not fleeing,false
+2018-09-16,shot,gun,40,m,,walla walla,,true,other,not fleeing,false
+2018-09-24,shot,gun,42,m,h,east los angeles,,false,attack,not fleeing,false
+2018-09-25,shot,gun,34,m,b,orlando,,false,other,not fleeing,false
+2018-10-10,shot,gun,39,m,b,rochester,,false,attack,car,false
+2018-10-14,shot,gun,22,m,,jeffersonville,oh,false,attack,not fleeing,false
+2018-10-15,shot,gun,58,m,,hilltop,oh,false,attack,,false
+2018-10-17,shot,knife,,m,,quinlan,,false,other,not fleeing,false
+2018-10-18,shot,gun,18,m,w,arvada,,false,attack,other,false
+2018-11-03,shot,unknown weapon,25,m,a,shelby township,,false,other,not fleeing,false
+2018-11-04,shot,vehicle,19,m,w,clear creek canyon,,false,attack,car,false
+2018-11-11,shot,gun,,m,,hemet,ca,false,attack,foot,false
+2018-11-14,shot,gun,59,m,,auburn,ma,false,attack,not fleeing,false
+2018-11-23,shot,gun,46,m,w,bremen,,false,attack,not fleeing,false
+2018-11-23,shot,gun,23,m,,detroit,mi,false,attack,not fleeing,false
+2018-11-26,shot,knife,23,f,,south knoxville,,true,attack,not fleeing,false
+2018-12-07,shot,unknown weapon,51,m,h,fort pierce,,false,attack,not fleeing,false
+2018-12-11,shot,gun,27,f,b,calhoun,,false,attack,not fleeing,false
+2018-12-15,shot,knife,35,m,,hanford,ca,false,attack,not fleeing,false
+2018-12-16,shot,gun,50,m,,mesa,az,true,attack,not fleeing,false
+2018-12-31,shot,undetermined,34,m,,longmont,co,true,other,foot,false
+2019-01-03,shot,gun,27,m,b,millbrook,,false,other,car,false
+2019-01-05,shot,gun,28,m,h,lemon grove,,false,other,not fleeing,false
+2019-01-14,shot,gun,39,m,b,logan township,,false,attack,not fleeing,false
+2019-01-16,shot,gun,57,m,,sperry,ok,true,other,foot,true
+2019-01-16,shot,gun,31,m,,silver spring,md,false,other,foot,false
+2019-01-19,shot,vehicle,30,m,w,knoxville,,false,other,car,false
+2019-01-23,shot,gun,20,m,h,flagstaff,,false,attack,foot,false
+2019-01-23,shot and tasered,knife,46,m,w,south haven,,true,attack,not fleeing,true
+2019-01-28,shot,toy weapon,55,m,,wichita,ks,false,attack,not fleeing,false
+2019-02-07,shot,undetermined,29,m,,banning,ca,false,undetermined,,false
+2019-02-15,shot,gun,45,m,b,aurora,,false,attack,not fleeing,false
+2019-03-01,shot,unarmed,47,m,,honolulu,hi,false,other,foot,false
+2019-03-05,shot and tasered,knife,56,m,,muskogee,ok,false,other,not fleeing,false
+2019-03-07,shot,gun,23,m,,anchorage,ak,false,attack,foot,false
+2019-03-09,shot,knife,51,f,,cheatham county,tn,false,attack,not fleeing,false
+2019-03-13,shot,vehicle,41,m,,ashland,ca,false,attack,car,true
+2019-03-17,shot,gun,33,m,h,clermont,,false,other,,false
+2019-03-19,shot,gun,22,m,b,bastrop,,false,undetermined,foot,false
+2019-03-19,shot,gun,29,m,h,kittitas,,false,attack,car,false
+2019-03-27,shot,gun,51,m,w,manchester,,false,attack,not fleeing,false
+2019-04-05,shot,knife,26,m,,bloomingdale,,false,other,car,false
+2019-04-06,shot,gun,36,m,w,new albany,,true,attack,not fleeing,false
+2019-04-10,shot,gun,47,m,,pinellas park,fl,false,attack,not fleeing,false
+2019-04-20,shot,knife,30,m,w,raleigh,,false,attack,not fleeing,false
+2019-04-26,shot,rock,23,m,b,denver,,true,attack,not fleeing,false
+2019-04-29,shot and tasered,unarmed,17,m,b,edmond,,false,attack,foot,false
+2019-04-30,shot,knife,,m,,perris,,false,other,not fleeing,false
+2019-05-07,shot,gun,59,m,w,lumberton,,true,other,not fleeing,false
+2019-05-15,shot,vehicle,30,m,,louisville,ky,false,attack,car,false
+2019-05-18,shot,knife,20,m,,garden grove,ca,true,attack,not fleeing,false
+2019-06-03,shot,gun,43,m,,ardsley,ny,false,attack,,false
+2019-06-06,shot,sharp object,41,m,,los angeles,ca,false,other,not fleeing,true
+2019-06-11,shot,knife,27,m,b,porteau,,false,attack,not fleeing,false
+2019-06-22,shot,gun,41,m,,phoenix,md,false,other,,true
+2019-06-25,shot,knife,35,m,h,san antonio,,true,other,not fleeing,false
+2019-06-26,shot,sharp object,32,m,b,sugarcreek,,false,attack,not fleeing,true
+2019-06-27,shot,undetermined,54,m,b,orangeburg,,false,undetermined,,false
+2019-06-28,shot,gun,37,m,,pueblo,co,false,other,car,false
+2019-06-28,shot,gun,19,m,,pearl,ms,false,attack,not fleeing,false
+2019-07-02,shot,gun,23,m,o,eagan,,false,other,foot,true
+2019-07-07,shot,gun,41,m,,timberville,va,false,other,not fleeing,false
+2019-07-14,shot,gun,20,m,,penn hills,pa,false,attack,foot,false
+2019-07-16,shot,gun,56,m,,porterdale,ga,false,attack,not fleeing,false
+2019-07-18,shot,gun,73,m,,medford,,true,attack,not fleeing,false
+2019-07-18,shot,knife,53,m,h,pueblo,,false,attack,not fleeing,false
+2019-07-18,shot,gun,23,m,b,metairie,,false,other,not fleeing,false
+2019-07-21,shot,knife,28,f,h,albuquerque,,true,other,not fleeing,false
+2019-07-23,shot,gun,38,m,,colorado springs,co,false,other,car,false
+2019-07-31,shot,gun,42,m,w,chattanooga,,false,attack,not fleeing,false
+2019-08-02,shot,gun,55,m,b,charlotte,,true,attack,not fleeing,false
+2019-08-04,shot,gun,65,m,w,hanceville,,true,attack,not fleeing,false
+2019-08-05,shot,gun,56,m,w,lowell,,true,undetermined,not fleeing,false
+2019-08-05,shot,gun,43,m,,pocahontas county,wv,false,attack,car,false
+2019-08-08,shot,gun,27,m,,moss point,ms,false,attack,foot,true
+2019-08-17,shot,gun,,m,,newport news,va,false,attack,car,false
+2019-08-22,shot,taser,29,m,b,dayton,,false,attack,foot,false
+2019-08-31,shot,gun,23,m,b,st. louis,,false,other,foot,false
+2019-09-02,shot,grenade,35,m,w,missoula,,true,attack,not fleeing,false
+2019-09-03,shot,gun,30,m,,bluff city,tn,false,attack,car,false
+2019-09-10,shot,knife,26,m,b,wellington,,true,other,not fleeing,true
+2019-09-12,shot,gun,,m,b,houston,,false,attack,foot,false
+2019-09-17,shot,hatchet,57,f,w,richmond,,true,attack,not fleeing,true
+2019-09-21,shot,gun,29,m,,ada,ok,false,attack,not fleeing,false
+2019-09-23,shot,unknown weapon,31,m,,lowell,ar,false,other,not fleeing,false
+2019-09-24,shot,gun,67,m,w,richlands,,false,attack,car,false
+2019-10-07,shot,gun,54,m,w,tahlequah,,true,attack,not fleeing,true
+2019-10-09,shot,gun,31,m,b,oklahoma city,,false,attack,,true
+2019-10-13,shot,gun,17,m,h,glendale,,false,attack,not fleeing,false
+2019-10-17,shot,gun and vehicle,22,m,,fayette,ms,false,attack,car,false
+2019-10-18,shot,knife,38,m,w,farmingdale,,false,attack,not fleeing,false
+2019-10-23,shot,gun,44,m,b,long beach,,false,attack,not fleeing,true
+2019-10-31,shot,toy weapon,33,m,w,san jose,,true,attack,not fleeing,true
+2019-11-04,shot,sharp object,31,m,w,glendale,,true,attack,not fleeing,true
+2019-11-07,shot,bb gun,26,m,,wadsworth,oh,true,attack,,false
+2019-11-07,shot,gun,37,m,,ashtabula township,oh,false,other,not fleeing,false
+2019-11-09,shot,knife,44,m,,everett,wa,true,other,not fleeing,false
+2019-11-18,shot,vehicle,28,m,b,franklin county,,false,attack,car,false
+2019-11-19,shot,gun,,m,,horn lake,ms,false,other,not fleeing,false
+2019-11-28,shot,gun,30,m,b,tampa,,false,attack,other,false
+2019-12-05,shot,gun,41,m,w,san bernardino,,false,other,foot,false
+2019-12-08,shot,knife,51,m,,portland,or,true,other,not fleeing,false
+2019-12-10,shot,gun,50,f,,jersey city,nj,false,attack,not fleeing,false
+2019-12-15,shot,gun,23,m,w,milwaukee,,false,attack,car,false
+2019-12-15,shot,gun,40,m,o,akron,,true,other,foot,false
+2019-12-28,shot,unknown weapon,27,m,h,bakersfield,,false,attack,not fleeing,false
+2019-12-28,shot,knife,31,m,w,lancaster,,true,attack,not fleeing,true
+2019-12-29,shot,knife,,m,,el centro,ca,false,other,not fleeing,false
+2019-12-31,shot,gun,23,m,,federal way,wa,false,attack,not fleeing,false
+2020-01-01,shot and tasered,toy weapon,25,m,w,grass valley,,true,attack,not fleeing,false
+2020-01-05,shot and tasered,knife,50,m,w,oklahoma city,,false,other,not fleeing,false
+2020-01-09,shot,gun,30,m,,bismarck,nd,true,attack,not fleeing,false
+2020-01-21,shot,gun,24,m,,atkins,ar,false,attack,foot,false
+2020-01-27,shot,gun,43,m,w,lexington park,,true,attack,not fleeing,false
+2020-01-30,shot,gun,41,m,,hockingport,oh,false,attack,not fleeing,false
+2020-01-30,shot,toy weapon,52,m,,raleigh,nc,true,attack,foot,true
+2020-01-30,shot,gun,29,m,,kansas city,mo,false,attack,foot,false
+2020-02-01,shot,vehicle,53,m,,gulfport,ms,false,other,not fleeing,false
+2020-02-02,shot,knife,63,m,,yuma,,false,other,not fleeing,false
+2020-02-16,shot,vehicle,31,m,w,newbury,,false,attack,car,false
+2020-02-21,shot,gun,,m,,old mines,,true,other,not fleeing,false
+2020-02-23,shot,gun,83,m,,jamestown,,false,attack,not fleeing,false
+2020-03-02,shot,toy weapon,34,m,,keithville,la,true,attack,not fleeing,false
+2020-03-05,shot,knife,31,m,o,henrico,,false,attack,not fleeing,false
+2020-03-09,shot,gun,29,f,w,dinuba,,true,attack,not fleeing,false
+2020-03-16,shot,machete,58,m,,san antonio,tx,false,other,not fleeing,false
+2020-03-20,shot,gun,18,m,,cuthbert,ga,false,attack,foot,false
+2020-04-01,shot,gun and vehicle,19,m,,columbus,ms,false,attack,car,false
+2020-04-02,shot,gun,66,m,,ouachita parish,la,false,attack,not fleeing,false
+2020-04-02,shot,gun,69,m,,irving,tx,false,attack,,false
+2020-04-04,shot,knife,26,m,,nutter fort,wv,false,other,not fleeing,false
+2020-04-28,shot and tasered,sharp object,50,m,w,vancouver,,false,attack,not fleeing,false
+2020-05-03,shot,gun,69,m,w,oakland city,,true,other,not fleeing,false
+2020-05-03,shot,gun,43,m,,boerne,tx,false,attack,not fleeing,false
+2020-05-04,shot,gun,21,m,,muskogee,ok,false,attack,foot,false
+2020-05-05,shot,gun,33,m,,kansas city,mo,false,attack,car,false
+2020-05-06,shot,gun,21,m,b,indianapolis,,false,attack,car,true
+2020-05-06,shot,knife,20,m,,renton,wa,true,other,,false
+2020-05-07,shot,gun,19,m,,indianapolis,in,false,attack,not fleeing,false
+2020-05-11,shot,hammer,,m,,laguna niguel,,false,undetermined,,false
+2020-05-12,shot,gun,37,m,,deltona,fl,false,attack,car,true
+2020-05-14,shot,toy weapon,30,m,b,houston,,true,attack,not fleeing,false
+2020-05-14,shot,knife,49,m,,union township,oh,true,other,not fleeing,false
+2020-05-17,shot,gun,49,m,,germantown,,false,other,not fleeing,false
+2020-05-25,shot,gun,38,m,,houston,tx,true,attack,not fleeing,false
+2020-05-25,shot,unarmed,28,m,,phoenix,az,false,other,not fleeing,true
+2020-05-25,shot,knife,33,m,w,league city,,false,attack,not fleeing,false
+2020-05-26,shot,gun,42,f,,orlando,fl,false,attack,not fleeing,false
+2020-06-01,shot,gun,25,m,,las vegas,nv,false,attack,not fleeing,false
+2020-06-06,shot,metal pipe,37,m,w,clarkrange,,true,attack,not fleeing,false
+2020-06-17,shot,gun,48,m,w,collinsville,,false,attack,not fleeing,false
+2020-06-19,shot,tire iron,25,m,,jay,ok,false,attack,foot,false
+2020-06-22,shot,gun,33,m,,palm desert,ca,false,other,not fleeing,false
+2020-06-25,shot,gun,26,m,,roanoke,va,false,attack,foot,true
+2020-06-28,shot,gun,68,m,,kettering,oh,true,attack,not fleeing,false
+2020-06-30,shot,gun,62,m,,johnson city,tn,false,attack,,false
+2020-07-07,shot,gun,62,m,,etowah,tn,false,attack,not fleeing,false
+2020-07-07,shot,vehicle,36,m,h,fresno,,false,attack,not fleeing,false
+2020-07-14,shot,gun,17,m,,cobb county,ga,false,attack,other,false
+2020-07-24,shot,toy weapon,61,m,,stockton,ca,false,attack,not fleeing,true
+2020-07-26,shot,knife,22,m,,mt. airy,nc,true,attack,not fleeing,false
+2020-08-04,shot,unarmed,36,m,,port orchard,wa,true,undetermined,not fleeing,false
+2020-08-06,shot,bottle,30,m,b,ventnor,,false,other,not fleeing,true
+2020-08-16,shot,knife,27,m,h,dos palos,,false,other,not fleeing,true
+2020-08-17,shot,gun,36,m,h,san bernardino,,false,attack,foot,false
+2020-08-18,shot,machete,37,m,b,cumberland county,,true,other,,false
+2020-08-20,shot,gun,37,m,w,cabot,,true,other,car,false
+2020-09-04,shot,gun,33,m,,syracuse,ny,false,other,not fleeing,true
+2020-09-13,shot,knife,27,m,h,lancaster,,true,other,not fleeing,true
+2020-09-18,shot,bb gun,45,m,w,west des moines,,true,other,not fleeing,false
+2020-09-21,shot,gun,26,m,b,st. louis,,false,attack,other,false
+2020-09-24,shot,gun,29,m,,whitehall,,false,attack,not fleeing,false
+2020-09-30,shot,undetermined,27,m,b,decatur,,false,undetermined,not fleeing,false
+2020-10-13,shot,gun,36,m,,houma,la,true,other,not fleeing,false
+2020-10-15,shot,gun,48,m,,clearfield,pa,false,other,foot,false
+2020-10-16,shot,gun,25,m,,los angeles,ca,false,attack,foot,true
+2020-10-16,shot,gun,27,m,,rock island,il,false,attack,other,true
+2020-10-17,shot,unarmed,21,m,,wood county,wv,false,attack,not fleeing,false
+2020-10-27,shot,gun,35,m,w,chattanooga,,false,other,,false
+2020-10-28,shot,gun,35,m,,tucson,az,false,attack,foot,true
+2020-11-16,shot,gun,32,m,w,batesville,,false,attack,not fleeing,false
+2020-11-27,shot,knife,27,m,,san bernardino,ca,false,attack,not fleeing,false
+2020-11-29,shot,gun,32,m,b,fayette county,,true,attack,not fleeing,false
+2020-12-04,shot,gun,60,m,,tonopah,az,false,attack,,false
+2020-12-20,shot,gun,,m,,bakersfield,,true,attack,foot,true
+2020-12-22,shot,metal object,45,m,h,glendale,,false,other,not fleeing,false
+2020-12-23,shot,toy weapon,19,m,,joliet,il,false,other,not fleeing,false
+2020-12-27,shot,gun,40,m,w,lewiston,,false,other,not fleeing,false
+2021-01-02,shot,gun,17,m,,chandler,az,false,other,other,true
+2021-01-05,shot,knife,28,m,w,newton,,true,other,not fleeing,false
+2021-01-10,shot,knife,48,m,,altadena,ca,false,attack,not fleeing,false
+2021-01-14,shot,undetermined,26,m,w,cherokee county,,false,undetermined,,false
+2021-01-17,shot,gun,24,m,,lawton,ok,false,attack,foot,false
+2021-01-18,shot,gun,56,m,,st. clair county,al,false,attack,not fleeing,false
+2021-01-24,shot and tasered,box cutter,43,m,w,slidell,,true,attack,,false
+2021-01-26,shot,vehicle,61,m,w,vacaville,,false,attack,car,false
+2021-02-08,shot,unknown weapon,38,m,,oxford,ms,false,other,other,false
+2021-02-11,shot,gun,29,m,,hot spring,ar,false,attack,foot,false
+2021-02-21,shot,gun,27,m,n,anoka,,false,attack,other,true
+2021-02-27,shot,undetermined,27,m,,dora,,false,undetermined,,false
+2021-03-05,shot,gun,43,m,b,columbus,,false,attack,car,false
+2021-03-10,shot,unarmed,42,m,w,red river parish,,false,other,other,false
+2021-03-11,shot,gun,49,m,w,cape coral,,false,attack,not fleeing,false
+2021-03-12,shot and tasered,knife,24,m,,harrison township,oh,false,other,not fleeing,false
+2021-03-14,shot,gun and vehicle,51,m,w,reidsville,,false,attack,other,false
+2021-03-14,shot,undetermined,21,m,h,laredo,,true,undetermined,,false
+2021-03-18,shot,gun,46,m,,arlington,tx,false,attack,not fleeing,false
+2021-03-26,shot,undetermined,25,m,,virginia beach,va,false,undetermined,,false
+2021-03-31,shot,knife,27,m,h,visalia,,false,attack,not fleeing,false
+2021-04-21,shot,undetermined,42,m,b,elizabeth city,,false,undetermined,car,true
+2021-05-01,shot and tasered,gun,23,m,,nashville,,true,attack,,true
+2021-05-04,shot,gun,37,f,,camden county,,false,attack,not fleeing,true
+2021-05-10,shot,gun,29,m,,lancaster,,true,attack,,false
+2021-05-14,shot,gun,28,m,,rochester,ny,false,other,car,true
+2021-05-14,shot,gun,,m,,denver,,false,other,car,false
+2021-05-19,shot and tasered,knife,52,m,,denver,,false,other,not fleeing,false
+2021-05-22,shot,bb gun,63,m,,beaver township,,false,other,,false
+2021-05-24,shot,gun,26,m,b,washington,,false,attack,foot,true
+2021-05-26,shot,gun,38,m,,columbia,,false,other,,false
+2021-06-07,shot,undetermined,44,m,,happy valley,or,false,other,other,false
+2021-06-14,shot,unknown weapon,54,m,,abbeville,,false,other,not fleeing,false
+2021-06-20,shot,bb gun,31,m,,graham county,nc,false,other,car,false
+2021-06-22,shot,gun,26,m,,de soto,,false,attack,,false
+2021-06-25,shot,toy weapon,23,m,w,fairbanks,,false,attack,not fleeing,false
+2021-07-01,shot,gun,54,f,,kingsport,,false,other,,false
+2021-06-22,shot,gun,27,m,,covington,ga,false,attack,,false
+2016-02-12,shot,gun,32,f,b,syracuse,ny,true,other,not fleeing,false
+2020-01-16,shot,gun,35,m,w,wausau,wi,false,attack,,false
+2018-11-06,shot,gun,67,m,,st. cloud,fl,true,attack,not fleeing,false
+2020-02-08,shot,gun,46,m,w,cuba,mo,false,attack,not fleeing,false
+2018-07-14,shot,gun,68,m,b,florence,sc,false,attack,not fleeing,false
+2020-04-14,shot,gun,31,m,w,old town,me,false,attack,not fleeing,false
+2021-05-20,shot,gun,31,m,,washington county,va,false,attack,not fleeing,false
+2015-10-19,shot,,53,m,b,los angeles,ca,false,attack,not fleeing,false
+2020-08-10,shot,knife,40,m,h,grand island,ne,true,attack,not fleeing,false
+2020-05-09,shot,gun,27,m,w,calypso,nc,false,other,not fleeing,false
+2020-11-05,shot,vehicle,36,m,w,tulsa,ok,false,attack,not fleeing,false
+2015-07-09,shot and tasered,taser,38,m,w,los angeles,ca,false,attack,other,false
+2018-06-14,shot,gun and car,18,m,b,las vegas,nv,false,attack,car,false
+2018-06-23,shot,bow and arrow,32,m,o,north shore,hi,true,attack,not fleeing,false
+2015-09-21,shot,gun,23,f,w,sand city,ca,false,attack,not fleeing,false
+2017-03-03,shot,gun,32,m,w,englewood,co,true,other,not fleeing,false
+2019-07-28,shot,gun,62,m,h,boyton beach,fl,false,attack,not fleeing,false
+2016-01-23,shot,toy weapon,43,m,w,clanton,al,false,other,not fleeing,true
+2015-06-10,shot,gun,19,m,b,bronx,ny,false,attack,not fleeing,false
+2018-10-29,shot,gun,34,m,w,south lake tahoe,ca,false,attack,car,false
+2016-05-04,shot,,52,m,w,philadelphia,pa,false,other,not fleeing,false
+2020-05-17,shot,gun,25,m,h,pasco,wa,false,attack,,false
+2017-08-31,shot,gun,54,f,w,fort myers,fl,false,attack,not fleeing,false
+2020-04-10,shot,unarmed,33,m,w,philadelphia,pa,false,other,not fleeing,false
+2020-11-03,shot,gun,59,m,w,jefferson county,tx,false,attack,not fleeing,false
+2021-02-01,shot,vehicle,34,m,,tucson,az,false,attack,other,false
+2018-03-12,shot,,32,m,w,west fargo,nd,false,attack,car,false
+2018-10-07,shot,gun,39,m,w,lawtey,fl,true,attack,not fleeing,false
+2021-01-15,shot,gun,24,m,b,carmichael,ca,false,attack,not fleeing,false
+2021-03-28,shot,knife,26,m,h,lompoc,ca,false,other,not fleeing,true
+2021-06-14,shot,knife,65,m,h,calexico,ca,false,attack,not fleeing,true
+2017-09-01,shot,unknown weapon,45,m,w,mount hope,wi,false,other,foot,false
+2021-01-15,shot,gun,27,m,,el paso,tx,true,other,,false
+2016-12-17,shot,gun,44,m,n,everett,wa,false,other,not fleeing,false
+2015-03-27,shot,knife,26,f,b,oxnard,ca,false,other,not fleeing,false
+2020-07-05,shot,gun,70,m,w,mesa,az,true,attack,not fleeing,false
+2015-09-15,shot,railroad spikes,21,m,b,chalmette,la,false,attack,not fleeing,false
+2019-03-05,shot,undetermined,31,m,w,greenville,ms,true,undetermined,,false
+2015-12-26,shot,gun,38,m,h,homedale,id,false,attack,not fleeing,true
+2015-09-20,shot,gun,23,m,w,harrisonburg,va,false,attack,not fleeing,true
+2020-03-01,shot,gun,,m,,santa ana,ca,false,other,,false
+2019-08-05,shot,gun,57,m,w,rifle,co,true,other,foot,false
+2016-07-16,shot and tasered,gun,26,m,w,san bernardino,ca,false,attack,other,false
+2016-12-21,shot,,38,m,h,reno,nv,false,attack,car,false
+2016-06-24,shot,gun,36,m,b,paterson,nj,false,attack,not fleeing,false
+2018-01-17,shot,unarmed,16,m,w,franklin county,oh,false,other,not fleeing,false
+2015-01-26,shot,knife,34,m,h,wasco,ca,true,other,not fleeing,false
+2020-01-05,shot,gun,30,m,h,lubbock,tx,false,attack,foot,false
+2018-11-07,shot and tasered,gun,,m,,san antonio,tx,false,attack,not fleeing,false
+2020-04-22,shot,gun,40,m,b,florence,sc,false,attack,not fleeing,false
+2017-05-15,shot,undetermined,,m,,long beach,ca,false,attack,other,false
+2015-04-15,shot,unarmed,41,m,b,houston,tx,false,other,car,false
+2019-10-11,shot,gun,40,m,,pine bluff,ar,false,attack,foot,false
+2020-12-14,shot,gun,34,m,w,houston,tx,true,other,car,false
+2020-02-29,shot,gun,45,m,h,san antonio,tx,false,attack,not fleeing,false
+2015-01-15,shot,gun,27,m,b,indianapolis,in,false,attack,foot,false
+2015-07-31,shot,gun,34,m,w,roswell,nm,false,attack,not fleeing,false
+2015-10-10,shot and tasered,unknown weapon,35,m,h,lisle,il,false,undetermined,not fleeing,false
+2015-03-20,shot,gun,24,m,n,red valley,az,false,attack,car,false
+2020-11-05,shot,gun,32,m,h,ventura,ca,false,other,car,false
+2021-01-08,shot,undetermined,47,m,,sparta,tn,false,other,foot,false
+2016-06-23,shot,gun,,m,b,belleville,il,false,attack,foot,false
+2020-09-01,shot,gun,50,m,w,sacramento,ca,true,attack,foot,true
+2016-06-07,shot,vehicle,21,m,h,turlock,ca,false,other,not fleeing,false
+2018-05-07,shot,gun,26,m,w,tulsa,ok,false,other,not fleeing,true
+2017-02-11,shot,gun,27,m,b,kansas city,mo,false,attack,not fleeing,false
+2016-02-21,shot,undetermined,46,m,b,seattle,wa,false,other,not fleeing,false
+2016-11-29,shot,rock,55,m,w,friendswood,tx,false,other,car,true
+2017-07-15,shot,unarmed,40,f,w,minneapolis,mn,false,undetermined,not fleeing,false
+2017-06-29,shot,taser,37,m,h,deltona,fl,false,other,not fleeing,false
+2015-12-01,shot,gun,23,m,w,bangor,me,false,attack,foot,false
+2018-11-08,shot,gun,34,m,h,charleston view,ca,false,attack,foot,false
+2020-01-02,shot,gun,41,m,w,murrieta,ca,false,attack,car,true
+2017-05-29,shot,gun,62,m,,gerrardstown,wv,true,attack,not fleeing,false
+2020-09-15,shot,gun,,m,w,denver,co,false,attack,not fleeing,false
+2016-06-03,shot,knife,34,m,n,parker,az,false,other,not fleeing,false
+2018-06-06,shot,glass shard,43,m,h,merrick,ny,false,other,,false
+2015-09-12,shot,gun,45,m,w,west knox,tn,false,attack,not fleeing,false
+2019-09-05,shot,unarmed,43,m,w,east hartford,ct,false,attack,not fleeing,false
+2015-02-16,shot,gun,26,m,w,boise,id,false,attack,not fleeing,false
+2016-03-18,shot,gun,49,m,,byron,ca,true,attack,not fleeing,false
+2017-07-19,shot,unarmed,38,m,o,saginaw,mi,false,attack,not fleeing,false
+2019-05-11,shot,gun,39,m,w,tunbridge,vt,false,attack,not fleeing,false
+2017-01-04,shot,gun,64,m,w,lancaster,ky,false,attack,not fleeing,false
+2019-04-22,shot,gun,46,m,w,watauga,tx,false,attack,not fleeing,false
+2015-03-27,shot,gun,42,m,w,fort ashby,wv,false,attack,car,false
+2021-04-08,shot,gun,,m,,tallahassee,fl,false,attack,not fleeing,true
+2021-06-07,shot,knife,47,m,,bayonne,nj,true,other,,false
+2019-06-16,shot,knife,53,m,b,south bend,in,false,attack,not fleeing,false
+2015-12-21,shot,gun,25,m,b,aurora,co,false,attack,not fleeing,false
+2018-11-28,shot,vehicle,33,m,h,vancouver,wa,false,attack,car,false
+2015-04-29,shot,gun,33,m,h,mesa,az,true,attack,not fleeing,false
+2019-01-16,shot,vehicle,,m,b,west memphis,ar,false,other,car,false
+2016-06-26,shot,gun,22,m,b,lincoln,ne,false,attack,foot,false
+2017-09-22,shot,gun,27,m,o,huntington beach,ca,true,attack,not fleeing,false
+2015-04-21,shot,knife,35,m,h,los angeles,ca,true,other,not fleeing,false
+2019-11-13,shot,knife,,m,w,mandarin,fl,true,undetermined,not fleeing,true
+2015-06-01,shot,gun,23,m,w,greece,ny,true,attack,other,false
+2019-05-17,shot,knife,39,m,h,davie,fl,false,other,not fleeing,false
+2018-03-19,shot,gun,50,m,n,utica,ky,false,attack,other,false
+2020-02-14,shot,knife,,m,h,rialto,ca,false,other,not fleeing,false
+2016-05-28,shot,gun,58,m,w,albuquerque,nm,false,attack,not fleeing,true
+2018-11-21,shot,knife,24,m,h,bell gardens,ca,false,attack,not fleeing,false
+2016-04-03,shot,gun,25,m,w,austin,tx,false,attack,foot,false
+2016-09-20,shot,gun,49,m,w,westminster,co,false,other,foot,false
+2017-05-10,shot and tasered,,50,m,w,barona indian reservation,ca,false,other,car,false
+2016-06-27,shot,gun,32,m,w,cochran,ga,false,attack,not fleeing,false
+2018-08-27,shot,gun,20,m,w,phoenix,az,false,attack,not fleeing,false
+2015-04-26,shot,gun,76,m,w,kings county,ca,false,attack,not fleeing,false
+2015-09-07,shot,metal pipe,45,m,h,fresno,ca,false,other,foot,true
+2021-02-23,shot,gun,39,m,w,eagle point,or,false,attack,car,false
+2018-02-03,shot,toy weapon,,m,b,atlanta,ga,false,attack,foot,false
+2016-11-21,shot,gun,19,m,b,st. louis,mo,false,attack,foot,false
+2018-08-18,shot and tasered,gun,28,m,h,phoenix,az,false,other,foot,false
+2018-03-20,shot,gun,20,m,w,winter haven,fl,true,attack,not fleeing,false
+2020-04-26,shot,gun,26,m,a,la plata,md,false,attack,not fleeing,false
+2019-10-15,shot,unarmed,30,m,w,hope ranch,ca,false,other,not fleeing,false
+2016-05-29,shot and tasered,unarmed,38,m,w,stoneville,nc,false,other,car,false
+2019-10-25,shot,unknown weapon,,m,,dalton,ga,false,other,not fleeing,false
+2017-12-15,shot,gun,57,m,,lexington,va,false,attack,foot,false
+2020-01-08,shot,gun,27,m,,nipton,ca,true,attack,car,false
+2015-01-09,shot,gun,71,m,w,england,ar,false,attack,not fleeing,false
+2015-01-06,shot,gun,35,m,w,assaria,ks,false,attack,not fleeing,false
+2016-02-07,shot,gun,36,m,w,austin,ar,false,other,not fleeing,false
+2021-05-01,shot,gun,62,m,w,green bay,wi,false,attack,not fleeing,false
+2019-05-02,shot,gun,76,m,,parkville,md,true,attack,not fleeing,true
+2019-07-19,shot,gun,39,m,w,league city,tx,true,attack,not fleeing,false
+2020-04-05,shot,knife,,m,w,ada,ok,true,attack,not fleeing,false
+2019-03-19,shot,gun,61,m,w,university city,mo,true,attack,not fleeing,false
+2019-10-01,shot,gun,34,m,w,rutland,vt,false,attack,car,false
+2018-03-12,shot,gun,47,m,w,blackman township,mi,false,attack,foot,false
+2015-01-27,shot,gun,33,m,b,columbus,oh,false,attack,not fleeing,false
+2021-04-15,shot,gun,29,m,,tuscaloosa,al,false,attack,other,true
+2020-12-18,shot,vehicle,65,m,,lucerne valley,ca,false,attack,car,false
+2018-01-10,shot,vehicle,21,m,b,palmdale,ca,false,other,car,false
+2019-12-07,shot,gun,65,m,w,nokomis,fl,true,attack,not fleeing,false
+2016-12-21,shot,gun,25,m,w,burns flat,ok,false,attack,other,false
+2017-04-20,shot,unarmed,17,f,w,glendale,az,false,other,car,false
+2020-10-21,shot,knife,45,m,b,moss point,ms,false,attack,not fleeing,false
+2016-06-22,shot,knife,37,m,h,wellington,fl,false,other,not fleeing,false
+2018-05-24,shot,unarmed,33,m,w,cleveland,oh,true,attack,not fleeing,false
+2019-07-17,shot,gun,35,m,w,mcalester,ok,false,attack,car,false
+2020-05-03,shot,knife,26,m,h,san jose,ca,false,attack,not fleeing,true
+2016-12-02,shot,gun,36,m,w,las cruces,nm,true,attack,not fleeing,false
+2016-02-24,shot,knife,16,m,w,blue springs,mo,true,other,not fleeing,false
+2015-01-02,shot,gun,47,m,w,aloha,or,false,attack,not fleeing,false
+2020-04-30,shot,gun,28,m,h,los angeles,ca,false,other,car,false
+2015-08-08,shot,gun,24,m,b,summerville,sc,false,attack,car,false
+2018-12-28,shot,gun,56,m,w,crawfordsville,in,false,other,not fleeing,false
+2021-03-26,shot,gun,32,m,w,weld county,co,false,attack,foot,false
+2016-02-11,shot,knife,35,m,w,maiden,nc,true,other,not fleeing,false
+2021-01-30,shot,vehicle,,m,,shepherdsville,ky,false,attack,car,false
+2015-11-04,shot,gun,57,m,b,houston,tx,false,attack,car,false
+2017-06-10,shot,knife,25,m,o,auburn,wa,false,other,car,false
+2018-08-07,shot,gun,24,m,w,monroe county,in,false,attack,not fleeing,true
+2021-06-13,shot,gun,20,m,h,acworth,ga,false,attack,foot,false
+2017-09-10,shot,,19,m,h,chicago,il,false,attack,not fleeing,true
+2020-03-24,shot,gun,34,m,w,schenectady,ny,true,attack,not fleeing,false
+2018-06-19,shot,knife,55,m,w,tucumcari,nm,false,attack,not fleeing,false
+2016-05-05,shot,gun,38,m,b,milwaukee,wi,false,attack,foot,true
+2018-08-29,shot,gun,72,m,w,washington court house,oh,false,other,not fleeing,false
+2017-12-07,shot,unarmed,19,m,n,denver,co,false,other,foot,false
+2019-01-02,shot,knife,20,m,b,whitehaven,tn,false,other,not fleeing,true
+2015-03-13,shot,knife,36,m,w,fontana,ca,false,attack,not fleeing,false
+2015-11-10,shot,toy weapon,63,m,w,colorado springs,co,true,attack,not fleeing,false
+2016-10-17,shot,sword,50,m,h,miami,fl,true,other,not fleeing,false
+2016-02-16,shot,,48,m,w,republic,mo,false,attack,car,false
+2018-11-10,shot,gun,41,m,b,clarksdale,ms,false,attack,not fleeing,false
+2019-09-30,shot,gun and car,36,m,w,yucca valley,ca,false,attack,car,false
+2015-05-20,shot,gun,29,m,b,lancaster,pa,false,attack,not fleeing,false
+2018-09-22,shot,gun,26,m,w,henderson,nv,false,attack,foot,true
+2019-06-03,shot,gun,59,m,w,collierville,tn,true,attack,not fleeing,false
+2019-01-28,shot,gun,59,m,w,houston,tx,false,attack,not fleeing,false
+2019-01-16,shot,knife,32,m,w,charlotte,nc,false,other,foot,false
+2016-06-14,shot,gun,54,m,o,amarillo,tx,false,attack,not fleeing,false
+2016-03-21,shot,toy weapon,25,m,w,stamford,ct,true,attack,not fleeing,false
+2021-02-16,shot,gun,51,m,h,miami,fl,false,other,not fleeing,false
+2018-02-17,shot,gun,55,m,w,catoosa,ok,true,attack,not fleeing,false
+2019-08-02,shot,gun,34,m,b,minneapolis,mn,false,attack,not fleeing,true
+2017-07-01,shot,knife,19,m,a,fort collins,co,true,other,not fleeing,true
+2017-11-01,shot,,28,m,w,pippa passes,ky,false,attack,car,false
+2017-07-11,shot,knife,47,m,b,leavenworth,ks,false,undetermined,not fleeing,false
+2015-09-09,shot,knife,59,m,a,el monte,ca,false,attack,not fleeing,false
+2018-03-30,shot,toy weapon,42,m,w,atwater,ca,false,other,not fleeing,false
+2018-04-15,shot,knife,36,m,n,lodge grass,mt,false,other,not fleeing,false
+2016-06-03,shot,knife,33,m,w,wasilla,ak,false,other,not fleeing,false
+2015-03-30,shot,gun,54,m,,boulder city,nv,false,attack,not fleeing,false
+2020-03-01,shot,gun,,m,,cloverleaf,tx,true,attack,not fleeing,false
+2018-07-30,shot,gun,,m,w,aurora,co,false,other,not fleeing,false
+2021-06-24,shot,unknown weapon,48,m,w,washington,nc,false,other,,false
+2017-08-03,shot,gun,57,m,w,lima,oh,false,attack,not fleeing,false
+2020-11-02,shot,gun,25,m,w,springfield,mo,false,attack,not fleeing,false
+2016-05-01,shot,gun,28,m,w,alamo,tn,true,other,not fleeing,false
+2016-10-04,shot,gun,51,m,w,hessel,mi,true,other,not fleeing,false
+2016-02-01,shot,gun,21,m,h,albuquerque,nm,true,attack,car,true
+2017-07-03,shot,gun,51,m,w,fishers,in,true,attack,not fleeing,false
+2019-01-05,shot,gun,81,m,,union county,sc,false,attack,not fleeing,false
+2018-07-15,shot,gun,34,m,w,alvin,tx,true,attack,not fleeing,false
+2017-01-07,shot,unarmed,41,m,w,elkridge,md,true,attack,not fleeing,false
+2015-03-22,shot and tasered,knife,36,m,w,portland,or,true,other,foot,false
+2016-06-10,shot,gun,32,m,h,pueblo,co,false,attack,foot,false
+2021-05-30,shot,gun,32,m,,louisville,ky,false,attack,foot,false
+2018-06-01,shot,unarmed,21,m,h,dundee,fl,false,attack,not fleeing,false
+2020-01-23,shot,knife,30,m,w,paris,tx,false,other,,false
+2019-05-30,shot,gun,32,f,b,huntsville,al,true,attack,not fleeing,false
+2016-03-13,shot,hammer,38,f,w,vancouver,wa,true,attack,not fleeing,false
+2020-01-02,shot and tasered,knife,30,m,h,ansonia,ct,false,attack,not fleeing,true
+2020-11-04,shot,gun,33,m,w,fort carson,co,false,attack,not fleeing,true
+2015-01-14,shot,knife,34,m,w,draper,ut,false,attack,not fleeing,true
+2017-01-23,shot,gun,52,m,w,brooklet,ga,false,attack,foot,false
+2020-11-15,shot,knife,35,m,w,meredith,nh,true,other,not fleeing,false
+2017-12-30,shot,gun,39,m,,los angeles,ca,false,other,not fleeing,false
+2016-12-31,shot and tasered,unarmed,33,m,w,mankato,mn,false,attack,not fleeing,false
+2016-06-18,shot,,17,m,w,carmichael,ca,false,other,car,false
+2020-07-14,shot,gun,32,m,h,knoxville,tn,false,attack,car,false
+2016-06-18,shot,unarmed,37,m,b,tupelo,ms,false,attack,foot,false
+2017-03-26,shot,unarmed,56,m,w,delray beach,fl,true,attack,not fleeing,false
+2017-09-20,shot,pipe,35,m,h,oklahoma city,ok,false,other,not fleeing,false
+2015-11-15,shot and tasered,taser,32,m,w,spring lake,nc,false,attack,not fleeing,false
+2017-01-21,shot,gun,44,m,b,greenville,ms,false,attack,not fleeing,false
+2020-03-08,shot,gun,65,m,,montgomery,al,false,attack,not fleeing,false
+2019-09-20,shot,gun,57,m,w,lakewood,co,false,attack,not fleeing,false
+2019-01-11,shot,gun,26,m,b,lake charles,la,false,other,other,false
+2015-05-07,shot,knife,72,m,,lawrenceville,ga,true,other,not fleeing,false
+2017-10-24,shot,unarmed,37,m,w,plymouth township,pa,false,attack,not fleeing,false
+2020-12-31,shot,vehicle,63,m,,starke county,in,false,attack,car,false
+2018-03-26,shot,gun,34,m,w,wise county,va,false,other,car,false
+2017-01-11,shot,gun,41,m,o,lake elsinore,ca,false,attack,other,false
+2019-12-29,shot,chain,34,m,w,juneau,ak,false,other,not fleeing,false
+2015-04-22,shot,gun,39,m,a,eldorado springs,co,false,attack,not fleeing,false
+2019-12-12,shot,gun,34,m,b,anaheim,ca,false,other,not fleeing,true
+2018-03-04,shot,toy weapon,,m,h,abington township,pa,false,other,not fleeing,false
+2017-08-24,shot,gun,24,m,b,orange,nj,false,other,foot,false
+2016-10-18,shot,gun,34,m,w,paris,ky,false,attack,not fleeing,false
+2021-02-25,shot,gun,37,m,w,duluth,mn,false,attack,,true
+2017-05-21,shot,unarmed,37,m,h,orlando,fl,false,attack,not fleeing,false
+2017-03-04,shot,gun,50,m,w,fountain inn,sc,true,attack,not fleeing,false
+2018-07-26,shot,gun,18,m,h,kent station,wa,false,other,not fleeing,false
+2019-05-16,shot,gun,58,f,w,new boston,tx,true,attack,not fleeing,false
+2016-08-05,shot,knife,58,m,w,aldie,va,true,other,not fleeing,false
+2017-04-20,shot,gun,64,m,w,logan county,ok,true,attack,not fleeing,false
+2017-12-26,shot,gun,28,m,b,lawrence,in,false,attack,car,false
+2016-11-12,shot,gun,40,m,w,anchorage,ak,false,attack,not fleeing,false
+2019-04-11,shot,gun,34,m,b,st. louis,mo,false,attack,foot,false
+2021-06-04,shot,gun,29,m,b,rochester,ny,false,attack,,false
+2019-08-13,shot,gun,,m,w,louisville,ky,false,attack,not fleeing,false
+2018-11-22,shot,gun,21,m,b,hoover,al,false,other,not fleeing,false
+2020-03-16,shot,gun,,m,,miami,fl,true,attack,other,false
+2016-01-30,shot,scissors,38,m,h,fort collins,co,false,other,not fleeing,false
+2020-05-19,shot,unknown weapon,69,m,b,tallahassee,fl,false,other,not fleeing,false
+2020-11-03,shot,gun,38,m,,henderson,nv,false,attack,not fleeing,true
+2019-12-02,shot,gun,21,m,b,daytona beach,fl,false,attack,foot,true
+2016-12-02,shot,crowbar,22,m,w,simpsonsville,ky,false,other,not fleeing,false
+2021-06-23,shot and tasered,knife,39,m,,walnut,ms,true,other,foot,false
+2015-05-20,shot and tasered,knife,52,m,w,green,oh,false,other,not fleeing,false
+2019-04-20,shot,gun,29,m,h,colorado springs,co,false,attack,not fleeing,true
+2019-04-03,shot,gun,,m,w,pelion,sc,false,other,car,false
+2015-06-28,shot,toy weapon,29,m,w,portland,or,false,attack,not fleeing,false
+2015-10-12,shot,gun,31,m,w,brookhaven,ms,false,attack,not fleeing,false
+2017-05-21,shot,unarmed,24,m,b,converse,la,false,attack,not fleeing,false
+2021-03-13,shot,undetermined,,m,,monahans,tx,false,undetermined,,false
+2021-06-08,shot,vehicle,38,m,,espanola,nm,false,attack,car,false
+2015-01-11,shot and tasered,gun,29,m,h,north las vegas,nv,false,attack,foot,false
+2021-03-29,shot,gun,33,m,,corpus christi,tx,false,attack,foot,true
+2019-11-23,shot,toy weapon,24,m,h,pueblo,co,false,attack,not fleeing,false
+2018-12-26,shot,gun,35,m,b,clearwater,fl,true,attack,not fleeing,false
+2020-02-14,shot,gun,58,m,w,polkton,nc,false,attack,car,false
+2017-03-04,shot,metal object,26,m,w,cabazon,ca,false,other,foot,false
+2016-03-20,shot,toy weapon,16,m,b,gainesville,fl,true,other,not fleeing,false
+2018-03-05,shot,gun,28,m,w,sandpoint,id,true,attack,not fleeing,false
+2016-11-06,shot,,17,m,w,phenix city,al,false,other,car,false
+2015-07-01,shot,,24,m,b,mcminnville,or,false,attack,foot,false
+2019-01-06,shot,gun,42,m,b,hurricane,wv,false,attack,car,false
+2015-02-16,shot,gun,56,m,w,marana,az,false,attack,not fleeing,false
+2021-02-11,shot,knife,32,m,w,waterville,me,false,other,foot,false
+2020-09-06,shot,knife,49,m,h,virginia beach,va,false,other,not fleeing,false
+2015-05-03,shot,gun,36,m,w,roosevelt,ut,true,attack,not fleeing,true
+2019-02-23,shot,gun,24,m,w,victorville,ca,true,attack,not fleeing,false
+2015-12-10,shot,gun,,m,,hemet,ca,false,attack,not fleeing,false
+2019-11-28,shot,gun,34,m,w,barton county,mo,false,other,car,false
+2017-04-15,shot,gun,56,m,w,colebrook township,oh,true,attack,not fleeing,false
+2016-02-16,shot,knife,51,m,w,fairfield,ct,true,other,not fleeing,false
+2021-06-09,shot,gun,36,m,,atlanta,ga,false,attack,other,false
+2018-03-23,shot,gun,20,m,h,childress,tx,false,attack,foot,false
+2016-12-02,shot,gun,33,m,w,tuscumbia,al,false,attack,not fleeing,false
+2021-02-20,shot,gun,26,m,w,lincoln,ne,false,attack,car,true
+2017-09-14,shot,knife,50,m,w,frametown,wv,false,attack,not fleeing,false
+2015-10-26,shot,gun,21,f,b,washington,dc,false,attack,not fleeing,false
+2017-06-12,shot,gun,35,m,w,cade,la,false,other,not fleeing,false
+2019-05-23,shot,gun,56,m,w,wichita,ks,true,attack,not fleeing,false
+2020-03-25,shot,knife,53,m,w,london,ar,true,other,not fleeing,false
+2016-11-22,shot,gun,45,m,h,la mirada,ca,false,attack,not fleeing,false
+2021-02-01,shot,gun,57,m,w,snyder,tx,false,attack,,false
+2020-11-04,shot,knife,52,m,b,sacramento,ca,false,attack,not fleeing,false
+2017-04-01,shot,knife,30,m,a,new iberia,la,false,other,,false
+2017-04-12,shot,gun,28,m,b,los angeles,ca,false,other,not fleeing,false
+2019-01-05,shot,gun,55,m,w,santa clara,ca,false,attack,not fleeing,false
+2015-01-22,shot and tasered,knife,17,f,w,longview,tx,true,other,not fleeing,false
+2016-04-05,shot,knife,52,m,w,west springfield,ma,true,other,not fleeing,false
+2019-12-15,shot,gun,27,m,h,brownsville,tx,false,attack,not fleeing,false
+2017-10-05,shot,unarmed,35,m,w,hiram,ga,false,other,not fleeing,false
+2016-07-27,shot,knife,24,m,w,scottsdale,az,false,other,foot,true
+2015-12-18,shot,,32,m,w,knoxville,tn,false,attack,car,false
+2020-12-07,shot,gun,44,m,b,flint,mi,false,attack,,false
+2015-12-02,shot,gun,36,m,h,deming,nm,false,attack,not fleeing,false
+2020-05-07,shot,knife,31,m,h,long beach,ca,false,other,not fleeing,false
+2019-08-05,shot,gun,29,m,h,salt lake city,ut,false,attack,not fleeing,true
+2015-01-29,shot,gun,31,m,w,wyoming,mi,true,attack,not fleeing,false
+2017-08-22,shot,gun,48,m,w,los angeles,ca,false,other,not fleeing,false
+2016-10-08,shot,knife,21,m,h,federal way,wa,true,other,not fleeing,false
+2019-10-20,shot,toy weapon,33,f,w,boise,id,true,attack,not fleeing,true
+2017-04-09,shot,gun,36,m,,ontario,ca,false,other,not fleeing,false
+2021-05-31,shot,gun,49,m,,milwaukee,wi,false,attack,not fleeing,false
+2019-07-03,shot,unarmed,49,m,a,chino,ca,false,other,not fleeing,true
+2015-09-26,shot,knife,46,m,b,baton rouge,la,false,attack,not fleeing,false
+2020-05-09,shot,rock,47,m,b,claxton,ga,true,attack,foot,false
+2017-11-04,shot,gun,24,m,b,columbus,ms,false,other,not fleeing,true
+2015-03-14,shot,gun,26,m,w,kenosha,wi,false,attack,car,false
+2017-08-14,shot,toy weapon,45,m,w,colorado springs,co,false,attack,foot,false
+2018-05-03,shot,machete,26,m,h,orosi,ca,true,attack,not fleeing,false
+2020-07-30,shot,knife,41,m,,chino,ca,false,other,not fleeing,false
+2021-06-27,shot,gun,39,m,,graham,tx,true,other,not fleeing,false
+2018-03-12,shot,gun,31,m,w,colorado springs,co,false,other,not fleeing,false
+2019-07-14,shot,gun,22,m,b,hollywood,fl,false,attack,car,false
+2017-06-24,shot,gun,37,m,w,florence,or,true,attack,car,false
+2019-09-21,shot,knife,58,m,n,riverton,wy,true,attack,not fleeing,false
+2020-05-27,shot,sword,50,m,h,los angeles,ca,false,attack,,false
+2018-11-16,shot,gun,,m,,houston,tx,false,attack,not fleeing,false
+2018-01-03,shot,gun,28,m,b,oakland,ca,false,attack,not fleeing,false
+2019-01-31,shot,gun,24,m,,passaic,nj,false,other,foot,false
+2021-01-21,shot,knife,,m,,new york,ny,false,other,not fleeing,false
+2018-06-07,shot,knife,20,f,w,austin,tx,false,other,,true
+2021-05-23,shot,gun,30,m,h,kings county,ca,false,attack,car,false
+2020-07-11,shot,gun,23,m,w,monument,co,false,attack,car,false
+2016-09-10,shot,toy weapon,69,m,w,montcalm,wv,true,other,not fleeing,true
+2015-10-09,shot,gun,62,f,w,aguanga,ca,false,attack,not fleeing,false
+2016-02-25,shot,pole,56,m,b,montgomery,al,false,undetermined,not fleeing,true
+2016-08-07,shot,knife,20,m,b,harrisburg,pa,true,other,not fleeing,false
+2018-06-22,shot,toy weapon,,m,,inglewood,ca,true,attack,not fleeing,false
+2017-10-22,shot,unarmed,30,m,n,crandon,wi,false,attack,not fleeing,false
+2015-07-29,shot,gun,53,m,w,logan,ut,true,attack,not fleeing,false
+2016-07-31,shot,taser,38,m,h,wapato,wa,false,other,not fleeing,false
+2019-01-28,shot,unarmed,58,f,w,houston,tx,false,attack,not fleeing,false
+2016-06-26,shot,gun,30,m,b,dolton,il,false,attack,not fleeing,false
+2016-06-25,shot and tasered,unarmed,36,m,h,gainesville,ga,false,attack,other,false
+2017-06-06,shot,gun,50,m,,vancouver,wa,false,attack,car,false
+2015-07-05,shot and tasered,toy weapon,25,m,w,austin,tx,true,attack,not fleeing,false
+2017-02-25,shot,gun,39,m,w,lumpkin,ga,false,attack,car,false
+2018-05-18,shot,hatchet,24,m,w,gresham,or,false,other,car,false
+2019-11-11,shot,gun,59,f,w,loveland,co,false,attack,not fleeing,false
+2020-07-10,shot,gun,60,m,w,forksville,pa,false,undetermined,not fleeing,false
+2020-08-27,shot,gun,38,m,w,salt lake city,ut,false,other,foot,false
+2020-12-13,shot,knife,26,m,w,sacramento,ca,true,other,not fleeing,false
+2015-10-02,shot,knife,55,f,w,aloha,or,true,other,not fleeing,false
+2016-06-20,shot and tasered,knife,20,m,w,lake havasu city,az,false,other,not fleeing,true
+2016-04-10,shot,knife,28,m,h,los angeles,ca,false,attack,not fleeing,false
+2016-11-13,shot and tasered,baseball bat,38,m,,bloomsburg,pa,true,attack,not fleeing,false
+2019-03-10,shot,gun,51,m,h,lakewood,co,false,attack,car,false
+2019-07-11,shot,knife,32,m,w,arpin,wi,true,attack,not fleeing,false
+2019-09-01,shot,vehicle,49,m,w,sand springs,ok,false,attack,car,true
+2021-02-05,shot,gun and vehicle,36,m,b,stratford,ct,false,attack,not fleeing,true
+2020-08-24,shot,gun,,m,h,albuquerque,nm,false,attack,,false
+2016-09-02,shot,gun,40,m,,parker,co,true,attack,car,true
+2017-06-02,shot,gun,55,m,h,laredo,tx,false,attack,not fleeing,false
+2020-02-19,shot,gun,38,m,h,red bluff,ca,false,attack,not fleeing,false
+2019-04-10,shot,gun,21,m,h,indio,ca,false,other,not fleeing,false
+2018-04-05,shot,vehicle,26,m,b,barstow,ca,false,attack,not fleeing,false
+2021-04-02,shot,gun,,f,,long beach,ca,true,attack,not fleeing,true
+2021-04-01,shot,knife,47,m,w,brighton,il,true,attack,not fleeing,false
+2018-02-17,shot,gun,28,m,b,inwood,wv,false,attack,not fleeing,false
+2017-11-10,shot,knife,43,m,b,phoenix,az,false,attack,not fleeing,false
+2017-04-26,shot,gun,53,m,w,lewistown,pa,true,other,not fleeing,false
+2017-08-01,shot,knife,42,m,w,mt. airy,nc,false,other,not fleeing,false
+2019-05-30,shot,gun,22,m,h,amarillo,tx,false,attack,foot,false
+2020-10-30,shot,unarmed,43,m,w,el paso,tx,false,other,car,false
+2018-09-20,shot,gun,55,m,w,honolulu,hi,false,attack,not fleeing,false
+2019-12-17,shot,gun,27,m,w,fort walton beach,fl,false,attack,car,false
+2015-12-21,shot,gun,34,m,h,hemet,ca,false,attack,not fleeing,false
+2015-03-11,shot,gun,53,m,w,hoover,al,true,attack,not fleeing,false
+2018-08-05,shot,gun,58,m,,hesperia,ca,false,other,not fleeing,false
+2016-06-07,shot,gun,49,m,b,norman,va,false,other,not fleeing,false
+2018-02-09,shot,gun,39,m,b,locust grove,ga,false,attack,not fleeing,false
+2017-01-24,shot,unarmed,22,m,w,sugar creek,mo,false,other,car,false
+2018-09-08,shot,gun,63,m,w,citronelle,al,false,attack,not fleeing,false
+2015-10-20,shot,knife,30,m,w,mandeville,la,false,attack,not fleeing,false
+2017-11-07,shot,gun,32,f,w,marietta,ga,true,attack,not fleeing,false
+2017-09-19,shot,undetermined,53,m,w,bernice,la,false,undetermined,,false
+2015-12-05,shot and tasered,straight edge razor,51,m,w,miami,fl,false,other,not fleeing,true
+2015-07-07,shot,gun,47,m,h,bakersfield,ca,false,attack,not fleeing,false
+2015-06-30,shot,gun,52,m,w,franklin,nc,false,attack,not fleeing,false
+2018-01-25,shot,unarmed,47,m,h,houston,tx,false,other,not fleeing,false
+2019-08-10,shot,knife,57,m,w,bradley county,tn,false,attack,not fleeing,false
+2019-04-12,shot,knife,54,m,a,richmond,ca,false,attack,not fleeing,false
+2016-01-27,shot,gun,26,m,h,cobb county,ga,false,attack,car,false
+2018-04-26,shot,knife,22,m,,vernon,tx,false,attack,car,false
+2020-02-16,shot,gun,40,m,h,poinciana,fl,false,attack,car,false
+2020-11-01,shot,gun,43,m,w,seymour,in,false,other,foot,false
+2021-01-08,shot,gun,24,m,b,gaithersburg,md,false,other,foot,false
+2015-06-05,shot,gun,50,m,h,santa maria,ca,false,attack,not fleeing,false
+2016-03-24,shot,gun and knife,48,m,h,pueblo,co,false,other,not fleeing,true
+2019-05-22,shot,gun,47,m,w,inman,sc,false,attack,not fleeing,false
+2018-12-21,shot,knife,56,m,w,springfield,fl,false,other,not fleeing,false
+2017-11-28,shot,gun,59,m,w,hillyard,wa,false,attack,foot,false
+2017-04-27,shot,gun,26,m,b,middletown,de,false,attack,not fleeing,false
+2015-01-19,shot,knife,49,m,w,weymouth,ma,false,attack,not fleeing,false
+2019-12-27,shot,undetermined,42,m,w,south ogden,ut,false,undetermined,car,false
+2016-04-05,shot,unarmed,44,m,b,indianapolis,in,false,attack,not fleeing,true
+2019-05-06,shot,gun,33,m,h,mesa,az,false,other,not fleeing,false
+2020-09-12,shot,gun,88,m,b,west sacramento,ca,true,other,not fleeing,true
+2018-06-04,shot,gun,40,m,w,springfield,mo,false,attack,foot,false
+2018-06-03,shot,ax,,m,,mecca,ca,false,other,not fleeing,false
+2019-06-03,shot,gun,23,m,w,san ysidro,ca,true,attack,car,false
+2020-04-09,shot,unarmed,39,m,w,brandon,co,false,attack,foot,false
+2017-08-27,shot,knife,34,m,w,sharpsburg,ky,false,attack,foot,false
+2016-03-01,shot,gun,37,m,w,gautier,ms,false,attack,not fleeing,false
+2018-10-17,shot and tasered,knife,61,m,w,kearns,ut,false,other,,false
+2015-02-20,shot,gun,77,m,b,birmingham,al,true,attack,not fleeing,false
+2020-03-13,shot,gun,50,m,a,garland,tx,false,attack,not fleeing,false
+2016-08-03,shot,gun,69,m,w,scott county,va,false,other,car,false
+2015-04-02,shot,gun,32,m,b,rock island,il,false,attack,foot,false
+2016-05-15,shot,gun,35,m,w,shawnee national forest,il,false,attack,foot,false
+2019-02-08,shot,unarmed,25,m,w,bakersfield,ca,false,other,not fleeing,false
+2020-05-27,shot,knife,31,m,h,fullerton,ca,false,attack,not fleeing,true
+2018-07-11,shot,knife,45,f,w,willis,tx,false,other,not fleeing,false
+2020-06-09,shot,gun,38,m,b,orlando,fl,false,attack,not fleeing,false
+2021-04-13,shot,gun,36,m,,san diego,ca,false,other,other,false
+2017-04-14,shot,gun,,m,,paterson,nj,true,attack,not fleeing,false
+2019-12-03,shot,gun,26,m,b,kansas city,mo,false,other,not fleeing,false
+2019-11-05,shot,gun,32,m,a,leon,wi,false,other,not fleeing,false
+2019-05-02,shot,unarmed,52,m,w,glenwood,ga,false,attack,other,false
+2015-12-31,shot,unarmed,23,m,b,las vegas,nv,false,other,not fleeing,true
+2018-02-06,shot,unarmed,59,m,w,st. augustine,fl,false,other,not fleeing,false
+2020-08-20,shot,gun,43,m,w,wimberley,tx,true,attack,car,false
+2020-06-18,shot,gun,38,m,w,westminister,co,false,other,not fleeing,false
+2019-11-07,shot,gun,66,m,w,conyers,ga,false,attack,not fleeing,false
+2015-10-21,shot,knife,35,m,h,calexico,ca,false,other,other,false
+2015-10-05,shot,gun,18,m,b,midwest city,ok,false,attack,not fleeing,false
+2018-05-16,shot,knife,59,m,w,martins ferry,oh,false,other,not fleeing,false
+2019-11-01,shot,gun,46,m,h,adams county,co,false,attack,not fleeing,false
+2021-05-21,shot,gun,,m,,norwood,la,false,other,,false
+2016-10-25,shot,toy weapon,25,f,w,elkton,md,false,attack,not fleeing,false
+2016-01-04,shot,unknown weapon,27,m,b,ragley,la,false,undetermined,not fleeing,false
+2016-09-17,shot,gun,55,m,w,rutherfordton,nc,true,attack,not fleeing,false
+2015-08-05,shot,gun,40,m,w,tacoma,wa,false,attack,not fleeing,false
+2016-02-05,shot,gun,30,m,w,milton,fl,false,other,car,false
+2018-12-16,shot,gun,46,m,b,kansas city,ks,false,attack,not fleeing,false
+2018-03-15,shot and tasered,unarmed,27,m,b,casa grande,az,false,attack,not fleeing,false
+2019-03-07,shot,gun,,m,h,vancouver,wa,false,other,not fleeing,false
+2020-12-01,shot,gun,28,m,b,detroit,mi,false,attack,car,false
+2020-12-23,shot,gun,45,m,w,dalton,nh,false,attack,not fleeing,false
+2018-11-29,shot,unknown weapon,37,m,w,old town,me,false,undetermined,not fleeing,false
+2020-08-29,shot,gun,44,m,b,holly hill,fl,false,attack,not fleeing,true
+2017-09-21,shot,knife,40,m,w,tacoma,wa,true,other,not fleeing,false
+2016-06-01,shot,gun,21,m,b,newnan,ga,false,attack,foot,true
+2017-08-04,shot,gun,35,m,w,spanish springs,nv,false,other,not fleeing,false
+2017-02-20,shot,unarmed,27,m,w,st. joseph,mo,false,attack,not fleeing,false
+2019-02-03,shot,gun,18,m,w,orange park,fl,false,other,not fleeing,false
+2015-11-30,shot,gun,18,m,b,atlanta,ga,false,attack,foot,false
+2019-02-22,shot,vehicle,21,m,b,miami gardens,fl,false,attack,car,false
+2019-11-27,shot,sword,40,m,b,mansfield,oh,false,other,not fleeing,false
+2020-02-25,shot,toy weapon,23,m,w,brea,ca,false,attack,,false
+2015-08-08,shot,gun,33,m,b,brookshire,tx,false,attack,not fleeing,false
+2021-04-12,shot,gun,28,m,b,bremen,ga,false,attack,car,false
+2017-05-08,shot,rock,32,m,b,rancho cordova,ca,true,attack,foot,false
+2020-12-24,shot,knife,39,m,w,oakland,tn,false,attack,not fleeing,false
+2016-09-15,shot,gun,32,m,h,phoenix,az,false,other,other,false
+2016-12-10,shot,gun,35,m,b,sumter,sc,false,attack,foot,true
+2015-07-13,shot,gun,24,m,w,dunsmuir,ca,false,attack,car,false
+2015-04-01,shot,knife,36,m,w,hamilton,nj,false,attack,not fleeing,false
+2020-06-02,shot,gun,65,m,w,cottonwood,ca,false,other,not fleeing,false
+2017-11-14,shot,gun,23,m,,phoenix,az,false,attack,foot,false
+2018-02-08,shot,knife,35,m,h,grant-valkaria,fl,true,other,not fleeing,false
+2018-10-27,shot,unknown weapon,44,m,a,las vegas,nv,true,other,not fleeing,true
+2020-06-17,shot,gun,31,m,b,rosamond,ca,false,attack,not fleeing,false
+2021-03-23,shot,knife,44,m,,jacksonville,mo,false,other,foot,false
+2015-02-16,shot,toy weapon,24,m,w,provo,ut,true,attack,not fleeing,false
+2017-06-03,shot,gun,44,m,w,avondale,az,false,attack,not fleeing,false
+2015-06-13,shot,flagpole,35,m,b,louisville,ky,false,other,not fleeing,false
+2017-07-07,shot,gun,30,m,b,columbus,oh,false,other,not fleeing,true
+2020-11-15,shot,hatchet,50,f,,lubbock,tx,true,other,not fleeing,true
+2020-11-07,shot,gun,43,m,w,lilburn,ga,false,attack,not fleeing,false
+2016-09-06,shot,vehicle,25,m,w,omaha,ne,false,other,other,false
+2021-02-01,shot,unarmed,58,m,w,caroline county,va,true,other,not fleeing,false
+2018-02-26,shot,gun,37,m,w,gilbert,az,false,attack,,false
+2015-10-02,shot,gun,28,m,h,sierra vista,az,false,attack,car,false
+2018-03-02,shot,gun,48,m,w,scottsdale,az,false,other,not fleeing,false
+2019-03-05,shot,gun,22,m,,dekalb county,ga,false,attack,foot,false
+2015-03-31,shot,gun,36,m,w,carollwood,fl,false,attack,not fleeing,false
+2020-08-15,shot,knife,54,m,w,denver,co,false,attack,not fleeing,false
+2018-10-10,shot,gun,21,m,w,las vegas,nv,true,attack,foot,true
+2020-12-13,shot,gun and vehicle,29,m,,farmington,ut,false,attack,not fleeing,true
+2020-11-30,shot,bb gun,33,m,b,phoenix,az,true,attack,not fleeing,true
+2017-08-08,shot,gun,17,m,b,dalton,il,false,other,other,false
+2018-10-20,shot,gun,35,m,w,paris,tx,false,attack,not fleeing,false
+2018-01-05,shot,gun,28,m,b,whitehall,oh,false,attack,not fleeing,false
+2019-07-17,shot,gun,35,m,b,birmingham,al,false,attack,foot,false
+2020-08-21,shot,gun,42,m,w,nipomo,ca,true,attack,not fleeing,false
+2015-10-11,shot,gun,23,m,b,taylors,sc,false,attack,not fleeing,false
+2016-02-08,shot,gun,33,m,b,chester,pa,false,attack,car,false
+2018-04-29,shot,unarmed,38,m,w,shreveport,la,false,attack,foot,false
+2017-02-24,shot,gun,62,m,w,reading,pa,false,attack,not fleeing,false
+2017-06-02,shot,gun,18,m,a,tulsa,ok,false,attack,foot,false
+2016-10-25,shot,toy weapon,25,m,w,elkton,md,true,attack,not fleeing,false
+2017-04-17,shot,,33,m,w,clarksville,tn,false,other,car,false
+2021-03-15,shot and tasered,knife,62,m,w,muhlenberg township,pa,false,other,not fleeing,false
+2015-09-27,shot,gun,43,m,w,rossville,ga,false,attack,not fleeing,false
+2017-12-26,shot,gun,38,f,h,farmers branch,tx,false,attack,not fleeing,false
+2020-08-17,shot,knife,65,m,h,bakersfield,ca,false,other,car,true
+2020-11-27,shot,gun,,m,,wilsonville,or,true,other,,false
+2015-06-26,shot,gun,28,m,h,san antonio,tx,false,other,foot,false
+2018-02-27,shot,gun,33,m,w,coeur d'alene,id,false,attack,not fleeing,false
+2021-02-04,shot,gun,34,m,b,baltimore,md,false,attack,not fleeing,false
+2016-06-11,shot,spear,31,m,h,maywood,ca,false,other,not fleeing,false
+2016-03-05,shot,gun,22,m,w,beaumont,tx,true,other,not fleeing,false
+2019-02-09,shot,gun,25,m,w,del city,ok,false,attack,not fleeing,false
+2020-10-31,shot,gun,44,m,w,maryville,tn,true,other,,false
+2016-10-13,shot,gun,50,m,,las vegas,nv,false,other,car,true
+2015-08-22,shot and tasered,gun,39,m,b,troy,ny,false,attack,foot,false
+2016-09-03,shot,gun,,m,,temple,tx,false,attack,car,false
+2019-10-08,shot,vehicle,28,m,w,layton,ut,false,attack,car,false
+2018-05-13,shot,gun,36,m,w,amite,la,false,attack,not fleeing,false
+2016-08-16,shot,gun,55,m,w,augusta,wv,false,other,not fleeing,false
+2015-09-16,shot,gun,31,m,w,lead,sd,true,attack,foot,false
+2020-01-13,shot,vehicle,45,m,w,san antonio,tx,false,attack,not fleeing,false
+2017-06-15,shot,gun,40,m,w,newton,nh,false,undetermined,car,false
+2015-11-15,shot,gun,16,m,b,germantown,pa,false,attack,not fleeing,false
+2018-05-14,shot,gun,53,m,w,quincy,il,false,other,not fleeing,false
+2021-02-04,shot,unarmed,30,m,b,hazel dell,wa,false,attack,not fleeing,false
+2015-04-08,shot,gun,60,m,w,san antonio,tx,false,attack,car,false
+2019-06-12,shot,unarmed,35,m,h,farmers branch,tx,false,other,car,false
+2017-08-20,shot,gun,32,m,b,brick,nj,false,attack,not fleeing,false
+2018-06-05,shot,gun,20,m,w,wilmington,nc,true,other,not fleeing,false
+2015-01-31,shot and tasered,knife,54,m,b,randallstown,md,true,other,not fleeing,false
+2020-01-12,shot,gun,52,m,w,lakewood,co,false,other,not fleeing,false
+2021-02-26,shot,piece of wood,41,m,w,kalispell,mt,false,attack,foot,false
+2021-05-07,shot,gun,52,m,,rutledge,tn,false,undetermined,not fleeing,false
+2015-04-02,shot,gun,27,m,w,pineville,la,true,attack,not fleeing,false
+2019-10-08,shot,baton,37,m,b,beaumont,tx,false,attack,not fleeing,false
+2018-01-12,shot,gun,37,m,w,cave junction,or,false,attack,not fleeing,false
+2017-05-25,shot,gun,23,m,w,fairbanks,ak,false,attack,car,false
+2018-05-10,shot,vehicle,46,m,w,morristown,tn,false,attack,not fleeing,false
+2018-07-05,shot,gun,33,f,h,tempe,az,false,attack,other,false
+2019-08-01,shot,gun,36,m,w,charleston,wv,false,attack,other,false
+2020-05-30,shot,gun,46,m,b,fountain,fl,false,attack,not fleeing,false
+2017-10-04,shot,gun,67,m,w,mesa,az,false,other,not fleeing,false
+2018-01-20,shot,,17,m,w,overland park,ks,true,other,car,false
+2020-03-11,shot,gun,38,m,w,elkton,fl,false,attack,car,false
+2018-02-14,shot,gun,,m,,fort worth,tx,false,attack,foot,false
+2016-12-13,shot and tasered,gun,32,m,b,hampton,ga,true,other,not fleeing,false
+2015-12-21,shot,gun,21,m,w,canaan township,pa,true,attack,not fleeing,false
+2015-08-25,shot,gun,22,m,h,miami,fl,false,attack,not fleeing,false
+2020-08-16,shot,vehicle,35,m,w,maury county,tn,false,attack,other,false
+2017-03-23,shot,machete,51,m,b,des moines,wa,true,other,not fleeing,false
+2018-05-03,shot,knife,28,m,w,sandia,tx,false,attack,not fleeing,false
+2020-08-18,shot,gun and machete,34,m,w,avon park,fl,false,attack,foot,false
+2017-02-22,shot,knife,26,m,w,princeton,wv,true,other,not fleeing,false
+2021-04-19,shot and tasered,gun,39,m,b,dothan,al,false,attack,car,false
+2015-10-24,shot,gun,,m,,new paltz,ny,false,attack,not fleeing,false
+2018-06-02,shot,,43,m,b,chicago,il,false,attack,car,false
+2018-06-29,shot,gun,36,m,w,russellville,ar,false,attack,not fleeing,false
+2015-12-02,shot,gun,32,m,h,san antonio,tx,false,other,not fleeing,false
+2016-05-24,shot,knife,22,m,w,gresham,or,false,other,not fleeing,false
+2016-07-05,shot,knife,24,f,h,yuma,az,false,other,not fleeing,false
+2021-04-20,shot,gun,37,m,h,san antonio,tx,false,attack,,false
+2018-03-05,shot,gun,65,m,w,barnwell,al,false,attack,not fleeing,false
+2021-01-03,shot,knife,49,m,w,jefferson city,mo,false,other,,false
+2020-01-11,shot,gun,,m,w,glenwood springs,co,false,other,car,false
+2019-02-28,shot,gun,34,m,h,lone tree,co,false,other,foot,false
+2018-05-02,shot,gun,48,m,w,liberty,nc,false,attack,not fleeing,false
+2021-03-14,shot,gun,28,m,b,palm bay,fl,false,attack,foot,false
+2015-08-03,shot,gun,18,m,w,campbelltown,pa,false,attack,foot,false
+2016-05-05,shot,gun,26,f,b,orlando,fl,false,attack,not fleeing,false
+2016-10-27,shot,gun and knife,33,m,b,san antonio,tx,false,other,not fleeing,false
+2018-07-01,shot,knife,26,m,w,panora,ia,false,other,not fleeing,false
+2021-01-05,shot,gun,27,m,h,houston,tx,false,other,,false
+2019-09-08,shot,toy weapon,24,m,b,tacoma,wa,false,undetermined,foot,false
+2017-05-14,shot,gun,41,m,h,kingman,az,false,attack,car,false
+2019-07-04,shot and tasered,piece of wood,47,m,h,roswell,ga,false,attack,not fleeing,false
+2019-01-12,shot,toy weapon,58,m,w,dearborn county,in,true,attack,not fleeing,false
+2019-01-03,shot,gun,33,m,h,visalia,ca,true,attack,not fleeing,false
+2021-03-20,shot,gun,41,m,w,odenville,al,false,attack,car,false
+2020-12-17,shot,gun,37,m,,auburn,wa,false,attack,foot,false
+2015-01-15,shot,gun,33,m,w,evangeline parish,la,false,attack,not fleeing,false
+2017-12-19,shot,knife,24,m,,the colony,tx,false,other,not fleeing,false
+2021-04-15,shot,gun,22,m,,roswell,nm,false,other,other,false
+2016-10-02,shot,toy weapon,16,m,h,los angeles,ca,true,attack,not fleeing,true
+2018-10-31,shot,toy weapon,17,m,h,houston,tx,false,attack,car,true
+2019-02-16,shot,gun,34,m,a,clinton,ms,false,attack,not fleeing,false
+2016-04-14,shot and tasered,unarmed,54,m,w,mcpherson,ks,true,attack,not fleeing,false
+2020-10-12,shot,gun,52,m,h,albuquerque,nm,false,other,not fleeing,false
+2020-02-27,shot,gun,39,m,h,jacksonville,fl,true,attack,,false
+2018-11-27,shot,gun,64,m,w,clinton,ut,true,attack,not fleeing,false
+2015-11-15,shot,toy weapon,39,m,b,oakland,ca,false,attack,not fleeing,false
+2017-02-07,shot,gun,35,m,w,mt. pleasant,tn,true,attack,car,false
+2020-03-27,shot,gun,46,m,w,buchanan,va,true,attack,not fleeing,false
+2020-09-19,shot,unarmed,32,m,w,auburn,wa,true,undetermined,not fleeing,false
+2018-04-01,shot,knife,41,m,b,greenville,nc,false,other,not fleeing,false
+2017-08-29,shot,gun,22,m,w,lincoln parish,la,false,attack,not fleeing,false
+2018-05-23,shot,knife,25,m,w,fox crossing,wi,true,other,not fleeing,false
+2021-03-10,shot,knife,29,m,b,rochester,ny,true,other,foot,true
+2021-06-23,shot,gun,29,m,,santa fe,nm,false,attack,foot,false
+2021-04-15,shot,knife,26,m,w,north lauderdale,fl,true,other,not fleeing,false
+2020-10-20,shot,gun,61,m,w,spring hill,fl,false,attack,not fleeing,false
+2020-01-28,shot,vehicle,37,m,w,shelby gap,ky,false,attack,not fleeing,false
+2019-07-03,shot,knife,26,m,w,west des moines,ia,true,other,not fleeing,false
+2018-04-17,shot,screwdriver,41,m,b,magna,ut,true,attack,car,false
+2017-05-27,shot,gun,30,m,,austell,ga,false,attack,not fleeing,false
+2020-11-12,shot,gun,,m,w,gulfport,ms,true,attack,not fleeing,false
+2016-12-10,shot,knife,36,m,w,greenwood,in,false,other,not fleeing,true
+2020-06-13,shot,gun,26,m,h,palmdale,ca,false,other,foot,false
+2018-06-19,shot,unarmed,17,m,b,pittsburgh,pa,false,other,foot,false
+2020-07-24,shot,gun,41,m,w,baytown,tx,true,attack,,false
+2019-08-01,shot,gun,27,m,,allentown,pa,true,attack,not fleeing,false
+2019-11-02,shot,undetermined,42,m,w,dexter,ky,false,attack,,false
+2018-05-15,shot,gun,34,m,w,lake mary,fl,false,other,car,false
+2021-03-25,shot,gun,18,m,b,chicago,il,true,attack,foot,false
+2020-05-07,shot,knife,21,m,h,wasco,ca,false,attack,not fleeing,true
+2019-06-06,shot,gun,26,m,b,st. louis,mo,false,attack,foot,false
+2018-10-23,shot,undetermined,27,m,w,davenport,ia,false,other,car,true
+2020-06-23,shot,gun,40,m,w,wasilla,ak,false,other,car,false
+2015-07-03,shot and tasered,knife,27,m,h,west covina,ca,false,attack,not fleeing,false
+2020-03-16,shot,gun,35,m,b,webster city,ia,false,attack,not fleeing,false
+2018-02-14,shot,knife,30,m,b,merrillville,in,true,attack,not fleeing,false
+2016-07-27,shot,knife,20,m,w,malta,mt,false,attack,not fleeing,false
+2018-04-10,shot,gun,39,m,,tucson,az,false,other,not fleeing,false
+2021-04-21,shot,gun,31,m,,worcester,ma,false,other,not fleeing,false
+2015-03-19,shot,unarmed,18,m,b,cleveland,oh,false,attack,not fleeing,false
+2020-10-26,shot,knife,27,m,b,philadelphia,pa,true,other,not fleeing,true
+2021-02-28,shot and tasered,gun,54,m,,catoosa county,ga,false,attack,foot,false
+2019-10-12,shot,gun,32,m,,myrtle beach,sc,false,attack,not fleeing,true
+2015-07-07,shot,metal pole,33,m,w,mesa,az,false,other,not fleeing,false
+2020-03-08,shot,unarmed,31,m,w,humble,tx,false,other,foot,false
+2019-08-01,shot,vehicle,54,m,w,jackson county,ky,false,attack,car,false
+2016-02-20,shot,gun,45,m,w,iuka,ms,true,attack,not fleeing,false
+2016-09-01,shot and tasered,pipe,,m,h,huntington park,ca,false,other,not fleeing,false
+2017-11-04,shot,knife,56,m,a,clarksville,ar,false,attack,not fleeing,false
+2019-09-18,shot,gun,33,m,b,memphis,tn,false,attack,not fleeing,false
+2018-01-02,shot,gun,30,f,w,camp wood,tx,false,attack,not fleeing,false
+2016-06-09,shot,gun,34,m,w,birmingham,al,false,attack,car,false
+2019-01-05,shot,ax,29,m,h,fresno,ca,false,other,not fleeing,false
+2016-01-11,shot,unarmed,12,f,w,penn township,pa,false,other,not fleeing,false
+2017-05-04,shot,gun,54,f,h,katy,tx,true,other,not fleeing,false
+2015-05-28,shot and tasered,lawn mower blade,18,m,w,trenton,mi,false,attack,not fleeing,false
+2017-10-20,shot,knife,30,m,w,fort smith,ok,false,attack,not fleeing,true
+2019-03-13,shot,knife,29,m,h,grand island,ne,false,attack,not fleeing,false
+2018-08-13,shot,gun,48,m,b,milwaukee,wi,true,other,not fleeing,true
+2020-03-08,shot,unarmed,37,m,w,wasilla,ak,false,attack,not fleeing,false
+2016-09-17,shot,toy weapon,45,m,w,huntsville,al,false,attack,other,true
+2015-03-09,shot,unarmed,27,m,b,atlanta,ga,true,other,not fleeing,false
+2021-06-13,shot,gun,30,m,,denver,co,false,other,not fleeing,false
+2019-07-07,shot,knife,61,m,w,jacksonville,ar,true,attack,not fleeing,false
+2017-02-08,shot,unarmed,25,m,b,chicago,il,false,other,foot,false
+2019-09-12,shot,piece of wood,35,m,h,santa clarita,ca,true,attack,not fleeing,false
+2016-06-04,shot,gun,35,m,b,eufaula,al,false,attack,other,true
+2017-07-20,shot,gun,52,m,w,neosho,mo,false,attack,not fleeing,false
+2016-01-31,shot and tasered,unarmed,25,m,w,saginaw,tx,false,attack,not fleeing,false
+2019-12-14,shot,knife,18,m,h,pasco,wa,false,attack,not fleeing,false
+2018-02-21,shot,gun,39,m,b,phoenix,az,false,attack,car,false
+2018-12-16,shot,knife,47,f,b,darlington county,sc,true,other,not fleeing,false
+2019-04-03,shot,gun,55,m,h,boynton beach,fl,false,attack,not fleeing,false
+2019-08-17,shot,gun,27,m,b,dallas,tx,false,attack,car,true
+2020-05-26,shot and tasered,unarmed,61,m,w,jacksonville,fl,false,attack,foot,true
+2016-11-16,shot,machete,37,m,h,whittier,ca,false,other,not fleeing,false
+2019-03-13,shot,unarmed,30,m,h,phoenix,az,false,other,other,false
+2020-10-23,shot,unarmed,30,m,h,san ysidro,ca,false,attack,not fleeing,false
+2018-03-08,shot,gun,27,m,n,pilot station,ak,false,attack,foot,false
+2015-11-05,shot,gun,20,m,w,hominy,ok,true,attack,car,false
+2015-10-14,shot,gun,27,m,w,cartersville,ga,false,attack,not fleeing,false
+2019-12-19,shot,unknown weapon,47,m,w,lakewood,co,true,attack,not fleeing,false
+2020-01-22,shot,knife,40,m,w,arvada,co,false,other,not fleeing,false
+2019-07-07,shot,gun,28,m,b,pensacola,fl,false,attack,car,false
+2021-03-24,shot,gun,35,m,,forest park,il,false,other,not fleeing,false
+2015-10-22,shot,knife,38,m,b,shreveport,la,false,attack,not fleeing,false
+2020-11-22,shot,knife,37,m,w,eau claire,wi,false,other,,false
+2016-06-21,shot,toy weapon,19,m,w,peterborough,nh,true,attack,car,false
+2019-02-09,shot,knife,57,m,w,virginia beach,va,true,attack,not fleeing,false
+2020-03-13,shot,unarmed,30,m,h,claremore,ok,false,attack,foot,false
+2018-11-18,shot,gun,,m,,los angeles,ca,false,attack,not fleeing,false
+2015-01-25,shot,gun,59,m,,winslow,nj,false,attack,not fleeing,false
+2019-05-24,shot,unknown weapon,59,m,o,fort lauderdale,fl,false,other,other,false
+2015-04-25,shot,unarmed,24,m,b,new york,ny,true,attack,foot,false
+2015-04-24,shot,gun,49,m,w,eugene,or,false,attack,not fleeing,false
+2019-06-10,shot,gun,24,m,b,oklahoma city,ok,false,other,not fleeing,true
+2017-09-01,shot,knife,36,m,w,pittsfield,ma,true,other,foot,false
+2015-08-19,shot,gun,29,m,w,hunters,wa,true,attack,foot,false
+2015-06-21,shot,cordless drill,49,m,w,houston,tx,true,other,not fleeing,false
+2019-12-10,shot,baseball bat,42,m,h,hesperia,ca,false,attack,not fleeing,false
+2015-03-17,shot,unarmed,22,m,h,sacramento,ca,false,other,car,false
+2016-01-08,shot,knife,26,m,w,geneva,wi,false,other,not fleeing,false
+2018-06-14,shot,gun,40,m,h,kirkland,wa,false,other,not fleeing,false
+2016-03-21,shot and tasered,knife,76,m,w,burlington,vt,true,other,not fleeing,true
+2019-07-03,shot,screwdriver,39,m,n,poulsbo,wa,true,other,not fleeing,false
+2018-11-28,shot,gun,35,m,w,louisville,ky,false,attack,,true
+2018-04-11,shot,machete,39,m,w,sparta,nc,false,other,not fleeing,true
+2020-07-30,shot and tasered,sword,28,m,b,detroit,mi,true,attack,not fleeing,false
+2020-11-19,shot,gun,25,m,b,los lunas,nm,false,other,car,false
+2017-08-26,shot,gun,18,m,b,pine bluff,ar,false,attack,foot,true
+2020-04-09,shot,gun,19,m,b,colonial heights,va,false,attack,foot,false
+2019-11-03,shot,knife,56,m,w,parkland,wa,true,other,not fleeing,true
+2015-03-18,shot,knife,47,m,w,bakersfield,ca,false,other,not fleeing,false
+2020-07-14,shot,toy weapon,24,m,w,morris township,nj,true,attack,not fleeing,false
+2016-03-17,shot,gun,30,m,b,houston,tx,false,attack,not fleeing,false
+2015-07-09,shot,gun,17,m,w,boulder creek,ca,true,attack,not fleeing,false
+2021-02-27,shot,gun,43,m,w,wadena county,mn,false,attack,,false
+2018-10-20,shot,gun,50,m,w,spanaway,wa,false,other,not fleeing,false
+2017-07-09,shot,gun,28,m,w,uniontown,oh,false,attack,not fleeing,false
+2015-07-17,shot,gun,50,m,w,needles,ca,true,attack,not fleeing,false
+2018-02-25,shot,sword,36,m,w,casper,wy,false,other,foot,false
+2015-08-20,shot,gun,17,m,h,ontario,ca,true,attack,not fleeing,false
+2015-07-27,shot and tasered,hammer,22,m,w,boulder,co,false,other,not fleeing,false
+2017-02-10,shot,knife,25,m,w,vancouver,wa,false,other,foot,false
+2020-01-25,shot,gun,34,m,b,columbus,oh,false,other,foot,false
+2015-04-10,shot,gun,38,m,w,topeka,ks,false,attack,car,false
+2015-06-19,shot,gun,21,m,b,cincinnati,oh,true,attack,not fleeing,false
+2020-03-26,shot,gun,55,f,w,ormond beach,fl,false,attack,not fleeing,false
+2019-04-10,shot,gun,27,m,b,shreveport,la,false,attack,car,false
+2017-02-27,shot,gun,27,m,w,shelby,nc,true,attack,foot,false
+2016-02-09,shot,gun,29,m,o,hilo,hi,false,attack,not fleeing,false
+2016-06-12,shot,gun,61,m,b,hiseville,ky,false,attack,car,false
+2017-09-27,shot,gun,48,m,w,griffin,ga,true,attack,not fleeing,false
+2020-12-13,shot,vehicle,36,m,w,huntington,in,false,other,car,false
+2018-12-24,shot,gun,,m,h,albuquerque,nm,false,attack,not fleeing,false
+2019-12-14,shot,gun,65,m,b,redford township,mi,false,attack,not fleeing,false
+2019-08-03,shot,gun,32,m,h,revere,ma,false,attack,car,false
+2017-05-07,shot,ax,62,m,w,las vegas,nv,true,other,not fleeing,false
+2019-05-27,shot,gun,41,m,b,joliet,il,false,attack,not fleeing,false
+2015-06-08,shot,gun,54,m,,beech grove,in,true,attack,not fleeing,false
+2020-08-15,shot,gun,52,m,w,franklin,ga,false,other,not fleeing,false
+2015-03-21,shot,gun,21,m,w,cottonwood,az,false,attack,not fleeing,false
+2020-05-25,shot,knife,43,m,w,jonesborough,tn,true,attack,not fleeing,false
+2015-02-08,shot,gun,57,m,w,new city,ny,true,attack,not fleeing,false
+2019-04-08,shot,gun,37,m,b,salt lake city,ut,false,attack,car,false
+2015-07-23,shot,gun,44,f,w,meadow vista,ca,true,attack,not fleeing,false
+2020-04-16,shot,vehicle,48,m,w,philipsburg,mt,false,attack,not fleeing,false
+2020-05-14,shot,gun,47,m,w,san angelo,tx,true,attack,not fleeing,false
+2018-12-12,shot,toy weapon,18,m,w,jacksonville,fl,false,attack,not fleeing,false
+2021-06-21,shot,undetermined,17,m,w,lonoke,ar,false,undetermined,,false
+2017-11-09,shot,gun,35,m,w,neshoba county,ms,true,attack,not fleeing,false
+2016-12-07,shot,gun,37,m,b,houston,tx,false,attack,not fleeing,false
+2019-05-01,shot,gun,37,m,h,meadowlake,nm,false,attack,not fleeing,false
+2020-02-09,shot,knife,48,m,w,saginaw,mi,false,attack,not fleeing,false
+2019-02-09,shot,gun,21,m,b,vallejo,ca,false,other,not fleeing,true
+2015-03-02,shot,gun,20,m,b,joilet,il,false,other,foot,false
+2019-10-27,shot,gun,25,m,b,carmichael,ca,false,attack,not fleeing,false
+2017-10-19,shot,gun,34,m,w,clearwater,fl,true,other,not fleeing,false
+2017-11-05,shot,,49,m,b,rockford,il,false,undetermined,car,false
+2015-09-02,shot,gun,45,m,w,prescott,az,true,attack,not fleeing,true
+2016-03-11,shot,gun,23,m,h,newark,ca,false,attack,foot,false
+2020-03-31,shot,knife,,m,,burkesville,ky,false,attack,car,false
+2021-04-13,shot,knife,16,m,w,leonardtown,md,false,attack,not fleeing,false
+2020-11-09,shot,gun,25,m,b,baltimore,md,false,attack,not fleeing,false
+2020-04-07,shot,knife,33,m,b,knoxville,tn,false,other,not fleeing,false
+2020-10-16,shot,gun,46,m,w,riesel,tx,false,attack,foot,false
+2021-02-13,shot,gun,,m,,pocatello,id,false,attack,other,false
+2018-12-12,shot,gun,43,m,w,jacksonville,fl,false,attack,not fleeing,false
+2019-03-18,shot and tasered,sharp object,36,m,w,mansfield,oh,false,other,not fleeing,false
+2016-08-03,shot,gun,31,m,w,clearfield,ut,false,attack,foot,false
+2016-07-27,shot,knife,33,m,w,estill springs,tn,false,other,foot,true
+2015-03-10,shot,gun,31,m,b,baton rouge,la,false,attack,not fleeing,false
+2019-09-18,shot,gun,43,m,w,salem,or,false,attack,not fleeing,false
+2020-10-26,shot,gun,64,m,,citrus heighs,ca,false,attack,not fleeing,false
+2015-10-14,shot,gun,46,f,w,naples,fl,true,attack,car,false
+2015-11-02,shot,gun,62,m,b,washington,dc,false,attack,car,false
+2015-08-09,shot,meat cleaver,22,m,h,san jose,ca,false,attack,foot,false
+2015-03-04,shot,unarmed,26,m,w,deltona,fl,false,other,not fleeing,false
+2017-10-04,shot,gun,37,m,b,thomas county,ga,false,attack,not fleeing,false
+2020-04-17,shot,knife,43,m,w,anderson,sc,false,attack,,false
+2015-06-16,shot,gun,28,m,h,visalia,ca,false,attack,not fleeing,false
+2018-07-25,shot,unarmed,56,m,w,lake havasu,az,true,other,not fleeing,true
+2018-01-07,shot and tasered,unarmed,51,m,w,sedona,az,true,other,not fleeing,false
+2020-01-16,shot,gun,66,m,w,yerington,nv,false,other,not fleeing,false
+2016-09-19,shot,gun,46,f,w,spring,tx,true,attack,not fleeing,true
+2020-05-16,shot,gun,29,m,b,essex,md,false,other,not fleeing,true
+2021-04-15,shot,gun,,m,,san antonio,tx,true,attack,,false
+2017-06-29,shot,toy weapon,41,m,h,burbank,ca,false,attack,not fleeing,false
+2018-11-30,shot,gun,37,m,h,ogden,ut,false,attack,not fleeing,true
+2016-10-25,shot,toy weapon,46,m,b,little rock,ar,false,other,not fleeing,false
+2020-01-20,shot,machete,41,m,w,sedona,az,true,other,not fleeing,false
+2016-03-23,shot,gun,30,m,b,raleigh,tn,true,attack,not fleeing,false
+2019-11-20,shot,gun,51,m,w,hampton,ga,false,attack,not fleeing,false
+2015-07-01,shot,gun,32,m,w,josephine county,or,false,attack,car,false
+2016-03-24,shot,gun,22,m,b,blue springs,mo,false,attack,not fleeing,false
+2021-02-04,shot,gun,18,m,b,mobile,al,false,attack,not fleeing,false
+2017-02-09,shot,toy weapon,17,m,b,portland,or,false,other,foot,false
+2020-11-30,shot,gun,28,m,b,pensacola,fl,false,other,other,false
+2015-03-01,shot and tasered,unarmed,43,m,b,los angeles,ca,true,attack,not fleeing,true
+2020-02-14,shot,gun,63,m,w,commerce city,co,true,other,car,false
+2018-03-24,shot,unarmed,42,m,w,nikolaevsk,ak,false,attack,not fleeing,false
+2015-12-20,shot,gun,30,m,b,palmdale,ca,false,attack,not fleeing,false
+2016-07-27,shot,gun,17,m,b,metairie,la,false,attack,foot,false
+2021-04-03,shot,knife,32,m,w,corvallis,or,false,other,,true
+2019-04-07,shot,knife,42,m,w,hamilton county,tn,false,attack,not fleeing,false
+2016-03-13,shot,unarmed,30,m,w,lenoir city,tn,false,other,car,true
+2021-05-18,shot,vehicle,22,m,,englewood,co,false,attack,car,true
+2016-04-26,shot,gun,24,f,w,albuquerque,nm,true,attack,car,false
+2017-02-08,shot,gun,29,m,w,brookville,in,false,other,not fleeing,false
+2016-06-26,shot,baseball bat,51,m,w,columbia township,mi,true,attack,not fleeing,false
+2017-09-17,shot and tasered,knife,40,m,h,los angeles,ca,false,other,not fleeing,false
+2017-07-19,shot,gun,24,m,w,fair oaks,ca,false,attack,not fleeing,false
+2015-06-07,shot,gun,36,m,w,melbourne,fl,false,attack,not fleeing,false
+2017-11-09,shot,,32,m,w,providence,ri,false,attack,car,true
+2016-05-31,shot,knife,36,m,w,bend,or,false,other,not fleeing,false
+2015-08-14,shot,gun,38,m,b,staten island,ny,false,attack,not fleeing,false
+2018-06-09,shot,vehicle,36,f,b,deptford,nj,false,other,car,false
+2015-05-05,shot,knife,32,m,a,south el monte,ca,false,attack,not fleeing,false
+2015-10-15,shot,gun,27,m,h,san francisco,ca,false,attack,not fleeing,false
+2015-07-04,shot,gun,36,m,w,henderson,nv,false,attack,not fleeing,false
+2021-02-07,shot,toy weapon,27,f,w,redding,ca,false,other,,false
+2019-10-14,shot,gun,,m,,albuquerque,nm,false,attack,not fleeing,false
+2016-11-25,shot,unarmed,26,m,h,tucson,az,false,other,not fleeing,true
+2016-03-10,shot,,23,m,h,colorado city,co,false,attack,car,false
+2018-04-09,shot and tasered,knife,29,m,w,billings,mt,false,attack,not fleeing,true
+2017-09-11,shot,toy weapon,39,m,h,bassett,ca,false,attack,not fleeing,false
+2020-10-24,shot,knife,35,m,,garden city,mo,false,attack,not fleeing,false
+2019-04-26,shot,gun,43,m,w,clarksville,in,true,attack,not fleeing,true
+2019-10-11,shot,gun,19,m,w,pittsburg,ok,false,attack,other,false
+2016-05-08,shot,toy weapon,21,m,b,long beach,ca,false,other,not fleeing,false
+2019-04-01,shot,gun,28,f,w,lafollette,tn,false,attack,not fleeing,false
+2016-08-31,shot,gun,21,m,w,denver,co,false,attack,foot,false
+2018-03-03,shot,piece of wood,38,f,h,pima county,az,false,other,not fleeing,false
+2017-11-23,shot,gun,17,m,b,st. louis,mo,false,attack,,false
+2015-03-15,shot,machete,27,m,w,ruth,ms,false,other,not fleeing,false
+2020-06-07,shot,pellet gun,26,m,w,east northport,ny,false,other,not fleeing,false
+2015-12-11,shot,unarmed,36,m,w,tucson,az,false,attack,not fleeing,false
+2018-10-10,shot,gun,76,m,w,el paso,tx,false,attack,not fleeing,false
+2016-10-31,shot,gun,31,f,w,brookville,oh,false,attack,other,false
+2018-08-19,shot,toy weapon,21,m,b,bakersfield,ca,false,other,not fleeing,false
+2018-05-06,shot,gun,39,m,w,prague,ok,false,attack,car,false
+2016-02-04,shot,gun,43,m,h,el paso,tx,false,attack,not fleeing,false
+2016-02-12,shot,gun,53,m,w,fort worth,tx,false,other,not fleeing,false
+2018-10-19,shot,vehicle,21,m,b,miami,fl,false,attack,car,false
+2015-03-01,shot,gun,49,m,w,barton,ms,false,attack,not fleeing,false
+2021-05-19,shot,vehicle,19,m,,eaton county,mi,false,other,car,false
+2019-04-29,shot,hammer,49,f,a,welch,wv,false,other,not fleeing,false
+2016-12-09,shot,,30,m,o,keaau,hi,false,other,not fleeing,false
+2020-08-08,shot,knife,25,m,w,tulsa,ok,true,other,not fleeing,false
+2019-03-15,shot,gun,47,m,w,las vegas,nv,false,attack,not fleeing,true
+2019-06-24,shot,knife,34,m,w,seminole,tx,false,attack,not fleeing,false
+2018-05-05,shot,vehicle,21,f,w,aurora,mo,false,attack,car,false
+2018-08-12,shot,knife,35,m,w,hawkins,wi,true,other,not fleeing,false
+2017-11-30,shot,gun,32,m,b,hendersonville,nc,false,other,foot,false
+2015-06-21,shot,unarmed,24,m,h,azusa,ca,true,other,not fleeing,false
+2021-06-01,shot,knife,48,m,w,ray city,ga,false,other,not fleeing,false
+2020-06-02,shot,hammer,22,m,h,vallejo,ca,false,other,not fleeing,true
+2017-05-29,shot,,20,m,h,vacaville,ca,false,attack,car,true
+2016-11-09,shot,gun,36,m,w,show low,az,false,attack,not fleeing,false
+2018-07-23,shot,gun,71,m,w,bristol,va,true,attack,not fleeing,false
+2016-09-26,shot,gun,48,m,w,burnsville,mn,true,other,not fleeing,true
+2018-12-10,shot,knife,33,m,w,redwood city,ca,true,other,not fleeing,false
+2020-03-18,shot,gun,51,m,w,orchard mesa,co,false,other,foot,false
+2017-08-10,shot,gun,33,m,w,dyer,in,true,attack,,false
+2019-12-21,shot,shovel,26,m,w,carroll county,ga,false,attack,foot,false
+2020-02-09,shot,gun,31,m,b,chicago,il,false,attack,foot,false
+2017-01-30,shot,knife,36,m,w,lynnwood,wa,true,other,not fleeing,false
+2021-04-13,shot,gun,58,m,,garden city,id,false,attack,not fleeing,false
+2021-01-31,shot,gun,41,m,h,albuquerque,nm,false,attack,foot,true
+2018-06-12,shot,unarmed,34,m,w,phoenix,az,false,other,not fleeing,false
+2016-03-11,shot,knife,46,m,w,clinton,il,true,other,not fleeing,false
+2017-02-18,shot,gun,46,m,b,efland,nc,false,attack,not fleeing,false
+2015-09-24,shot,knife,42,m,h,miami,fl,false,attack,not fleeing,false
+2020-06-21,shot and tasered,knife,19,m,w,milpitas,ca,false,attack,not fleeing,true
+2017-07-23,shot,toy weapon,49,m,w,spencer,ma,false,attack,car,false
+2019-01-12,shot,hatchet,48,m,w,colorado springs,co,false,other,not fleeing,false
+2015-09-06,shot,gun,59,m,h,little havana,fl,false,attack,car,false
+2016-01-31,shot,gun,62,m,,newark,ca,true,attack,not fleeing,false
+2020-10-14,shot and tasered,spear,45,m,n,cookson,ok,false,attack,not fleeing,false
+2015-01-17,shot,gun,24,m,h,los angeles,ca,false,attack,not fleeing,false
+2018-04-08,shot,unarmed,25,m,b,danville,va,false,other,other,true
+2015-05-19,shot,gun,35,m,w,cabot,ar,false,attack,not fleeing,false
+2017-12-05,shot,gun,24,m,b,bassett,va,false,attack,not fleeing,false
+2018-04-08,shot,screwdriver,45,m,w,louisville,ky,true,other,not fleeing,true
+2020-03-04,shot,unarmed,37,m,w,manila,ar,true,attack,not fleeing,false
+2018-06-07,shot,gun,28,m,b,gary,in,false,attack,not fleeing,false
+2015-01-09,shot,gun,33,m,h,el paso,tx,false,attack,not fleeing,false
+2019-08-13,shot,gun,51,m,b,kansas city,ks,false,attack,not fleeing,false
+2018-12-05,shot,knife,33,m,b,richmond,va,false,attack,not fleeing,false
+2020-09-18,shot,gun,46,m,w,lakewood,co,false,attack,foot,false
+2018-03-06,shot,gun,37,m,b,clinton,mo,true,attack,not fleeing,false
+2021-03-03,shot,gun,41,m,b,abbeville,la,true,attack,,true
+2019-05-26,shot,gun,48,m,,odessa,tx,false,attack,,false
+2019-10-01,shot,gun,75,m,w,elkton,ky,false,attack,not fleeing,false
+2017-08-21,shot,toy weapon,42,m,w,morganton,nc,false,attack,not fleeing,false
+2017-03-13,shot,,23,m,b,euclid,oh,false,other,,true
+2015-01-23,shot,gun,61,m,w,austin,tx,true,attack,not fleeing,false
+2019-01-10,shot,gun and vehicle,29,m,w,wichita,ks,false,attack,car,false
+2016-08-03,shot,knife,54,m,w,detroit,mi,false,attack,not fleeing,false
+2020-10-06,shot,gun,62,m,w,fayetteville,nc,true,attack,,false
+2020-03-08,shot,gun,57,m,w,backus,mn,false,other,not fleeing,false
+2018-01-08,shot,gun,20,m,b,kansas city,mo,false,attack,foot,false
+2018-05-01,shot,gun,,m,,san antonio,tx,false,attack,car,false
+2020-10-26,shot,gun,27,m,w,alexandria,va,false,attack,foot,false
+2018-08-19,shot,gun,33,m,b,atlanta,ga,false,attack,not fleeing,false
+2017-02-10,shot,gun,31,m,b,nashville,tn,false,other,foot,false
+2019-12-03,shot,gun,,m,w,ada,ok,false,attack,not fleeing,false
+2015-07-06,shot,knife,42,m,w,bath,nh,true,other,not fleeing,true
+2017-10-02,shot,gun,22,m,w,west ouachita,la,false,other,foot,false
+2019-05-04,shot,baseball bat,35,m,a,stockton,ca,false,attack,not fleeing,false
+2017-09-17,shot,gun,37,m,w,oak harbor,wa,true,attack,not fleeing,false
+2018-02-15,shot,gun,57,m,h,mesa,az,false,attack,not fleeing,false
+2020-10-14,shot,machete,28,m,h,frostproof,fl,true,other,not fleeing,false
+2016-02-10,shot,gun,67,m,w,abingdon,md,false,attack,not fleeing,false
+2015-08-29,shot,unarmed,29,m,h,chicago,il,false,undetermined,car,false
+2017-03-29,shot,gun,26,m,w,chattanooga,tn,false,other,not fleeing,false
+2021-01-06,shot,knife,26,m,w,tigard,or,true,attack,not fleeing,false
+2021-01-26,shot,gun,,m,,homeland,ca,false,attack,,false
+2016-07-22,shot,gun,50,m,w,buckhannon,wv,false,attack,,false
+2019-10-12,shot,unarmed,28,f,b,fort worth,tx,false,other,not fleeing,true
+2018-10-04,shot,knife,25,m,w,greenville,ms,false,attack,,false
+2021-04-07,shot,gun,24,m,b,philadelphia,pa,false,attack,not fleeing,false
+2016-03-19,shot,undetermined,24,m,w,covington,la,false,undetermined,car,false
+2017-06-10,shot,gun,53,m,w,north english,ia,false,other,not fleeing,false
+2016-06-25,shot,unarmed,19,m,w,fresno,ca,true,other,car,true
+2017-07-17,shot,gun,25,f,b,norfolk,va,false,attack,not fleeing,false
+2015-05-03,shot,gun,34,m,o,garland,tx,false,attack,not fleeing,false
+2019-12-10,shot,gun,66,m,w,semmes,al,true,attack,not fleeing,false
+2020-08-19,shot,gun,39,m,h,lake havasu city,az,false,attack,not fleeing,false
+2017-03-02,shot,gun,33,m,w,rib mountain,wi,true,attack,not fleeing,false
+2016-03-13,shot,,45,m,w,glendale,ca,true,attack,car,false
+2016-04-08,shot,knife,40,m,b,sacramento,ca,true,other,foot,false
+2019-01-22,shot,unarmed,21,m,b,atlanta,ga,false,undetermined,foot,false
+2016-12-21,shot,gun,27,m,w,saraland,al,false,attack,not fleeing,false
+2015-10-20,shot,toy weapon,39,m,b,san diego,ca,false,attack,not fleeing,false
+2021-01-17,shot,vehicle,25,m,w,marion,in,false,attack,not fleeing,false
+2015-08-12,shot,gun,24,m,w,odessa,tx,false,attack,not fleeing,false
+2018-03-02,shot,vehicle,31,m,h,santa ana,ca,false,attack,not fleeing,false
+2019-06-15,shot,unknown weapon,18,m,b,racine,wi,false,other,other,false
+2015-04-17,shot,gun,18,m,b,chicago,il,false,attack,foot,false
+2017-11-11,shot,gun,41,m,b,las vegas,nv,false,attack,not fleeing,false
+2018-07-17,shot,gun,27,m,h,tucson,az,false,attack,car,false
+2016-05-01,shot,toy weapon,25,m,b,orlando,fl,false,attack,not fleeing,false
+2016-08-02,shot,gun,34,m,w,hammett,id,true,attack,car,false
+2019-11-30,shot,unarmed,40,m,h,eugene,or,false,attack,not fleeing,false
+2017-03-15,shot,gun,29,m,b,st. paul,mn,false,other,not fleeing,false
+2019-01-23,shot,knife,46,m,b,spokane,wa,false,other,,false
+2015-12-13,shot,ax,21,m,w,denton,tx,true,other,not fleeing,false
+2019-09-07,shot,knife,30,m,h,richfield,mn,true,other,car,false
+2017-02-10,shot,,25,m,w,vassalboro,me,false,other,,false
+2020-10-24,shot,gun,,m,,warren,mi,false,attack,not fleeing,false
+2020-01-23,shot,gun,26,m,w,wasilla,ak,false,attack,car,false
+2019-08-21,shot,unknown weapon,27,m,w,nicholasville,ky,false,undetermined,not fleeing,false
+2016-07-27,shot,knife,24,m,h,san bernardino,ca,true,other,not fleeing,false
+2019-05-28,shot,gun,21,m,b,chicago,il,false,other,not fleeing,false
+2016-01-20,shot,gun,40,m,b,port barre,la,false,attack,not fleeing,false
+2016-01-28,shot,gun,19,m,b,clackamas county,or,true,other,not fleeing,false
+2018-03-28,shot,gun and knife,31,m,w,stillwater,ok,true,other,not fleeing,false
+2017-10-23,shot,gun,35,m,h,lodi,ca,false,attack,not fleeing,false
+2017-08-21,shot,gun,66,m,w,colorado city,co,false,attack,not fleeing,false
+2018-12-18,shot,unarmed,27,m,b,franklin township,pa,false,attack,car,false
+2018-01-04,shot,gun,27,m,w,boise,id,false,attack,not fleeing,false
+2017-06-29,shot,unarmed,45,m,b,indianapolis,in,false,other,car,false
+2016-08-08,shot,gun,34,m,h,georgetown,ky,false,attack,other,false
+2019-08-09,shot,machete,52,m,h,garland,tx,false,attack,not fleeing,false
+2019-04-11,shot,gun,30,m,w,deland,fl,true,attack,car,false
+2019-09-20,shot,gun,21,m,w,gainesville,ga,true,attack,not fleeing,true
+2015-03-20,shot,gun,34,m,w,coal county,ok,false,attack,not fleeing,false
+2018-08-31,shot,gun,61,m,w,sedalia,co,false,attack,not fleeing,true
+2021-06-27,shot,gun,25,m,,roswell,nm,false,other,other,false
+2016-01-12,shot,knife,49,m,n,spenard,ak,true,other,not fleeing,false
+2018-01-21,shot,unknown weapon,35,m,w,ebey island,wa,true,other,not fleeing,false
+2016-11-22,shot,gun,36,m,b,baytown,tx,false,other,car,false
+2017-01-01,shot,gun,42,m,w,springfield,oh,false,other,not fleeing,false
+2021-06-14,shot,gun,52,m,,pittsfield,nh,false,attack,not fleeing,false
+2015-04-06,shot,gun,25,m,b,harvey,la,false,attack,foot,false
+2019-09-04,shot,knife,62,m,,victorville,ca,true,other,not fleeing,false
+2016-10-16,shot,toy weapon,26,f,w,austin,tx,true,attack,not fleeing,false
+2018-05-02,shot,gun,27,m,h,kansas city,ks,false,other,,false
+2019-11-13,shot,gun,27,m,b,wilson,nc,false,attack,foot,false
+2019-10-25,shot,vehicle,19,m,w,morristown,tn,false,attack,not fleeing,false
+2020-12-29,shot,unarmed,29,m,w,modesto,ca,false,undetermined,,true
+2018-01-01,shot,gun,65,m,w,rossville,ga,true,attack,not fleeing,false
+2015-09-23,shot,gun,28,m,b,wilmington,de,true,undetermined,not fleeing,false
+2019-06-17,shot,gun,22,m,w,dallas,tx,true,attack,foot,false
+2019-10-26,shot,gun,45,m,a,athens,ga,false,attack,foot,true
+2018-07-28,shot,undetermined,32,m,w,pineville,la,false,undetermined,car,false
+2017-05-09,shot,,15,m,h,bridgeport,ct,false,other,car,false
+2018-04-08,shot,toy weapon,24,m,h,cathedral city,ca,false,attack,not fleeing,false
+2020-12-11,shot,gun,31,m,b,cleveland,oh,false,attack,,false
+2021-03-16,shot,gun,37,m,h,los angeles,ca,true,attack,not fleeing,false
+2017-06-30,shot,gun,32,f,,denver,co,false,attack,car,false
+2019-07-05,shot,unarmed,21,m,w,oak view,ca,false,attack,not fleeing,false
+2015-11-11,shot,gun,57,m,w,aiken,sc,false,attack,not fleeing,false
+2016-07-13,shot,gun,32,m,w,flagstaff,az,false,undetermined,foot,true
+2017-06-28,shot,gun,,m,,los angeles,ca,true,attack,not fleeing,true
+2019-04-18,shot,gun,30,m,w,fremont,ca,false,attack,not fleeing,true
+2015-08-25,shot,gun,30,m,h,santa fe,nm,false,attack,foot,false
+2019-12-01,shot,gun,68,m,w,secaucus,nj,false,attack,,false
+2021-02-04,shot and tasered,knife,33,f,w,alta sierra,ca,true,attack,,false
+2016-05-26,shot,gun,,m,,san antonio,tx,false,other,not fleeing,false
+2016-08-25,shot,undetermined,32,m,h,compton,ca,false,other,not fleeing,false
+2019-03-22,shot,knife,22,m,b,walterboro,sc,false,other,not fleeing,false
+2017-06-16,shot,gun,37,m,w,antioch,ca,false,other,foot,false
+2017-06-09,shot,gun,44,m,h,lyons,il,false,attack,car,false
+2017-04-29,shot,crossbow,59,m,w,papaaloa,hi,false,other,not fleeing,false
+2020-05-28,shot,vehicle,31,m,w,centennial,co,false,attack,car,false
+2019-04-18,shot,gun,42,m,h,new york,ny,false,attack,foot,false
+2019-09-17,shot and tasered,gun,39,m,b,new york,ny,false,attack,foot,true
+2018-03-27,shot,vehicle,33,f,w,montgomery,al,false,attack,car,false
+2021-01-20,shot,unarmed,19,m,w,tucson,az,false,attack,car,false
+2015-01-21,shot,gun,36,m,h,chapeno,tx,false,attack,foot,false
+2017-11-04,shot,gun,30,m,n,billings,mt,false,attack,,false
+2015-04-14,shot,undetermined,26,m,b,desoto,tx,false,other,foot,false
+2020-10-06,shot,gun,54,m,h,sterling,co,false,other,foot,false
+2016-07-05,shot,knife,29,m,w,salem,or,false,other,,false
+2021-03-31,shot and tasered,gun,57,m,,dekalb county,ga,false,other,other,false
+2018-06-16,shot,toy weapon,53,m,,mesa,az,false,attack,not fleeing,false
+2017-02-04,shot,unarmed,23,m,h,moultrie,ga,false,other,not fleeing,false
+2020-11-20,shot,gun and machete,43,m,w,evansville,in,false,attack,car,false
+2015-10-28,shot,gun,34,m,b,jacksonville,fl,false,attack,not fleeing,false
+2017-09-03,shot,,31,m,b,myrtle beach,sc,false,attack,car,false
+2015-11-06,shot,undetermined,48,m,w,wadesboro,nc,false,undetermined,not fleeing,false
+2017-04-23,shot,gun,70,m,w,prescott,az,false,attack,not fleeing,false
+2019-04-17,shot,knife,46,m,w,pentress,wv,true,attack,foot,true
+2016-01-17,shot,unarmed,26,m,w,mesa,az,false,other,not fleeing,true
+2019-07-13,shot,gun,69,m,w,tacoma,wa,true,other,not fleeing,false
+2016-10-12,shot,gun,33,m,b,boston,ma,false,attack,not fleeing,false
+2018-08-01,shot,gun,41,m,b,sussex county,va,false,attack,car,false
+2018-01-16,shot,toy weapon,32,m,w,montpelier,vt,true,other,foot,false
+2018-02-01,shot,knife,28,m,b,clayton,ga,false,other,other,false
+2016-11-29,shot,gun,41,m,w,lynn,ma,false,other,not fleeing,false
+2021-06-29,shot,undetermined,58,m,,bayard,ne,false,undetermined,,false
+2018-09-28,shot,gun,24,m,w,johns island,sc,false,attack,not fleeing,false
+2015-03-11,shot,toy weapon,31,m,w,kingman,az,true,attack,not fleeing,false
+2018-02-28,shot,gun,48,m,b,orlando,fl,false,attack,not fleeing,false
+2016-10-04,shot,gun,26,m,w,springdale,ar,false,attack,not fleeing,false
+2021-05-31,shot,gun,33,m,,tucson,az,false,attack,not fleeing,true
+2017-09-07,shot,gun,41,m,b,sacramento,ca,false,attack,car,false
+2019-11-11,shot,vehicle,20,f,w,lakeland,fl,false,attack,not fleeing,false
+2015-02-26,shot,gun,34,f,w,sylvester,ga,false,attack,car,false
+2020-02-26,shot,vehicle,30,m,b,bradenton,fl,false,attack,car,false
+2016-12-24,shot,knife,53,f,w,lake wales,fl,false,other,not fleeing,false
+2020-07-14,shot,knife,43,m,w,delta township,mi,false,other,car,true
+2016-02-13,shot,unarmed,19,m,b,arvonia,va,false,attack,not fleeing,false
+2019-06-16,shot,gun,48,m,w,fairbanks,ak,false,attack,not fleeing,false
+2020-04-18,shot,gun,37,m,b,raytown,mo,false,other,not fleeing,false
+2016-08-25,shot,gun,31,m,b,compton,ca,false,attack,foot,false
+2016-02-11,shot,machete,30,m,b,columbus,oh,false,attack,car,false
+2015-03-24,shot,gun,29,m,b,portsmouth,va,true,attack,car,false
+2018-10-11,shot,knife,22,m,b,west jordan,ut,false,other,,false
+2017-02-23,shot,gun,38,m,w,columbus,oh,false,attack,not fleeing,false
+2020-04-05,shot,metal pipe,39,m,w,milford,ma,false,attack,not fleeing,false
+2016-11-29,shot,knife,29,m,w,avon,in,true,other,not fleeing,false
+2019-05-09,shot,gun,49,m,h,montebello,ca,false,attack,not fleeing,false
+2015-11-11,shot,,31,m,h,albuquerque,nm,false,other,car,false
+2017-10-03,shot,pipe,40,m,w,jefferson city,mo,false,attack,not fleeing,false
+2017-07-15,shot,gun,23,m,b,moreno valley,ca,true,other,not fleeing,false
+2020-05-03,shot,gun,54,m,w,fort lauderdale,fl,false,other,not fleeing,false
+2019-01-14,shot,gun,62,m,,gainesville,ga,false,other,not fleeing,false
+2015-05-03,shot,gun,53,m,w,chavies,ky,false,attack,not fleeing,false
+2017-08-02,shot,gun,29,m,b,coushatta,la,true,attack,not fleeing,false
+2019-12-31,shot,gun,57,m,b,omaha,ne,false,attack,not fleeing,true
+2018-05-07,shot,,32,m,h,orlando,fl,false,attack,car,false
+2019-02-25,shot,gun,40,m,w,denver,co,false,other,not fleeing,false
+2018-03-22,shot,gun,36,m,h,aurora,il,false,attack,foot,false
+2015-03-18,shot,gun,64,m,w,tallahassee,fl,false,attack,not fleeing,false
+2019-06-15,shot,gun,45,m,w,belmont,nh,true,other,not fleeing,false
+2020-08-15,shot,gun,32,m,b,pasadena,ca,false,other,foot,true
+2021-04-10,shot,gun,48,m,,san fernando,ca,false,attack,not fleeing,false
+2018-06-19,shot,gun,65,m,w,cumming,ga,false,attack,not fleeing,false
+2021-01-25,shot,knife,50,m,w,graham,wa,false,other,,false
+2019-07-28,shot,gun,69,m,,stroudsburg,pa,true,attack,not fleeing,false
+2021-04-09,shot,tire iron,40,m,,whitewater,ca,false,other,not fleeing,false
+2017-10-06,shot and tasered,knife,35,m,h,orlando,fl,true,attack,not fleeing,false
+2015-06-06,shot,gun,45,m,h,watsonsville,ca,false,attack,foot,false
+2019-11-20,shot,knife,55,m,w,dahlonega,ga,false,other,not fleeing,false
+2016-01-31,shot and tasered,knife,37,m,b,wilkinsburg,pa,true,attack,not fleeing,false
+2016-04-29,shot,,48,m,w,jackson,mo,false,attack,car,false
+2021-02-05,shot and tasered,knife,25,m,b,trotwood,oh,false,other,foot,false
+2017-01-18,shot,hatchet,50,m,w,los angeles,ca,false,other,car,false
+2017-06-14,shot,gun,66,m,w,alexandria,va,false,attack,not fleeing,false
+2017-03-04,shot,,38,m,w,oklahoma city,ok,false,attack,car,true
+2020-11-17,shot,gun,18,m,b,jacksonville,fl,false,other,not fleeing,true
+2020-07-06,shot,gun,35,m,b,milwaukee,wi,false,other,,false
+2016-09-17,shot,knife,22,m,o,st. cloud,mn,false,attack,not fleeing,false
+2019-09-02,shot,gun,,m,,new york,ny,false,attack,foot,false
+2016-03-19,shot,gun,21,m,b,chicago,il,false,attack,foot,false
+2016-01-16,shot,gun,27,m,w,san antonio,tx,false,attack,foot,false
+2019-05-09,shot,gun,29,m,h,phoenix,az,false,attack,not fleeing,false
+2018-11-04,shot,gun,29,m,b,st. clair shores,mi,false,attack,foot,false
+2020-12-03,shot,gun,42,m,b,phoenix,az,false,attack,not fleeing,false
+2018-01-23,shot,unarmed,38,m,b,bradenton,fl,true,other,car,false
+2015-04-26,shot,gun,45,m,w,fountain valley,ca,false,attack,not fleeing,false
+2017-10-31,shot,knife,25,m,h,sunnyvale,ca,false,attack,not fleeing,false
+2020-09-06,shot,knife,40,m,w,summerlin,nv,true,attack,not fleeing,false
+2015-01-11,shot,gun,23,m,h,south gate,ca,false,attack,not fleeing,false
+2020-11-21,shot,gun,75,m,,oro valley,az,true,other,not fleeing,false
+2019-02-14,shot,knife,47,m,h,los angeles,ca,false,other,not fleeing,false
+2018-06-29,shot,gun,45,m,w,portland,or,false,undetermined,,false
+2020-05-31,shot and tasered,gun,32,m,w,watertown,wi,false,attack,not fleeing,false
+2019-05-19,shot,gun,47,f,w,carlsbad,nm,false,attack,not fleeing,false
+2016-02-10,shot,gun,41,m,w,louisville,ky,false,attack,not fleeing,false
+2020-07-07,shot,gun,28,m,,harris county,tx,true,attack,not fleeing,false
+2016-07-18,shot,ax,56,m,w,tulsa,ok,true,other,not fleeing,false
+2020-05-05,shot,samurai sword,40,m,w,las vegas,nv,true,other,not fleeing,true
+2015-07-23,shot,gun,34,m,b,dayton,oh,false,attack,not fleeing,false
+2017-05-23,shot,gun,65,m,w,pahrump,nv,false,attack,not fleeing,false
+2017-07-31,shot,knife,32,m,b,brooklyn,ny,true,attack,not fleeing,false
+2017-07-02,shot,gun,39,m,w,norfolk,va,true,attack,not fleeing,false
+2020-12-10,shot,gun,55,m,w,kearneysville,wv,true,attack,not fleeing,false
+2019-11-04,shot,gun,,m,,sunland park,nm,false,attack,foot,false
+2015-02-23,shot,gun,16,m,b,millbrook,al,false,attack,not fleeing,false
+2018-07-24,shot,gun,44,m,w,seaside,or,false,other,not fleeing,true
+2020-11-24,shot,gun,37,m,h,deming,nm,false,attack,car,false
+2019-01-02,shot,vehicle,35,m,b,niles,oh,false,attack,foot,false
+2016-12-25,shot,gun,33,m,,desha,ar,false,attack,not fleeing,false
+2018-07-26,shot,gun,25,m,b,nashville,tn,false,other,foot,true
+2016-02-07,shot,gun,23,m,b,columbus,oh,false,other,other,false
+2020-08-16,shot,gun,30,m,,hemet,ca,false,other,car,false
+2019-02-01,shot,vehicle,45,m,h,denver,co,false,attack,car,false
+2018-05-08,shot,gun,65,m,w,lancaster,pa,false,attack,not fleeing,false
+2019-09-25,shot and tasered,gun,32,m,w,lacombe,la,true,attack,not fleeing,false
+2018-10-03,shot,gun,38,m,b,bartlett,tn,true,attack,not fleeing,false
+2015-11-09,shot,gun,45,m,h,san jose,ca,false,attack,not fleeing,false
+2020-02-12,shot,gun,51,m,n,virginia beach,va,false,attack,not fleeing,false
+2019-01-13,shot,gun,28,m,h,cathedral city,ca,false,attack,not fleeing,false
+2017-01-15,shot and tasered,knife,33,m,w,spokane,wa,false,other,foot,true
+2019-02-12,shot,knife,58,m,b,defiance,oh,false,other,not fleeing,false
+2020-08-03,shot,knife,34,m,w,culver city,ca,false,other,foot,false
+2018-11-30,shot,gun,19,m,w,new underwood,sd,true,attack,car,false
+2015-10-17,shot and tasered,knife,28,m,b,york,pa,true,other,not fleeing,false
+2020-09-23,shot,unarmed,42,m,b,san clemente,ca,true,attack,,false
+2016-01-18,shot,garden tool,29,m,w,union city,ca,true,other,not fleeing,true
+2019-09-13,shot,gun,25,m,,bracketville,tx,false,attack,not fleeing,false
+2019-09-29,shot,toy weapon,20,m,w,monument,co,true,attack,not fleeing,false
+2020-05-17,shot,gun,39,m,w,east baton rouge,la,false,attack,other,false
+2017-04-22,shot,knife,24,m,w,hamilton,oh,true,other,not fleeing,false
+2017-04-09,shot,knife,36,m,h,santa paula,ca,false,attack,not fleeing,false
+2015-02-21,shot,gun,41,m,w,ruidoso,nm,false,attack,not fleeing,false
+2021-05-04,shot,gun,49,m,,las vegas,nv,false,attack,not fleeing,false
+2021-01-04,shot,knife,28,m,,payson,az,false,other,not fleeing,false
+2018-11-21,shot,undetermined,,m,,pasadena,tx,false,attack,foot,false
+2020-10-22,shot,gun,30,m,h,casa grande,az,false,attack,car,false
+2016-12-07,shot and tasered,knife,31,m,b,fayetteville,nc,false,other,not fleeing,true
+2016-03-10,shot,gun,21,m,h,long beach,ca,false,other,foot,false
+2019-05-05,shot,knife,61,m,h,angel fire,nm,false,other,not fleeing,false
+2020-06-26,shot,gun,30,m,w,elko,nv,false,attack,foot,true
+2021-02-11,shot,undetermined,39,m,,gulfport,ms,false,undetermined,,false
+2018-01-28,shot,gun,38,m,w,chamblee,ga,false,attack,foot,false
+2016-11-27,shot,gun,59,m,w,naples,me,false,attack,not fleeing,false
+2019-11-01,shot,gun,41,m,h,orlando,fl,false,attack,not fleeing,false
+2020-04-10,shot,gun,,m,w,klamath falls,or,false,attack,car,false
+2021-04-10,shot,gun,31,m,,salt lake city,ut,false,attack,not fleeing,false
+2018-03-27,shot,knife,29,m,w,nampa,id,false,other,not fleeing,false
+2017-09-10,shot,gun,76,m,w,huntersville,nc,false,attack,not fleeing,false
+2015-02-20,shot,unarmed,31,m,h,euless,tx,false,other,not fleeing,false
+2017-08-01,shot,gun,39,m,w,visalia,ca,false,attack,foot,false
+2018-01-04,shot,gun,31,m,w,crandon,wi,false,attack,not fleeing,false
+2016-06-10,shot,gun,31,m,b,los angeles,ca,false,attack,not fleeing,false
+2015-11-20,shot,gun,39,m,w,paulding county,ga,true,attack,not fleeing,false
+2016-12-28,shot,knife,28,m,w,spring hill,tn,false,other,not fleeing,false
+2016-03-06,shot,gun,41,m,h,south gate,ca,false,attack,other,false
+2021-06-23,shot,gun,40,m,b,greenville,sc,false,other,,false
+2017-04-13,shot,,28,m,w,avondale,az,false,other,not fleeing,false
+2015-06-11,shot,gun,28,m,h,bexar county,tx,true,attack,not fleeing,false
+2016-06-14,shot,gun,47,m,w,odessa,mo,false,attack,not fleeing,false
+2020-03-14,shot,gun,20,m,w,pueblo,co,false,attack,foot,false
+2016-11-05,shot,gun,56,m,w,clendenin,wv,false,attack,not fleeing,false
+2020-11-07,shot and tasered,knife,34,m,w,missoula,mt,false,attack,,false
+2018-12-28,shot,machete,35,m,b,port arthur,tx,false,other,not fleeing,false
+2017-12-22,shot,gun,40,m,w,gilbert,mn,false,attack,foot,false
+2015-11-01,shot,gun,20,m,w,eureka,ca,false,attack,not fleeing,false
+2017-11-10,shot,gun,25,m,b,denver,co,false,other,foot,false
+2017-08-13,shot,knife,50,m,b,salt lake city,ut,false,other,foot,true
+2020-03-15,shot,gun,47,m,w,lewistown,mt,false,attack,car,false
+2020-04-11,shot,gun,51,m,w,west terre haute,in,false,attack,not fleeing,false
+2018-04-14,shot,toy weapon,24,m,w,anaheim,ca,true,attack,not fleeing,true
+2019-06-18,shot,knife,18,m,h,centralia,wa,false,other,not fleeing,false
+2019-01-13,shot,gun,34,m,w,white lake,sd,false,other,not fleeing,false
+2019-12-31,shot,vehicle,37,m,b,chesterfield,mo,false,attack,car,false
+2020-08-31,shot,gun,29,m,b,los angeles,ca,false,attack,foot,false
+2020-11-03,shot,vehicle,20,m,h,oakland,ca,false,other,other,false
+2019-06-02,shot,crowbar,23,m,b,walnut creek,ca,true,attack,not fleeing,true
+2016-02-03,shot,undetermined,22,m,n,rosebud,sd,false,attack,not fleeing,true
+2019-12-05,shot,gun,41,m,b,miramar,fl,false,attack,car,false
+2019-01-01,shot,vehicle,28,m,b,shallotte,nc,false,other,car,false
+2020-05-18,shot,gun,64,m,w,st. francis county,ar,false,attack,not fleeing,false
+2020-08-16,shot,gun,67,m,w,las vegas,nv,true,attack,not fleeing,false
+2015-01-13,shot,gun,34,m,w,albuquerque,nm,false,attack,foot,true
+2019-09-26,shot,gun,28,m,w,lexington county,sc,false,attack,other,false
+2020-03-19,shot and tasered,knife,47,m,w,port jervis,ny,true,other,not fleeing,false
+2017-05-15,shot,gun,29,m,b,richmond,va,false,other,not fleeing,false
+2017-01-20,shot,gun,39,m,w,gainesville,fl,true,attack,not fleeing,false
+2015-10-28,shot,gun,57,m,w,smithville,ms,false,attack,not fleeing,false
+2015-08-05,shot,gun,39,m,b,maui,hi,false,attack,not fleeing,false
+2017-11-16,shot,gun,68,m,b,cedar lake,tx,false,attack,not fleeing,false
+2018-03-17,shot,gun,50,m,h,valley view,ca,false,other,car,false
+2019-09-19,shot,pellet gun,18,m,b,long beach,ca,false,attack,not fleeing,false
+2019-11-20,shot,gun,42,f,w,los angeles,ca,false,other,not fleeing,false
+2017-04-13,shot,gun,57,m,w,suffield,ct,false,other,,false
+2018-11-02,shot,knife,25,m,w,charleston,wv,false,attack,not fleeing,false
+2018-07-29,shot,vehicle,,m,,adams county,co,false,attack,car,false
+2019-06-15,shot,knife,20,m,b,renton,wa,true,attack,,false
+2018-07-19,shot,gun,22,m,h,pico rivera,ca,false,other,other,false
+2015-07-16,shot,gun,23,m,n,cheyenne,wy,false,attack,not fleeing,false
+2016-02-14,shot,gun,29,m,h,los angeles,ca,false,other,not fleeing,false
+2017-03-16,shot,,36,m,b,alamo,tn,true,attack,not fleeing,true
+2019-02-26,shot,vehicle,20,f,w,mcintosh county,ga,false,attack,car,false
+2020-02-27,shot,gun,36,m,w,lakeville,mn,true,attack,not fleeing,false
+2019-01-13,shot,unarmed,38,m,h,calabasas,ca,false,other,car,false
+2017-11-15,shot,gun,59,m,w,elmira,ny,true,attack,not fleeing,false
+2017-05-06,shot,toy weapon,15,m,w,san diego,ca,true,attack,not fleeing,true
+2017-06-02,shot,gun,17,m,b,chicago,il,false,attack,not fleeing,false
+2016-03-10,shot,gun,50,m,w,odessa,tx,true,attack,not fleeing,false
+2020-07-02,shot and tasered,knife,32,m,b,sheboygan,wi,true,other,not fleeing,true
+2020-05-23,shot,unarmed,28,m,b,bass river,nj,false,attack,not fleeing,true
+2016-06-29,shot,gun,,m,b,ouachita parish,la,false,attack,not fleeing,false
+2018-01-05,shot,gun,46,m,w,springfield,mo,false,attack,not fleeing,false
+2016-12-12,shot,unarmed,73,m,h,bakersfield,ca,false,undetermined,not fleeing,false
+2018-03-08,shot,gun,29,m,b,spotsylvania,va,false,attack,other,false
+2015-06-03,shot and tasered,unarmed,36,m,h,los lunas,nm,false,attack,not fleeing,false
+2015-12-13,shot,gun,32,m,h,mountain view,co,false,attack,not fleeing,false
+2015-01-29,shot,unarmed,42,m,w,stillwater,ok,false,other,foot,false
+2019-10-26,shot,baseball bat,,m,,imperial county,ca,false,other,foot,false
+2020-05-31,shot,undetermined,49,m,w,portland,or,false,undetermined,,false
+2019-03-14,shot,gun,27,m,,federal way,wa,false,attack,not fleeing,false
+2016-02-25,shot,gun,37,m,w,evans,co,false,attack,foot,true
+2021-06-19,shot,gun,20,m,b,lee county,al,true,attack,,false
+2018-06-12,shot,gun,26,m,b,monroe,ga,true,attack,,false
+2019-05-24,shot,gun,41,m,w,indian river county,fl,false,attack,car,false
+2018-09-01,shot,vehicle,24,m,b,arlington,tx,false,attack,car,false
+2018-03-11,shot,gun,32,m,w,oakland,ca,true,attack,not fleeing,false
+2016-03-03,shot,knife,27,m,h,gilbert,az,false,other,car,false
+2017-12-25,shot,gun,44,m,,boring,or,false,attack,car,false
+2016-06-15,shot,gun,38,m,w,pembine,wi,true,attack,car,false
+2016-08-08,shot,toy weapon,56,m,w,citrus heights,ca,false,attack,not fleeing,false
+2015-09-09,shot,gun,25,m,w,ashwaubenon,wi,false,attack,not fleeing,false
+2019-12-24,shot,gun,56,m,w,springfield,mo,false,other,not fleeing,false
+2018-05-27,shot,gun,67,m,w,grand junction,co,false,attack,not fleeing,false
+2017-10-16,shot,gun,18,m,h,atwater,ca,false,attack,not fleeing,false
+2017-07-21,shot,knife,22,m,h,santa ana,ca,false,other,not fleeing,false
+2018-06-23,shot,gun,47,m,w,coos bay,or,false,attack,not fleeing,false
+2020-07-12,shot,knife,47,m,,leesburg,ga,true,other,foot,false
+2021-02-26,shot,knife,29,f,w,liberty,in,false,other,not fleeing,false
+2016-06-30,shot,gun,24,m,w,park county,co,false,attack,not fleeing,false
+2017-12-09,shot,gun,69,m,w,rose bud,ar,false,attack,not fleeing,false
+2016-12-29,shot,gun,52,m,b,chestertown,md,false,attack,not fleeing,true
+2016-06-07,shot,gun,63,m,w,stockbridge,ga,false,attack,not fleeing,false
+2019-09-06,shot,gun,42,m,b,glendora,ca,false,other,foot,false
+2021-03-18,shot,gun,50,m,b,miami,fl,true,attack,other,false
+2020-07-19,shot,gun,35,m,b,indianapolis,in,false,attack,not fleeing,false
+2018-07-04,shot,gun,35,m,,spalding county,ga,true,attack,not fleeing,true
+2016-11-18,shot and tasered,machete,25,m,b,port st. lucie,fl,true,other,not fleeing,false
+2018-04-30,shot and tasered,gun,59,m,,columbus,oh,false,other,,false
+2020-06-17,shot and tasered,knife,,m,w,lovelock,nv,false,attack,car,false
+2019-08-31,shot,vehicle,47,m,,florence,ms,false,other,car,false
+2017-09-02,shot,gun,,m,,beaumont,ca,false,attack,not fleeing,false
+2020-06-27,shot and tasered,knife,58,m,b,little rock,ar,false,attack,other,false
+2019-04-28,shot,gun,45,m,h,austin,tx,true,other,not fleeing,true
+2019-06-20,shot,gun,33,m,h,mission,tx,true,attack,foot,false
+2019-06-06,shot,gun,58,m,w,bonnyman,ky,false,attack,not fleeing,false
+2019-10-27,shot,gun,63,m,w,madison,wi,false,attack,not fleeing,false
+2019-10-21,shot,gun,37,f,h,henderson,nv,false,attack,not fleeing,true
+2020-11-13,shot,gun,31,m,w,gillette,wy,false,attack,car,false
+2020-09-22,shot,gun,44,m,h,san antonio,tx,false,attack,not fleeing,false
+2017-01-09,shot,gun,21,m,b,st. louis,mo,false,attack,car,false
+2019-02-11,shot,unarmed,34,m,w,montgomery,wv,true,other,not fleeing,false
+2017-05-26,shot,gun,33,m,w,st. louis,mo,true,attack,not fleeing,false
+2018-04-01,shot,knife,23,m,h,brownsville,tx,true,other,not fleeing,false
+2018-07-21,shot,unarmed,27,f,h,los angeles,ca,false,other,foot,true
+2015-08-03,shot,toy weapon,35,m,w,muncie,in,true,attack,not fleeing,false
+2016-10-12,shot,gun,31,m,w,livingston parish,la,false,attack,not fleeing,false
+2019-05-31,shot,unarmed,26,m,a,auburn,wa,true,other,not fleeing,false
+2016-02-26,shot,toy weapon,18,m,b,roanoke,va,true,other,not fleeing,false
+2017-01-07,shot,,31,m,h,northglenn,co,true,other,not fleeing,false
+2021-02-08,shot,gun,33,f,w,gastonia,nc,false,other,,true
+2019-11-04,shot,gun,31,m,w,two rivers,wi,false,other,not fleeing,false
+2015-08-20,shot and tasered,unarmed,50,m,w,tuscaloosa,al,true,attack,not fleeing,false
+2020-01-11,shot and tasered,knife,49,m,b,miami beach,fl,true,attack,,false
+2016-09-26,shot,gun,32,m,w,little rock,ar,true,other,not fleeing,false
+2020-03-14,shot,gun,30,m,,lodi,ca,false,attack,car,false
+2021-06-12,shot,undetermined,31,m,w,wallkill,ny,true,undetermined,,true
+2017-02-15,shot,knife,33,m,w,cape girardeau,mo,false,other,not fleeing,false
+2015-04-27,shot,hammer,20,m,b,detroit,mi,false,other,not fleeing,false
+2017-09-13,shot,gun,31,m,h,quartzsite,az,false,attack,car,false
+2020-05-29,shot,knife,22,f,o,temple terrace,fl,true,attack,not fleeing,false
+2018-09-16,shot,gun,29,m,h,lancaster,pa,false,attack,not fleeing,false
+2015-02-28,shot,gun,28,m,b,columbia,mo,false,attack,car,false
+2015-10-22,shot,undetermined,53,m,w,pine top,ky,false,other,not fleeing,false
+2019-08-13,shot,unarmed,31,m,w,joplin,mo,true,attack,not fleeing,false
+2017-06-20,shot,gun,40,m,w,franklin,tn,false,attack,car,false
+2015-08-26,shot,toy weapon,22,m,w,hendersonville,tn,true,attack,not fleeing,false
+2017-02-16,shot,gun,21,m,b,gardena,ca,false,attack,foot,false
+2020-07-13,shot,gun,31,m,w,chaska,mn,false,attack,not fleeing,true
+2015-07-27,shot,toy weapon,45,m,w,houma,la,true,attack,car,false
+2019-11-04,shot,gun,21,m,h,las cruces,nm,false,attack,,false
+2020-05-08,shot,taser,48,m,b,houston,tx,false,attack,not fleeing,true
+2019-02-07,shot,knife,34,m,h,seattle,wa,false,attack,not fleeing,true
+2019-01-28,shot,gun,30,m,w,kirkwood,ny,false,attack,car,false
+2021-02-20,shot,gun,57,m,w,villa hills,ky,false,attack,not fleeing,false
+2016-01-05,shot,hand torch,28,m,h,ceres,ca,false,other,foot,false
+2018-07-28,shot,unarmed,44,m,h,south whitehall township,pa,false,undetermined,not fleeing,false
+2016-10-26,shot and tasered,unarmed,36,m,w,bartlesville,ok,false,attack,not fleeing,false
+2020-10-06,shot,gun,44,m,w,georgetown,ky,false,attack,not fleeing,false
+2016-10-03,shot,gun,57,m,w,lynn,ma,false,attack,not fleeing,false
+2018-03-02,shot,unknown weapon,49,m,b,clarksville,tx,false,attack,not fleeing,true
+2021-05-18,shot,gun,32,m,w,rogue river,or,false,undetermined,car,false
+2020-06-03,shot,gun,44,m,w,aiken,sc,false,attack,not fleeing,false
+2015-06-22,shot,gun,35,m,h,citrus heights,ca,false,attack,not fleeing,false
+2018-02-11,shot,gun,39,m,b,pittsburgh,pa,false,attack,foot,false
+2018-10-27,shot,gun,30,m,b,houston,tx,true,attack,not fleeing,false
+2016-08-02,shot,gun,22,m,w,lake city,sc,false,attack,car,false
+2019-08-28,shot,knife,28,m,w,salina,ks,false,other,not fleeing,false
+2020-06-11,shot,gun,26,m,w,paso robles,ca,true,attack,foot,false
+2018-08-28,shot,unknown weapon,37,m,h,tarboro,nc,false,other,not fleeing,false
+2020-02-26,shot,knife,54,m,,sylvania township,oh,false,other,not fleeing,false
+2019-03-14,shot,knife,27,m,n,sallisaw,ok,false,attack,not fleeing,false
+2015-04-23,shot,gun,51,m,w,rufe,ok,false,attack,not fleeing,false
+2019-03-25,shot,gun,18,m,b,st. louis,mo,false,attack,not fleeing,false
+2018-09-18,shot,knife,37,m,w,marysville,wa,true,attack,not fleeing,false
+2015-09-15,shot,gun,39,m,h,los angeles,ca,false,attack,not fleeing,false
+2017-06-20,shot,gun,32,m,w,st. clair township,oh,true,attack,other,false
+2018-05-31,shot,knife,46,f,w,fullerton,ca,true,other,not fleeing,false
+2019-06-08,shot,ax,33,f,h,fresno,ca,true,attack,not fleeing,true
+2019-02-26,shot,gun,51,m,w,huger,sc,false,attack,not fleeing,false
+2021-06-24,shot,gun,40,m,,cumming,ga,false,other,not fleeing,false
+2017-09-15,shot,crowbar,15,m,h,haymarket,va,false,other,not fleeing,false
+2015-09-24,shot,gun,17,m,w,fountain,co,false,attack,not fleeing,false
+2016-02-15,shot,undetermined,39,m,w,yorba linda,ca,false,undetermined,not fleeing,false
+2016-07-31,shot,rock,32,m,w,phelps,ky,false,attack,foot,false
+2016-02-19,shot,gun,31,m,w,elizabethton,tn,false,attack,not fleeing,false
+2019-12-19,shot and tasered,gun,21,m,b,brentwood,ny,false,attack,foot,false
+2016-03-20,shot,knife,61,m,w,hopewell,va,true,other,not fleeing,true
+2020-11-01,shot,pole,38,m,h,west carson,ca,true,attack,not fleeing,false
+2019-12-02,shot,unarmed,28,m,b,temple,tx,false,undetermined,not fleeing,false
+2016-12-09,shot,machete and gun,35,m,w,forks township,pa,true,other,not fleeing,false
+2019-07-09,shot,undetermined,36,m,h,bakersfield,ca,false,undetermined,not fleeing,false
+2021-04-04,shot,gun,28,m,b,birmingham,al,false,attack,other,true
+2017-06-23,shot,gun,20,m,h,hollywood hills,ca,false,attack,not fleeing,false
+2019-10-08,shot,vehicle,48,m,w,lincoln,ne,false,attack,not fleeing,false
+2015-04-13,shot,gun,27,m,h,alton,il,false,attack,not fleeing,false
+2019-03-04,shot,gun,63,m,w,rancho mirage,ca,true,attack,,false
+2015-02-11,shot,toy weapon,46,m,w,dadeville,al,true,attack,foot,true
+2018-01-24,shot,unknown weapon,27,m,h,sparks,nv,false,other,foot,false
+2020-03-03,shot,gun,39,m,w,riverside,wa,false,attack,,false
+2018-04-05,shot,gun,40,m,w,volant,pa,false,attack,not fleeing,false
+2018-05-07,shot,gun,48,m,w,hackett,ar,false,attack,not fleeing,false
+2020-01-20,shot,gun,39,m,w,lafayette,in,false,other,not fleeing,false
+2020-06-27,shot,gun,25,m,h,san diego,ca,false,attack,foot,true
+2018-06-23,shot,gun and knife,48,m,w,meridian,id,false,other,not fleeing,false
+2019-07-05,shot,scissors,34,m,h,west jordan,ut,false,other,foot,false
+2018-05-06,shot,gun,38,m,w,casper,wy,false,attack,not fleeing,false
+2019-06-11,shot,unknown weapon,61,m,w,hopkins county,tx,false,other,not fleeing,false
+2017-03-18,shot,gun,42,m,w,boise,id,false,attack,not fleeing,false
+2017-04-28,shot,gun,32,m,b,atlanta,ga,false,attack,not fleeing,false
+2020-01-21,shot and tasered,knife,60,m,a,lacey,wa,false,attack,not fleeing,false
+2015-05-16,shot,gun,45,m,b,harvey,il,false,attack,foot,false
+2016-10-04,shot,brick,31,m,h,riverview,fl,false,attack,foot,false
+2015-03-18,shot,gun,49,f,w,glendale,az,false,attack,not fleeing,false
+2016-10-30,shot,,34,m,w,kingman,az,false,other,car,false
+2018-08-10,shot,gun,43,m,w,denham springs,la,false,attack,,false
+2021-05-17,shot,gun,35,m,,dickinson,nd,false,attack,,false
+2017-02-23,shot,gun,24,m,h,reno,nv,false,other,foot,false
+2019-11-15,shot,gun,27,m,b,cleveland,oh,false,other,foot,false
+2020-02-21,shot,unarmed,30,f,,phoenix,az,false,attack,not fleeing,false
+2015-10-30,shot,gun,52,m,w,old town,fl,false,attack,not fleeing,false
+2020-12-08,shot,unarmed,27,m,w,riverview,fl,true,attack,car,true
+2021-03-17,shot,gun,,m,,pensacola,fl,false,other,not fleeing,false
+2019-10-30,shot,knife,67,m,,san jose,ca,false,other,not fleeing,false
+2018-01-23,shot,bb gun,24,m,b,chatham county,ga,false,attack,,true
+2019-06-09,shot,gun,20,m,b,fort worth,tx,false,other,foot,false
+2021-03-31,shot,gun,35,m,,independence,mo,false,attack,,false
+2021-03-20,shot,knife,48,m,w,centerville,ga,false,attack,not fleeing,false
+2020-04-30,shot,gun,43,m,w,martin county,ky,false,attack,car,false
+2015-05-28,shot,gun,40,m,b,carrollton,ga,false,attack,not fleeing,false
+2020-11-11,shot,gun,52,m,w,winchester,va,true,attack,not fleeing,true
+2019-11-13,shot,sword,37,m,h,los angeles,ca,false,other,foot,false
+2018-11-05,shot,gun,61,m,w,glen burnie,md,false,attack,not fleeing,false
+2016-12-22,shot,gun,19,m,b,capitol heights,md,false,attack,not fleeing,false
+2018-07-21,shot,knife,56,m,w,toledo,oh,false,attack,not fleeing,false
+2018-03-16,shot,gun,49,m,b,clarksville,tn,false,attack,not fleeing,false
+2018-03-20,shot,gun,56,m,w,timberlake,nc,true,attack,not fleeing,false
+2020-02-16,shot,gun,33,m,b,long beach,ca,false,attack,foot,false
+2020-08-09,shot,gun,26,m,h,el paso,tx,false,attack,foot,false
+2018-04-10,shot,toy weapon,44,m,w,billings,mt,false,other,not fleeing,false
+2019-03-27,shot,vehicle,38,m,b,terrytown,la,false,attack,not fleeing,false
+2017-10-28,shot,knife,17,m,h,polk county,or,false,other,car,false
+2019-05-15,shot,knife,43,m,h,tamarac,fl,false,attack,,false
+2019-02-06,shot and tasered,knife,48,m,,edinburg,tx,true,attack,not fleeing,false
+2017-06-16,shot,gun,30,m,h,rialto,ca,false,other,not fleeing,true
+2018-02-06,shot,gun,65,m,,laguna woods,ca,false,attack,not fleeing,false
+2015-12-24,shot,gun,54,m,,pride,la,true,attack,not fleeing,false
+2015-08-05,shot,knife,51,m,w,greenfield,wi,true,other,not fleeing,false
+2016-12-21,shot,gun,24,m,b,coalinga,ca,false,attack,not fleeing,false
+2015-03-09,shot,gun,46,m,w,dinosaur,co,false,attack,not fleeing,false
+2020-07-28,shot,gun,47,m,w,north port,fl,true,attack,not fleeing,false
+2017-05-03,shot,gun,18,m,b,grand rapids,mi,false,attack,not fleeing,true
+2015-07-03,shot,gun,46,m,h,lancaster,ca,false,attack,not fleeing,false
+2015-12-26,shot,brick,41,m,w,phoenix,az,true,other,not fleeing,false
+2016-06-24,shot,gun,50,m,w,farmington,ar,false,attack,not fleeing,false
+2018-07-05,shot,knife,62,m,a,louisville,ky,false,other,not fleeing,false
+2018-06-25,shot,gun,29,m,w,garland,tx,false,attack,car,false
+2017-03-17,shot,knife,25,m,w,presque isle,me,false,other,not fleeing,false
+2017-06-06,shot,gun,54,m,w,orrington,me,false,attack,not fleeing,false
+2015-01-07,shot,gun,30,m,w,des moines,ia,false,attack,car,false
+2018-02-01,shot,gun,56,m,w,oklahoma city,ok,false,attack,not fleeing,false
+2017-03-09,shot,baseball bat and bottle,29,m,w,huntington beach,ca,true,other,not fleeing,false
+2020-11-13,shot,undetermined,18,m,b,cocoa,fl,false,other,not fleeing,false
+2015-03-21,shot,gun,60,m,w,harmony,in,true,attack,not fleeing,false
+2019-02-20,shot,vehicle,26,m,w,honolulu,hi,false,attack,car,false
+2015-04-22,shot,unarmed,18,m,b,portsmouth,va,false,other,not fleeing,false
+2017-08-04,shot,gun,47,m,b,san diego,ca,false,other,not fleeing,false
+2015-04-11,shot,gun,66,m,w,sand springs,ok,true,attack,not fleeing,true
+2020-04-29,shot,gun,27,m,b,jeffersonville,in,false,attack,not fleeing,false
+2016-08-24,shot,gun,53,m,w,shelbyville,tn,false,attack,not fleeing,false
+2018-10-29,shot,taser,30,m,b,hollywood,ca,false,other,not fleeing,true
+2020-07-04,shot,machete,17,m,h,jacksonville,fl,true,other,not fleeing,true
+2021-03-08,shot,gun,30,m,w,burbank,ca,false,attack,,false
+2017-05-27,shot,,30,m,w,oneida,tn,false,other,car,false
+2017-11-20,shot,knife,15,m,w,gulfport,ms,false,other,not fleeing,false
+2015-08-22,shot,knife,64,m,w,king george,va,false,other,not fleeing,false
+2020-11-07,shot,gun,56,f,w,village of oak creek,az,false,other,not fleeing,true
+2015-04-04,shot,gun,31,m,b,orange,ca,false,attack,not fleeing,true
+2018-01-27,shot,knife,45,m,b,walton,in,true,other,not fleeing,false
+2016-03-15,shot,gun,34,m,w,russellville,ky,false,other,foot,false
+2021-05-01,shot,undetermined,28,m,,canon city,co,false,undetermined,,false
+2016-08-19,shot,knife,54,m,w,east ridge,tn,false,other,not fleeing,false
+2017-11-03,shot,gun and car,39,m,w,ohatchee,al,false,attack,car,false
+2021-01-06,shot,gun,34,m,h,hartford,ct,false,attack,,false
+2018-04-09,shot and tasered,knife,23,m,w,troy,mi,false,attack,not fleeing,false
+2020-08-07,shot,unarmed,55,m,w,st. petersburg,fl,true,attack,not fleeing,false
+2019-04-29,shot,knife,42,m,w,portland,or,false,attack,not fleeing,false
+2019-12-05,shot,vehicle,31,m,b,marshall,tx,false,attack,foot,false
+2017-07-15,shot,gun,23,m,w,arlington,tx,false,attack,foot,false
+2017-06-27,shot and tasered,gun,35,m,h,amarillo,tx,false,attack,foot,false
+2017-12-28,shot,gun,30,m,b,elkhart,in,false,attack,car,false
+2017-08-13,shot,gun,24,m,w,habersham,ga,false,other,not fleeing,false
+2018-08-20,shot,vehicle,36,m,b,philadelphia,pa,false,attack,car,false
+2015-04-08,shot,gun,39,m,h,los angeles,ca,false,attack,foot,false
+2021-01-09,shot,gun,37,m,b,phoenix,az,false,attack,foot,true
+2015-07-26,shot,,19,m,w,seneca,sc,false,other,other,false
+2018-04-20,shot,vehicle,49,m,w,foresthill,ca,true,other,car,false
+2020-01-05,shot,knife,27,m,b,milford,de,true,other,not fleeing,false
+2015-04-17,shot,knife,23,m,b,jennings,mo,true,other,not fleeing,true
+2016-09-20,shot,gun,43,m,b,charlotte,nc,false,other,not fleeing,true
+2018-03-21,shot,gun,39,m,n,owasso,ok,true,attack,not fleeing,true
+2019-04-29,shot,toy weapon,26,m,h,phoenix,az,false,attack,foot,false
+2020-08-06,shot,metal pipe,44,m,,ontario,ca,false,other,other,false
+2019-07-31,shot and tasered,knife,46,m,a,austin,tx,true,other,not fleeing,false
+2015-12-27,shot,undetermined,36,m,w,lucedale,ms,false,undetermined,car,false
+2015-11-15,shot,unarmed,24,m,b,minneapolis,mn,false,undetermined,not fleeing,false
+2020-05-06,shot,knife,47,m,w,graham,nc,false,attack,car,false
+2015-11-30,shot,,25,m,a,aurora,co,false,attack,car,false
+2016-09-17,shot,hatchet,42,m,w,beaumont,ca,false,other,not fleeing,false
+2018-03-19,shot and tasered,knife,35,m,b,greenville,sc,false,other,not fleeing,true
+2016-09-02,shot,glass shard,22,m,w,round lake,il,false,other,not fleeing,false
+2018-08-13,shot,gun,32,m,b,richton park,il,false,attack,foot,true
+2018-07-01,shot,gun,33,m,w,boise,id,false,attack,foot,false
+2019-04-14,shot,knife,32,m,n,rushville,ne,false,other,foot,false
+2019-04-15,shot,knife,,m,w,pigeon forge,tn,true,other,not fleeing,false
+2018-06-01,shot,knife,,m,w,torrance,ca,false,other,not fleeing,false
+2016-12-27,shot,gun,36,m,w,campbellton,tx,false,attack,other,false
+2018-03-03,shot,gun,41,m,b,gulfport,ms,false,attack,not fleeing,false
+2019-06-05,shot,gun,,m,w,jonesboro,ar,true,other,not fleeing,false
+2018-04-08,shot,screwdriver,20,m,b,west valley city,ut,false,other,foot,true
+2020-05-14,shot,gun,30,m,,rapid city,sd,false,attack,car,false
+2015-11-20,shot,gun,50,m,,fontana,ca,true,other,not fleeing,false
+2020-03-16,shot,undetermined,55,m,,tucson,az,false,undetermined,foot,false
+2020-01-06,shot,toy weapon,33,m,a,honolulu,hi,false,other,not fleeing,false
+2017-11-10,shot,gun,55,m,w,gibson,la,true,attack,not fleeing,false
+2018-09-18,shot,gun,43,m,w,virginia beach,va,false,attack,foot,false
+2019-03-05,shot,gun,36,m,,springfield,mo,false,other,,false
+2021-03-09,shot,gun,19,m,,riverside,ca,false,other,foot,false
+2015-10-22,shot,gun,36,m,b,carmichael,ca,false,attack,car,false
+2018-09-26,shot,vehicle,29,m,b,newark,nj,false,attack,car,false
+2017-11-03,shot,gun and car,53,m,w,port orange,fl,false,attack,car,false
+2019-03-30,shot,unarmed,22,m,w,watauga county,nc,false,attack,not fleeing,false
+2017-01-28,shot,gun,25,m,h,fort stockton,tx,false,attack,car,false
+2018-04-06,shot,gun,26,m,b,marysville,ca,false,attack,car,false
+2018-02-13,shot,unarmed,33,m,b,vallejo,ca,false,attack,foot,false
+2017-07-13,shot,knife,47,m,w,crystal springs,fl,true,other,not fleeing,false
+2020-10-22,shot,gun,35,m,w,barstow,ca,false,attack,car,false
+2015-08-09,shot,,15,m,b,indianapolis,in,false,attack,not fleeing,false
+2018-07-15,shot,gun,25,m,b,kansas city,mo,false,attack,not fleeing,false
+2015-11-05,shot,gun,48,m,w,morgantown,wv,false,attack,not fleeing,false
+2018-07-07,shot,unarmed,27,m,w,amity,or,false,attack,foot,false
+2016-03-23,shot,gun,34,m,h,fresno,ca,false,attack,foot,true
+2017-10-01,shot,unarmed,41,m,w,seward,ak,false,other,car,true
+2021-04-29,shot,gun,21,m,,lincoln county,mo,false,attack,car,false
+2016-06-12,shot,knife,23,m,w,eagle mountain,ut,true,other,not fleeing,false
+2017-01-04,shot,gun,51,m,b,pomona,ca,false,attack,foot,false
+2015-10-14,shot,,18,m,h,indio,ca,false,other,car,false
+2018-01-23,shot,unknown weapon,54,m,w,idaho falls,id,false,other,foot,false
+2019-12-27,shot and tasered,taser,43,m,w,newport news,va,false,attack,not fleeing,false
+2017-05-13,shot,gun,37,m,w,west allis,wi,false,attack,foot,false
+2018-11-11,shot,unarmed,52,m,w,wagoner,ok,false,other,not fleeing,false
+2020-06-01,shot,gun,53,m,b,louisville,ky,false,attack,,true
+2016-09-08,shot,gun,32,m,w,lakeland,fl,false,attack,not fleeing,false
+2016-02-26,shot,unarmed,35,m,w,rapid valley,sd,false,attack,not fleeing,false
+2020-03-08,shot,knife,29,f,h,torrance,ca,false,other,not fleeing,false
+2017-06-05,shot,gun,37,m,b,gonzales county,tx,false,other,,false
+2018-12-11,shot,gun,25,f,w,bibb county,ga,false,attack,not fleeing,false
+2019-09-08,shot,gun,51,m,,longview,wa,true,attack,not fleeing,false
+2018-03-07,shot and tasered,pick-axe,46,m,h,austin,tx,true,other,not fleeing,false
+2017-04-13,shot,gun,25,m,w,udall,ks,false,attack,car,false
+2019-12-30,shot,vehicle,25,m,w,fulton,mo,false,attack,car,false
+2019-11-12,shot,vehicle and gun,30,m,o,honolulu,hi,false,other,not fleeing,false
+2016-05-07,shot,gun,29,m,w,lake stevens,wa,true,other,not fleeing,false
+2019-05-23,shot,gun,28,m,w,pearl river county,ms,true,attack,car,false
+2016-10-08,shot,,39,m,,wetumka,ok,false,other,not fleeing,false
+2016-10-18,shot,baseball bat,66,f,b,bronx,ny,true,attack,not fleeing,false

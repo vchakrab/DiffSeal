@@ -1,0 +1,22 @@
+dataset,name,quantity,pp,lo,hi
+rd_aerhealthinsurance+,HealthIns,price of masking privacy (value-adapted minus Exp),32.5853353191251,26.82556420064862,38.16049262273167
+rd_aerhealthinsurance+,HealthIns,"Exp, delta = 5% minus delta = 0",1.6371681515849301,1.3578871000950932,1.9246645414527725
+rd_aerhealthinsurance+,HealthIns,Exp minus Gum,6.953223502529288,6.141521748667594,7.719729741431188
+rd_crimedatasetspoliceshootingstbldf+,PoliceShootings,price of masking privacy (value-adapted minus Exp),25.22448997772051,23.530612425698962,26.918367530171103
+rd_crimedatasetspoliceshootingstbldf+,PoliceShootings,"Exp, delta = 5% minus delta = 0",0.9601846543767909,0.9487036656075108,0.9711388574639614
+rd_crimedatasetspoliceshootingstbldf+,PoliceShootings,Exp minus Gum,4.081632500704131,4.081632495936835,4.0816325054714255
+rd_cardatagssvocab+,GSSvocab,price of masking privacy (value-adapted minus Exp),13.16343240980379,10.046838503683505,16.22648628925213
+rd_cardatagssvocab+,GSSvocab,"Exp, delta = 5% minus delta = 0",0.8354668409150873,0.6892704541813325,0.975300029111098
+rd_cardatagssvocab+,GSSvocab,Exp minus Gum,6.476502163023896,5.252040998770156,7.719511007983298
+rd_openintrocomics+,Comics,price of masking privacy (value-adapted minus Exp),13.738095419157768,11.380952568565206,16.28571445914502
+rd_openintrocomics+,Comics,"Exp, delta = 5% minus delta = 0",0.8213322050514852,0.7002780306592316,0.9413646599446077
+rd_openintrocomics+,Comics,Exp minus Gum,1.023809377099536,0.8095236543438753,1.2619046195912933
+rd_aergss7402+,GSS7402,price of masking privacy (value-adapted minus Exp),12.087912341869355,8.148881399305699,16.742377725556732
+rd_aergss7402+,GSS7402,"Exp, delta = 5% minus delta = 0",0.6197344360723538,0.4185904473320771,0.8514411147970357
+rd_aergss7402+,GSS7402,Exp minus Gum,2.930402727257243,1.9395113595102496,3.9704700266328112
+rd_ecdatvietnamh+,VietNamH,price of masking privacy (value-adapted minus Exp),7.589285830225596,5.785714407806343,9.446428679676854
+rd_ecdatvietnamh+,VietNamH,"Exp, delta = 5% minus delta = 0",0.4546024688131193,0.38104897730360926,0.5338076663804173
+rd_ecdatvietnamh+,VietNamH,Exp minus Gum,4.089285623116482,3.142857044050594,5.07187491660334
+rd_insurancedatadataohlsson+,Ohlsson,price of masking privacy (value-adapted minus Exp),25.794580450229624,22.314891566859018,29.447648245395282
+rd_insurancedatadataohlsson+,Ohlsson,"Exp, delta = 5% minus delta = 0",1.2782882578559749,1.1089594440626551,1.4525633147386596
+rd_insurancedatadataohlsson+,Ohlsson,Exp minus Gum,11.542321584116342,9.734892453274151,13.471470563458176

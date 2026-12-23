@@ -1,0 +1,10 @@
+tag,name,alpha,requests,above_Exp,above_Gum,above_Min
+lhs2_vs_lhs3,HealthIns,1.1,100,0.0,0.0,0.0
+lhs2_vs_lhs3,HealthIns,1.25,100,0.0,0.0,0.0
+lhs2_vs_lhs3,HealthIns,1.6,100,0.0,0.0,0.0
+lhs2_vs_lhs3,PoliceShootings,1.1,100,0.0,0.0,0.0
+lhs2_vs_lhs3,PoliceShootings,1.25,100,0.0,0.0,0.0
+lhs2_vs_lhs3,PoliceShootings,1.6,100,0.0,0.0,0.0
+lhs2_vs_lhs3,GSSvocab,1.1,100,3.6097027418381383e-34,0.0,0.0
+lhs2_vs_lhs3,GSSvocab,1.25,100,2.0611536130921774e-08,0.0,0.0
+lhs2_vs_lhs3,GSSvocab,1.6,100,2.0611537031572876e-09,0.0,0.0

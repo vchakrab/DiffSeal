@@ -1,0 +1,104 @@
+premise,head,condition,weight,support,accuracy,base_rate
+ageGroup,age,educ = 17,0.1531,901,0.1393,0.0194
+educ,age,ageGroup = 18-29,0.1403,5841,0.1449,0.0193
+ageGroup,age,year = 1989,0.1376,1003,0.1256,0.0181
+educGroup,age,ageGroup = 18-29,0.1246,5842,0.1292,0.0186
+ageGroup,age,educ = 14,0.1223,3317,0.1236,0.0188
+ageGroup,age,year = 1987,0.1209,1807,0.1162,0.0175
+ageGroup,age,educGroup = 16 yrs,0.1209,3903,0.124,0.0196
+ageGroup,age,educ = 16,0.1209,3903,0.124,0.0196
+ageGroup,age,vocab = 8,0.1115,2936,0.1127,0.0192
+"ageGroup, educ",age,,0.0947,28698,0.1057,0.0175
+ageGroup,age,,0.0845,28773,0.0973,0.0194
+educ,age,year = 1988,0.0477,983,0.0444,0.0188
+educGroup,age,year = 1988,0.0442,985,0.0411,0.0184
+educGroup,age,nativeBorn = no,0.0344,2537,0.0414,0.0209
+educ,age,educGroup = 13-15 yrs,0.0303,7154,0.0393,0.0169
+educ,age,,0.0151,28700,0.0302,0.019
+educGroup,age,,0.0133,28700,0.0281,0.0185
+year,age,,0.0086,28773,0.0248,0.0197
+age,ageGroup,,1.0,28773,1.0,0.2053
+educ,ageGroup,educGroup = <12 yrs,0.2762,5911,0.4258,0.2349
+educ,ageGroup,vocab = 2,0.2731,894,0.3803,0.2177
+educ,ageGroup,year = 1982,0.2511,1838,0.3773,0.2167
+educGroup,ageGroup,vocab = 2,0.2444,895,0.3642,0.2273
+educ,ageGroup,year = 1988,0.2428,983,0.3571,0.2157
+educGroup,ageGroup,year = 1982,0.2399,1838,0.3705,0.2195
+educ,ageGroup,year = 1984,0.2362,1465,0.3602,0.2153
+educ,ageGroup,vocab = 3,0.2358,1600,0.3623,0.2162
+educGroup,ageGroup,year = 1988,0.2337,985,0.3543,0.2219
+educGroup,ageGroup,year = 1984,0.2202,1465,0.3495,0.218
+educGroup,ageGroup,year = 1978,0.2199,1520,0.35,0.218
+educGroup,ageGroup,year = 1987,0.2077,1800,0.3456,0.2206
+educ,ageGroup,year = 1987,0.2069,1800,0.3423,0.2172
+educ,ageGroup,year = 1978,0.1982,1519,0.3291,0.2131
+educGroup,ageGroup,vocab = 3,0.1927,1601,0.3342,0.224
+vocab,ageGroup,year = 1982,0.1809,1720,0.3157,0.2104
+educGroup,ageGroup,gender = female,0.1064,16281,0.3014,0.2326
+"educGroup, year",ageGroup,,0.1061,28700,0.2977,0.2251
+educ,ageGroup,,0.0995,28700,0.2943,0.227
+educGroup,ageGroup,,0.0832,28700,0.2832,0.2287
+vocab,ageGroup,,0.0546,27454,0.2541,0.2213
+year,ageGroup,,0.045,28773,0.257,0.2321
+educGroup,educ,age = 18,0.9032,104,0.8558,0.1276
+educGroup,educ,age = 19,0.8696,375,0.8533,0.1554
+educGroup,educ,age = 20,0.7973,359,0.7855,0.1712
+educGroup,educ,age = 24,0.7475,546,0.7473,0.1649
+educGroup,educ,age = 27,0.7299,586,0.7304,0.1562
+educGroup,educ,age = 55,0.7167,418,0.7105,0.1558
+educGroup,educ,age = 36,0.7122,600,0.7133,0.1511
+educGroup,educ,age = 25,0.7018,620,0.7065,0.1577
+educGroup,educ,age = 39,0.701,554,0.7022,0.1539
+educGroup,educ,age = 26,0.6968,566,0.6996,0.1569
+educGroup,educ,age = 30,0.6967,633,0.6998,0.1494
+educGroup,educ,age = 41,0.6944,541,0.6969,0.1582
+educGroup,educ,year = 2008,0.6839,1175,0.7004,0.1525
+educGroup,educ,year = 2014,0.6676,1674,0.6894,0.1469
+educGroup,educ,vocab = 7,0.6642,4417,0.7005,0.1583
+educGroup,educ,vocab = 8,0.6631,2950,0.6912,0.1444
+educGroup,educ,vocab = 6,0.6532,6092,0.697,0.1684
+educGroup,educ,year = 1998,0.6526,1381,0.677,0.158
+educGroup,educ,year = 2016,0.6525,1884,0.6799,0.154
+educGroup,educ,ageGroup = 18-29,0.6516,5842,0.6926,0.1603
+educGroup,educ,ageGroup = 30-39,0.6358,6233,0.677,0.1535
+"ageGroup, educGroup",educ,,0.606,28700,0.6584,0.151
+educGroup,educ,,0.5907,28786,0.646,0.1527
+vocab,educ,,0.0716,27473,0.3196,0.2784
+educ,educGroup,,1.0,28786,1.0,0.2246
+year,educGroup,age = 66,0.3848,324,0.4552,0.2468
+vocab,educGroup,age = 62,0.3652,362,0.4448,0.2482
+vocab,educGroup,year = 1978,0.3138,1484,0.4535,0.2624
+age,educGroup,year = 1978,0.2959,1518,0.4414,0.2638
+ageGroup,educGroup,year = 1982,0.2869,1838,0.4374,0.2627
+vocab,educGroup,year = 1982,0.2773,1723,0.4248,0.2568
+age,educGroup,year = 1982,0.2772,1838,0.4249,0.2552
+vocab,educGroup,year = 1987,0.2714,1667,0.4103,0.2433
+vocab,educGroup,ageGroup = 60+,0.2651,6505,0.4171,0.2332
+ageGroup,educGroup,vocab = 4,0.2502,2787,0.427,0.2767
+ageGroup,educGroup,year = 1978,0.249,1520,0.4066,0.2645
+vocab,educGroup,year = 1984,0.2439,1395,0.4057,0.2711
+age,educGroup,vocab = 4,0.2435,2787,0.4157,0.268
+age,educGroup,year = 1984,0.2348,1464,0.3911,0.259
+ageGroup,educGroup,year = 1988,0.2264,985,0.3716,0.2535
+ageGroup,educGroup,year = 1987,0.2254,1800,0.3839,0.2534
+ageGroup,educGroup,year = 1984,0.2186,1465,0.3843,0.2663
+year,educGroup,ageGroup = 60+,0.2007,7071,0.384,0.2536
+"ageGroup, vocab",educGroup,,0.1909,27408,0.3809,0.2471
+vocab,educGroup,,0.1622,27473,0.3624,0.2508
+year,educGroup,ageGroup = 18-29,0.1432,5842,0.3552,0.2731
+"ageGroup, year",educGroup,,0.0976,28700,0.3307,0.2695
+age,educGroup,,0.0659,28700,0.3105,0.2727
+ageGroup,educGroup,,0.0577,28700,0.3077,0.2762
+year,educGroup,,0.0375,28786,0.3051,0.2888
+nativeBorn,educGroup,,0.0345,28714,0.305,0.2909
+educGroup,gender,,0.0587,28786,0.5679,0.5528
+educ,gender,,0.0524,28786,0.5732,0.5614
+ageGroup,vocab,educ = 4,0.441,83,0.3454,0.0509
+educ,vocab,,0.0662,27473,0.2365,0.1924
+educGroup,vocab,,0.0614,27473,0.2346,0.1945
+educGroup,year,ageGroup = 60+,0.0562,7071,0.1051,0.0651
+educ,year,ageGroup = 60+,0.0464,7071,0.0956,0.0645
+educ,year,,0.0235,28786,0.0817,0.0657
+educGroup,year,,0.023,28786,0.0822,0.0667
+ageGroup,year,,0.0228,28773,0.0817,0.0663
+age,year,,0.0189,28773,0.076,0.0641
