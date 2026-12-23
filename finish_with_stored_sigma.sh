@@ -1,17 +1,16 @@
 #!/bin/bash
 # Replaces stage 3 of run_all_final.sh (Sigma rediscovery, hours) by the stored variants (2026-11-27): RDR discovery
-# is not rerun. Waits until run_all_final.sh reaches stage 3, stops it, copies code/results/sigma_variants, then runs
+# is not rerun. Waits until run_all_final.sh reaches stage 3, stops it, keeps the stored results/sigma_variants, then runs
 # stage 5 (tables, numbers, figures) so every output is built from this run plus the stored Sigma variants.
 cd "$(dirname "$0")"; root="$PWD"
-export PATH="/Users/adhariya/DiffDel-v2/.venv/bin:$PATH"
+if [ -x "$root/.venv/bin/python" ]; then export PATH="$root/.venv/bin:$PATH"; fi   # use ./.venv if present, else the active python
 L=results/logs/run_all_final.log
 until grep -q "=== .* 3. revision.sh" "$L" 2>/dev/null; do
   pgrep -f run_all_final.sh >/dev/null || { echo "run_all_final.sh ended before stage 3"; exit 1; }; sleep 10
 done
 pkill -f run_all_final.sh; pkill -f tools/revision.sh; pkill -f x_epsm.py; sleep 2
 exec >> "$L" 2>&1
-echo; echo "=== $(date '+%F %T') 3'. stage 3 stopped: Sigma variants copied from code/results/sigma_variants (not rediscovered)"
-rsync -a ../code/results/sigma_variants/ results/sigma_variants/
+echo; echo "=== $(date '+%F %T') 3'. stage 3 stopped: stored Sigma variants in results/sigma_variants are used (not rediscovered)"
 echo; echo "=== $(date '+%F %T') 5. tables, numbers, figures"
 tools/run_logged.sh six p1_results 3600 python p1_results.py
 tools/run_logged.sh six p0_datasets 600 python p0_datasets.py

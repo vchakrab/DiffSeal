@@ -1,5 +1,5 @@
 #!/bin/bash
-# Experiments of the revision of 2026-11-25 (Exps. 5 and 11, App. E). Run from code/ after ./reproduce.sh.
+# Experiments of the revision of 2026-11-25 (Exps. 5 and 11, App. E). Run from the repo root after ./reproduce.sh.
 #   1. eps_m alone (x_epsm.py)                       -> paper/sub/data/epsm.csv
 #   2. other declarations of Sigma on the three focus tables: a copy of code/ per setting with max_lhs and the
 #      confidence of the weights changed, then discovery, requests and x_sigma_eval.py -> paper/sub/data/sigma.csv
@@ -7,7 +7,7 @@
 #   4. tables A_epsm, A_sigma and paper/sub/numbers_rev.tex (p2b_revision.py)
 # Step 2 takes a few hours on one core . Usage: tools/revision.sh [work directory]
 set -e
-code="$(cd "$(dirname "$0")/.." && pwd)"; work="${1:-$code/../variants}"; mkdir -p "$work"
+code="$(cd "$(dirname "$0")/.." && pwd)"; work="${1:-$code/variants}"; mkdir -p "$work"
 T3="rd_aerhealthinsurance+ rd_crimedatasetspoliceshootingstbldf+ rd_cardatagssvocab+"
 cd "$code/experiments" && python x_epsm.py
 

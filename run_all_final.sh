@@ -1,5 +1,5 @@
 #!/bin/bash
-# Full from-scratch rerun into final_code/ (2026-11-27): no stored results are reused.
+# Full from-scratch rerun (2026-11-27): no stored results are reused.
 #   1. ./reproduce.sh            every experiment, including e0 (RDR discovery) and a fresh MySQL
 #   2. HoloClean (Exp. 9)        x_holoclean.py + run_hc.py per table (instead of the stored HoloClean outputs)
 #   3. tools/revision.sh         Sigma rediscovered for every variant (instead of results/sigma_variants)
@@ -7,7 +7,7 @@
 #   5. steps 5-8 of reproduce.sh again, so every table, number and figure is built from the fresh outputs
 # Log: results/logs/run_all_final.log; per step: results/logs/runlog.csv.
 cd "$(dirname "$0")"; root="$PWD"
-export PATH="/Users/adhariya/DiffDel-v2/.venv/bin:$PATH"
+if [ -x "$root/.venv/bin/python" ]; then export PATH="$root/.venv/bin:$PATH"; fi   # use ./.venv if present, else the active python
 mkdir -p results/logs; exec > >(tee -a results/logs/run_all_final.log) 2>&1
 SIX=$(cat results/screen/six.txt); T3="rd_aerhealthinsurance+ rd_crimedatasetspoliceshootingstbldf+ rd_cardatagssvocab+"
 HC="$root/hc_work"

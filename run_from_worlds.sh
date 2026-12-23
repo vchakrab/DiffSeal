@@ -1,12 +1,12 @@
 #!/bin/bash
-# Dec 10 run (dec_10_run/): K = 8 sampled databases everywhere (src/dseal/worlds.py K_DEFAULT, e1b_worlds.py "$d" 8):
+# Dec 10 run: K = 8 sampled databases everywhere (src/dseal/worlds.py K_DEFAULT, e1b_worlds.py "$d" 8):
 # ExpD / GumD and the optimality lower bound.
 # Final run after the in-memory instantiation fix (2026-11-27, src/dseal/worlds.py, experiments/e6_online.py,
 # experiments/x_verify.py): everything from the sampled databases (worlds) onward. e0/e1 of this run are kept (not
-# affected: they only instantiate the unedited D). Sigma variants: stored (code/results/sigma_variants), not rediscovered.
+# affected: they only instantiate the unedited D). Sigma variants: stored (results/sigma_variants), not rediscovered.
 # Log: results/logs/run_from_worlds.log; steps: results/logs/runlog.csv (pre-fix steps: runlog_before_fix.csv).
 cd "$(dirname "$0")"; root="$PWD"
-export PATH="/Users/adhariya/DiffDel-v2/.venv/bin:$PATH"
+if [ -x "$root/.venv/bin/python" ]; then export PATH="$root/.venv/bin:$PATH"; fi   # use ./.venv if present, else the active python
 exec > >(tee -a results/logs/run_from_worlds.log) 2>&1
 SIX=$(cat results/screen/six.txt); HC="$root/hc_work"
 stage() { echo; echo "=== $(date '+%F %T') $*"; }
@@ -41,10 +41,7 @@ for d in $SIX; do
     arch -x86_64 "$HC/venv38/bin/python" "$root/tools/holoclean/run_hc.py" "$root/results/holoclean/$d"
 done
 
-stage "5. stored Sigma variants"
-rsync -a ../code/results/sigma_variants/ results/sigma_variants/
-
-stage "6. tables, numbers, figures"
+stage "5. tables, numbers, figures (Sigma variants: stored in results/sigma_variants)"
 tools/run_logged.sh six p1_results 3600 python p1_results.py
 tools/run_logged.sh six p0_datasets 600 python p0_datasets.py
 tools/run_logged.sh six measures 600 python x_measures.py
