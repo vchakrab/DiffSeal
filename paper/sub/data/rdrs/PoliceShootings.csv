@@ -1,0 +1,39 @@
+premise,head,condition,weight,support,accuracy,base_rate
+"city, date",age,,0.1942,111,0.1261,0.0244
+race,age,state = FL,0.0888,380,0.0684,0.0208
+flee,age,race = H,0.0533,972,0.0573,0.0307
+manner_of_death,armed,,0.1376,6213,0.6084,0.5722
+"city, date",body_camera,,0.9162,120,0.95,0.8041
+armed,city,state = AK,0.4485,37,0.2883,0.0015
+state,city,race = B,0.3022,1526,0.2812,0.0057
+threat_level,city,state = MO,0.3001,161,0.2298,0.0053
+state,city,body_camera = TRUE,0.2727,863,0.2452,0.0068
+state,city,flee = Foot,0.2322,830,0.2057,0.0066
+state,city,race = H,0.2201,1061,0.1993,0.0099
+state,city,,0.1496,6421,0.1449,0.0065
+date,city,flee = Car,0.0653,403,0.0414,0.0017
+"age, date",city,,0.056,367,0.0327,0.0019
+race,city,,0.0168,5755,0.022,0.0119
+date,city,,0.0076,5967,0.0063,0.002
+city,date,flee = Car,0.057,441,0.0354,0.0006
+city,date,,0.0107,4575,0.0079,0.0006
+armed,flee,,0.1989,5748,0.6802,0.6283
+city,race,age = 18,0.859,32,0.7656,0.26
+city,race,state = PA,0.8137,49,0.7483,0.2968
+city,race,,0.3653,4027,0.5615,0.3477
+state,race,,0.2611,5755,0.5557,0.4287
+age,race,,0.1538,5647,0.5242,0.4661
+flee,race,,0.1177,5410,0.51,0.473
+city,state,armed = vehicle,1.0,38,1.0,0.0481
+city,state,race = A,1.0,33,1.0,0.0779
+city,state,armed = toy weapon,0.9971,64,0.9844,0.0739
+"city, date",state,,0.9866,120,0.9667,0.0588
+city,state,race = H,0.9823,668,0.9738,0.0848
+city,state,flee = Foot,0.9647,430,0.9488,0.0547
+city,state,body_camera = TRUE,0.9548,516,0.939,0.0565
+"age, city",state,,0.936,1046,0.9245,0.0589
+city,state,race = B,0.933,1046,0.9203,0.0446
+city,state,,0.8551,4575,0.852,0.0536
+"city, date",threat_level,,0.659,120,0.725,0.4924
+armed,threat_level,flee = Car,0.5515,885,0.7729,0.5852
+armed,threat_level,,0.4267,6176,0.7183,0.5404

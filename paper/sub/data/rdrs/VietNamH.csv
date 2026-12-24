@@ -1,0 +1,47 @@
+premise,head,condition,weight,support,accuracy,base_rate
+hhsize,age,,0.0238,5998,0.0453,0.0318
+hhsize,commune,educyr = 12,0.0595,403,0.0375,0.0053
+urban,commune,hhsize = 2,0.0573,497,0.0382,0.0053
+hhsize,commune,urban = yes,0.0296,1728,0.024,0.0052
+age,commune,urban = yes,0.0286,1729,0.0231,0.0052
+sex,commune,hhsize = 4,0.027,1404,0.0207,0.0053
+"lnmed, urban",commune,,0.0266,4625,0.0252,0.0053
+"lnexp12m, urban",commune,,0.0257,3630,0.0235,0.0052
+lnmed,commune,,0.0168,4929,0.0164,0.0053
+educyr,commune,,0.0149,5996,0.0153,0.0054
+"age, farm",commune,,0.0136,5988,0.014,0.0052
+lnexp12m,commune,,0.0132,3936,0.0126,0.0053
+"hhsize, urban",commune,,0.0115,5995,0.0122,0.0053
+"farm, hhsize",commune,,0.0111,5997,0.0117,0.0053
+hhsize,educyr,age = 74,0.5648,44,0.4318,0.0801
+age,educyr,sex = female,0.1812,1618,0.2479,0.123
+commune,educyr,urban = no,0.1394,4269,0.2305,0.1306
+commune,educyr,,0.1098,5999,0.203,0.1245
+age,educyr,,0.0952,5991,0.2114,0.1488
+sex,educyr,,0.0641,5999,0.1894,0.1535
+hhsize,educyr,,0.0594,5998,0.1924,0.1613
+urban,farm,lnmed = 6.120297,0.9634,46,0.9348,0.5286
+urban,farm,lnexp12m = 6.120297,0.9634,46,0.9348,0.5286
+commune,farm,,0.6756,5999,0.8306,0.5192
+hhsize,farm,age = 42,0.6226,169,0.7219,0.5022
+urban,farm,,0.6016,5999,0.7981,0.5309
+educyr,farm,,0.2171,5996,0.6256,0.5499
+sex,farm,,0.1876,5999,0.5984,0.5335
+lnexp12m,farm,,0.1496,3936,0.5796,0.5393
+lnmed,farm,,0.1395,4929,0.5838,0.5462
+age,hhsize,,0.0984,5991,0.2624,0.2044
+commune,hhsize,,0.0588,5999,0.226,0.199
+urban,hhsize,,0.0548,5999,0.2455,0.2238
+lnmed,lnexp12m,,1.0,3936,1.0,0.0077
+commune,lnexp12m,,0.0166,5005,0.0227,0.0137
+lnexp12m,lnmed,,1.0,3936,1.0,0.0065
+educyr,sex,,0.2408,5996,0.737,0.68
+hhsize,sex,,0.2048,5998,0.7518,0.7129
+commune,sex,,0.18,5999,0.7289,0.6947
+commune,urban,,1.0,5999,1.0,0.5896
+farm,urban,lnmed = 6.120297,0.9606,46,0.9348,0.5736
+farm,urban,lnexp12m = 6.120297,0.9606,46,0.9348,0.5736
+farm,urban,,0.6016,5999,0.7981,0.5309
+educyr,urban,,0.2386,5996,0.7308,0.673
+lnexp12m,urban,,0.1656,3936,0.689,0.6594
+lnmed,urban,,0.1557,4929,0.6975,0.67

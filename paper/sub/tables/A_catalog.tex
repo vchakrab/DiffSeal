@@ -1,0 +1,382 @@
+\medskip\noindent\textbf{HealthIns} (41 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent insurance [family = 6] $\to$ age \hfill 0.09\par
+\noindent region [education = master] $\to$ age \hfill 0.08\par
+\noindent education [married = no] $\to$ age \hfill 0.06\par
+\noindent family [education = bachelor] $\to$ age \hfill 0.06\par
+\noindent family [region = midwest] $\to$ age \hfill 0.05\par
+\noindent family, insurance $\to$ age \hfill 0.03\par
+\noindent family, limit $\to$ age \hfill 0.02\par
+\noindent family, region $\to$ age \hfill 0.02\par
+\noindent married $\to$ age \hfill 0.02\par
+\noindent married [education = master] $\to$ family \hfill 0.33\par
+\noindent married [limit = yes] $\to$ family \hfill 0.33\par
+\noindent married [education = bachelor] $\to$ family \hfill 0.29\par
+\noindent age, married $\to$ family \hfill 0.26\par
+\noindent married [selfemp = yes] $\to$ family \hfill 0.24\par
+\noindent age [insurance = yes] $\to$ family \hfill 0.16\par
+\noindent married $\to$ family \hfill 0.16\par
+\noindent age $\to$ family \hfill 0.13\par
+\noindent family $\to$ gender \hfill 0.11\par
+\noindent married $\to$ gender \hfill 0.10\par
+\noindent family [education = phd] $\to$ married \hfill 0.97\par
+\noindent family [age = 59] $\to$ married \hfill 0.93\par
+\noindent family [age = 50] $\to$ married \hfill 0.85\par
+\noindent family [age = 54] $\to$ married \hfill 0.84\par
+\noindent family [education = master] $\to$ married \hfill 0.79\par
+\noindent family [selfemp = yes] $\to$ married \hfill 0.73\par
+\noindent family [education = bachelor] $\to$ married \hfill 0.69\par
+\noindent age [family = 4] $\to$ married \hfill 0.69\par
+\noindent family [limit = yes] $\to$ married \hfill 0.64\par
+\noindent age, family $\to$ married \hfill 0.59\par
+\noindent family [gender = male] $\to$ married \hfill 0.55\par
+\noindent family [insurance = yes] $\to$ married \hfill 0.54\par
+\noindent family $\to$ married \hfill 0.45\par
+\noindent age [region = northeast] $\to$ married \hfill 0.44\par
+\noindent age [gender = male] $\to$ married \hfill 0.41\par
+\noindent age [insurance = yes] $\to$ married \hfill 0.37\par
+\noindent age $\to$ married \hfill 0.30\par
+\noindent insurance $\to$ married \hfill 0.20\par
+\noindent ethnicity $\to$ married \hfill 0.14\par
+\noindent education [family = 7] $\to$ region \hfill 0.49\par
+\noindent insurance [family = 7] $\to$ region \hfill 0.47\par
+\noindent ethnicity $\to$ region \hfill 0.06\par
+\end{multicols}
+
+\medskip\noindent\textbf{PoliceShootings} (38 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent city, date $\to$ age \hfill 0.19\par
+\noindent race [state = FL] $\to$ age \hfill 0.09\par
+\noindent flee [race = H] $\to$ age \hfill 0.05\par
+\noindent manner\_of\_death $\to$ armed \hfill 0.14\par
+\noindent city, date $\to$ body\_camera \hfill 0.92\par
+\noindent armed [state = AK] $\to$ city \hfill 0.45\par
+\noindent state [race = B] $\to$ city \hfill 0.30\par
+\noindent threat\_level [state = MO] $\to$ city \hfill 0.30\par
+\noindent state [body\_camera = TRUE] $\to$ city \hfill 0.27\par
+\noindent state [flee = Foot] $\to$ city \hfill 0.23\par
+\noindent state [race = H] $\to$ city \hfill 0.22\par
+\noindent state $\to$ city \hfill 0.15\par
+\noindent date [flee = Car] $\to$ city \hfill 0.07\par
+\noindent age, date $\to$ city \hfill 0.06\par
+\noindent race $\to$ city \hfill 0.02\par
+\noindent date $\to$ city \hfill 0.01\par
+\noindent city [flee = Car] $\to$ date \hfill 0.06\par
+\noindent city $\to$ date \hfill 0.01\par
+\noindent armed $\to$ flee \hfill 0.20\par
+\noindent city [age = 18] $\to$ race \hfill 0.86\par
+\noindent city [state = PA] $\to$ race \hfill 0.81\par
+\noindent city $\to$ race \hfill 0.37\par
+\noindent state $\to$ race \hfill 0.26\par
+\noindent age $\to$ race \hfill 0.15\par
+\noindent flee $\to$ race \hfill 0.12\par
+\noindent city [armed = vehicle] $\to$ state \hfill 1.00\par
+\noindent city [race = A] $\to$ state \hfill 1.00\par
+\noindent city [armed = toy weapon] $\to$ state \hfill 1.00\par
+\noindent city, date $\to$ state \hfill 0.99\par
+\noindent city [race = H] $\to$ state \hfill 0.98\par
+\noindent city [flee = Foot] $\to$ state \hfill 0.96\par
+\noindent city [body\_camera = TRUE] $\to$ state \hfill 0.95\par
+\noindent age, city $\to$ state \hfill 0.94\par
+\noindent city [race = B] $\to$ state \hfill 0.93\par
+\noindent city $\to$ state \hfill 0.86\par
+\noindent city, date $\to$ threat\_level \hfill 0.66\par
+\noindent armed [flee = Car] $\to$ threat\_level \hfill 0.55\par
+\noindent armed $\to$ threat\_level \hfill 0.43\par
+\end{multicols}
+
+\medskip\noindent\textbf{GSSvocab} (103 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent ageGroup [educ = 17] $\to$ age \hfill 0.15\par
+\noindent educ [ageGroup = 18-29] $\to$ age \hfill 0.14\par
+\noindent ageGroup [year = 1989] $\to$ age \hfill 0.14\par
+\noindent educGroup [ageGroup = 18-29] $\to$ age \hfill 0.12\par
+\noindent ageGroup [educ = 14] $\to$ age \hfill 0.12\par
+\noindent ageGroup [year = 1987] $\to$ age \hfill 0.12\par
+\noindent ageGroup [educGroup = 16 yrs] $\to$ age \hfill 0.12\par
+\noindent ageGroup [educ = 16] $\to$ age \hfill 0.12\par
+\noindent ageGroup [vocab = 8] $\to$ age \hfill 0.11\par
+\noindent ageGroup, educ $\to$ age \hfill 0.09\par
+\noindent ageGroup $\to$ age \hfill 0.08\par
+\noindent educ [year = 1988] $\to$ age \hfill 0.05\par
+\noindent educGroup [year = 1988] $\to$ age \hfill 0.04\par
+\noindent educGroup [nativeBorn = no] $\to$ age \hfill 0.03\par
+\noindent educ [educGroup = 13-15 yrs] $\to$ age \hfill 0.03\par
+\noindent educ $\to$ age \hfill 0.02\par
+\noindent educGroup $\to$ age \hfill 0.01\par
+\noindent year $\to$ age \hfill 0.01\par
+\noindent age $\to$ ageGroup \hfill 1.00\par
+\noindent educ [educGroup = <12 yrs] $\to$ ageGroup \hfill 0.28\par
+\noindent educ [vocab = 2] $\to$ ageGroup \hfill 0.27\par
+\noindent educ [year = 1982] $\to$ ageGroup \hfill 0.25\par
+\noindent educGroup [vocab = 2] $\to$ ageGroup \hfill 0.24\par
+\noindent educ [year = 1988] $\to$ ageGroup \hfill 0.24\par
+\noindent educGroup [year = 1982] $\to$ ageGroup \hfill 0.24\par
+\noindent educ [year = 1984] $\to$ ageGroup \hfill 0.24\par
+\noindent educ [vocab = 3] $\to$ ageGroup \hfill 0.24\par
+\noindent educGroup [year = 1988] $\to$ ageGroup \hfill 0.23\par
+\noindent educGroup [year = 1984] $\to$ ageGroup \hfill 0.22\par
+\noindent educGroup [year = 1978] $\to$ ageGroup \hfill 0.22\par
+\noindent educGroup [year = 1987] $\to$ ageGroup \hfill 0.21\par
+\noindent educ [year = 1987] $\to$ ageGroup \hfill 0.21\par
+\noindent educ [year = 1978] $\to$ ageGroup \hfill 0.20\par
+\noindent educGroup [vocab = 3] $\to$ ageGroup \hfill 0.19\par
+\noindent vocab [year = 1982] $\to$ ageGroup \hfill 0.18\par
+\noindent educGroup [gender = female] $\to$ ageGroup \hfill 0.11\par
+\noindent educGroup, year $\to$ ageGroup \hfill 0.11\par
+\noindent educ $\to$ ageGroup \hfill 0.10\par
+\noindent educGroup $\to$ ageGroup \hfill 0.08\par
+\noindent vocab $\to$ ageGroup \hfill 0.05\par
+\noindent year $\to$ ageGroup \hfill 0.04\par
+\noindent educGroup [age = 18] $\to$ educ \hfill 0.90\par
+\noindent educGroup [age = 19] $\to$ educ \hfill 0.87\par
+\noindent educGroup [age = 20] $\to$ educ \hfill 0.80\par
+\noindent educGroup [age = 24] $\to$ educ \hfill 0.75\par
+\noindent educGroup [age = 27] $\to$ educ \hfill 0.73\par
+\noindent educGroup [age = 55] $\to$ educ \hfill 0.72\par
+\noindent educGroup [age = 36] $\to$ educ \hfill 0.71\par
+\noindent educGroup [age = 25] $\to$ educ \hfill 0.70\par
+\noindent educGroup [age = 39] $\to$ educ \hfill 0.70\par
+\noindent educGroup [age = 26] $\to$ educ \hfill 0.70\par
+\noindent educGroup [age = 30] $\to$ educ \hfill 0.70\par
+\noindent educGroup [age = 41] $\to$ educ \hfill 0.69\par
+\noindent educGroup [year = 2008] $\to$ educ \hfill 0.68\par
+\noindent educGroup [year = 2014] $\to$ educ \hfill 0.67\par
+\noindent educGroup [vocab = 7] $\to$ educ \hfill 0.66\par
+\noindent educGroup [vocab = 8] $\to$ educ \hfill 0.66\par
+\noindent educGroup [vocab = 6] $\to$ educ \hfill 0.65\par
+\noindent educGroup [year = 1998] $\to$ educ \hfill 0.65\par
+\noindent educGroup [year = 2016] $\to$ educ \hfill 0.65\par
+\noindent educGroup [ageGroup = 18-29] $\to$ educ \hfill 0.65\par
+\noindent educGroup [ageGroup = 30-39] $\to$ educ \hfill 0.64\par
+\noindent ageGroup, educGroup $\to$ educ \hfill 0.61\par
+\noindent educGroup $\to$ educ \hfill 0.59\par
+\noindent vocab $\to$ educ \hfill 0.07\par
+\noindent educ $\to$ educGroup \hfill 1.00\par
+\noindent year [age = 66] $\to$ educGroup \hfill 0.38\par
+\noindent vocab [age = 62] $\to$ educGroup \hfill 0.37\par
+\noindent vocab [year = 1978] $\to$ educGroup \hfill 0.31\par
+\noindent age [year = 1978] $\to$ educGroup \hfill 0.30\par
+\noindent ageGroup [year = 1982] $\to$ educGroup \hfill 0.29\par
+\noindent vocab [year = 1982] $\to$ educGroup \hfill 0.28\par
+\noindent age [year = 1982] $\to$ educGroup \hfill 0.28\par
+\noindent vocab [year = 1987] $\to$ educGroup \hfill 0.27\par
+\noindent vocab [ageGroup = 60+] $\to$ educGroup \hfill 0.27\par
+\noindent ageGroup [vocab = 4] $\to$ educGroup \hfill 0.25\par
+\noindent ageGroup [year = 1978] $\to$ educGroup \hfill 0.25\par
+\noindent vocab [year = 1984] $\to$ educGroup \hfill 0.24\par
+\noindent age [vocab = 4] $\to$ educGroup \hfill 0.24\par
+\noindent age [year = 1984] $\to$ educGroup \hfill 0.23\par
+\noindent ageGroup [year = 1988] $\to$ educGroup \hfill 0.23\par
+\noindent ageGroup [year = 1987] $\to$ educGroup \hfill 0.23\par
+\noindent ageGroup [year = 1984] $\to$ educGroup \hfill 0.22\par
+\noindent year [ageGroup = 60+] $\to$ educGroup \hfill 0.20\par
+\noindent ageGroup, vocab $\to$ educGroup \hfill 0.19\par
+\noindent vocab $\to$ educGroup \hfill 0.16\par
+\noindent year [ageGroup = 18-29] $\to$ educGroup \hfill 0.14\par
+\noindent ageGroup, year $\to$ educGroup \hfill 0.10\par
+\noindent age $\to$ educGroup \hfill 0.07\par
+\noindent ageGroup $\to$ educGroup \hfill 0.06\par
+\noindent year $\to$ educGroup \hfill 0.04\par
+\noindent nativeBorn $\to$ educGroup \hfill 0.03\par
+\noindent educGroup $\to$ gender \hfill 0.06\par
+\noindent educ $\to$ gender \hfill 0.05\par
+\noindent ageGroup [educ = 4] $\to$ vocab \hfill 0.44\par
+\noindent educ $\to$ vocab \hfill 0.07\par
+\noindent educGroup $\to$ vocab \hfill 0.06\par
+\noindent educGroup [ageGroup = 60+] $\to$ year \hfill 0.06\par
+\noindent educ [ageGroup = 60+] $\to$ year \hfill 0.05\par
+\noindent educ $\to$ year \hfill 0.02\par
+\noindent educGroup $\to$ year \hfill 0.02\par
+\noindent ageGroup $\to$ year \hfill 0.02\par
+\noindent age $\to$ year \hfill 0.02\par
+\end{multicols}
+
+\medskip\noindent\textbf{Comics} (59 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent first\_appear [appearances = 16] $\to$ align \hfill 0.82\par
+\noindent first\_appear [appearances = 1] $\to$ align \hfill 0.38\par
+\noindent appearances, first\_appear $\to$ align \hfill 0.32\par
+\noindent appearances [id = Secret] $\to$ align \hfill 0.28\par
+\noindent id [publisher = dc] $\to$ align \hfill 0.28\par
+\noindent appearances [gender = Male] $\to$ align \hfill 0.20\par
+\noindent first\_appear $\to$ align \hfill 0.20\par
+\noindent alive, id $\to$ align \hfill 0.19\par
+\noindent id $\to$ align \hfill 0.18\par
+\noindent appearances $\to$ align \hfill 0.16\par
+\noindent gender $\to$ align \hfill 0.15\par
+\noindent hair $\to$ align \hfill 0.11\par
+\noindent first\_appear $\to$ alive \hfill 0.10\par
+\noindent alive [first\_appear = Aug-88] $\to$ appearances \hfill 0.68\par
+\noindent first\_appear $\to$ appearances \hfill 0.10\par
+\noindent id [appearances = 1] $\to$ first\_appear \hfill 0.02\par
+\noindent id [publisher = dc] $\to$ first\_appear \hfill 0.02\par
+\noindent appearances [align = Neutral] $\to$ first\_appear \hfill 0.02\par
+\noindent publisher [appearances = 1] $\to$ first\_appear \hfill 0.02\par
+\noindent appearances [alive = Deceased Characters] $\to$ first\_appear \hfill 0.01\par
+\noindent appearances, id $\to$ first\_appear \hfill 0.01\par
+\noindent appearances, publisher $\to$ first\_appear \hfill 0.01\par
+\noindent id, publisher $\to$ first\_appear \hfill 0.01\par
+\noindent align, appearances $\to$ first\_appear \hfill 0.01\par
+\noindent appearances, hair $\to$ first\_appear \hfill 0.01\par
+\noindent align, publisher $\to$ first\_appear \hfill 0.01\par
+\noindent alive, publisher $\to$ first\_appear \hfill 0.01\par
+\noindent appearances, gender $\to$ first\_appear \hfill 0.01\par
+\noindent id $\to$ first\_appear \hfill 0.01\par
+\noindent publisher $\to$ first\_appear \hfill 0.00\par
+\noindent hair $\to$ gender \hfill 0.10\par
+\noindent first\_appear $\to$ hair \hfill 0.05\par
+\noindent appearances [hair = Orange Hair] $\to$ id \hfill 0.85\par
+\noindent publisher [hair = Orange Hair] $\to$ id \hfill 0.78\par
+\noindent first\_appear [appearances = 11] $\to$ id \hfill 0.77\par
+\noindent first\_appear [appearances = 5] $\to$ id \hfill 0.48\par
+\noindent align [appearances = 10] $\to$ id \hfill 0.48\par
+\noindent align [appearances = 8] $\to$ id \hfill 0.42\par
+\noindent publisher [appearances = 10] $\to$ id \hfill 0.42\par
+\noindent align [appearances = 7] $\to$ id \hfill 0.40\par
+\noindent align [publisher = dc] $\to$ id \hfill 0.36\par
+\noindent first\_appear [publisher = dc] $\to$ id \hfill 0.33\par
+\noindent align [appearances = 3] $\to$ id \hfill 0.33\par
+\noindent appearances, first\_appear $\to$ id \hfill 0.28\par
+\noindent align, first\_appear $\to$ id \hfill 0.27\par
+\noindent first\_appear $\to$ id \hfill 0.21\par
+\noindent align $\to$ id \hfill 0.19\par
+\noindent publisher $\to$ id \hfill 0.09\par
+\noindent hair $\to$ id \hfill 0.07\par
+\noindent first\_appear $\to$ publisher \hfill 1.00\par
+\noindent hair [gender = Other] $\to$ publisher \hfill 0.97\par
+\noindent id [appearances = 1] $\to$ publisher \hfill 0.59\par
+\noindent hair [appearances = 1] $\to$ publisher \hfill 0.58\par
+\noindent id [align = Neutral] $\to$ publisher \hfill 0.50\par
+\noindent hair [align = Bad] $\to$ publisher \hfill 0.22\par
+\noindent hair, id $\to$ publisher \hfill 0.19\par
+\noindent hair [gender = Male] $\to$ publisher \hfill 0.19\par
+\noindent hair $\to$ publisher \hfill 0.12\par
+\noindent id $\to$ publisher \hfill 0.11\par
+\end{multicols}
+
+\medskip\noindent\textbf{GSS7402} (21 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent education [kids = 0] $\to$ age \hfill 0.11\par
+\noindent education [year = 1978] $\to$ age \hfill 0.06\par
+\noindent education [siblings = 1] $\to$ age \hfill 0.06\par
+\noindent education, kids $\to$ age \hfill 0.03\par
+\noindent education $\to$ age \hfill 0.02\par
+\noindent kids $\to$ age \hfill 0.02\par
+\noindent education $\to$ city16 \hfill 0.18\par
+\noindent siblings $\to$ city16 \hfill 0.13\par
+\noindent immigrant $\to$ city16 \hfill 0.12\par
+\noindent ethnicity $\to$ city16 \hfill 0.12\par
+\noindent age $\to$ city16 \hfill 0.10\par
+\noindent age [siblings = 1] $\to$ kids \hfill 0.23\par
+\noindent age $\to$ kids \hfill 0.13\par
+\noindent education $\to$ kids \hfill 0.08\par
+\noindent city16 $\to$ kids \hfill 0.05\par
+\noindent education $\to$ siblings \hfill 0.04\par
+\noindent city16 [siblings = 11] $\to$ year \hfill 0.35\par
+\noindent education [age = 41] $\to$ year \hfill 0.29\par
+\noindent lowincome16 [ethnicity = other] $\to$ year \hfill 0.20\par
+\noindent lowincome16 $\to$ year \hfill 0.08\par
+\noindent education $\to$ year \hfill 0.05\par
+\end{multicols}
+
+\medskip\noindent\textbf{VietNamH} (46 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent hhsize $\to$ age \hfill 0.02\par
+\noindent hhsize [educyr = 12] $\to$ commune \hfill 0.06\par
+\noindent urban [hhsize = 2] $\to$ commune \hfill 0.06\par
+\noindent hhsize [urban = yes] $\to$ commune \hfill 0.03\par
+\noindent age [urban = yes] $\to$ commune \hfill 0.03\par
+\noindent sex [hhsize = 4] $\to$ commune \hfill 0.03\par
+\noindent lnmed, urban $\to$ commune \hfill 0.03\par
+\noindent lnexp12m, urban $\to$ commune \hfill 0.03\par
+\noindent lnmed $\to$ commune \hfill 0.02\par
+\noindent educyr $\to$ commune \hfill 0.01\par
+\noindent age, farm $\to$ commune \hfill 0.01\par
+\noindent lnexp12m $\to$ commune \hfill 0.01\par
+\noindent hhsize, urban $\to$ commune \hfill 0.01\par
+\noindent farm, hhsize $\to$ commune \hfill 0.01\par
+\noindent hhsize [age = 74] $\to$ educyr \hfill 0.56\par
+\noindent age [sex = female] $\to$ educyr \hfill 0.18\par
+\noindent commune [urban = no] $\to$ educyr \hfill 0.14\par
+\noindent commune $\to$ educyr \hfill 0.11\par
+\noindent age $\to$ educyr \hfill 0.10\par
+\noindent sex $\to$ educyr \hfill 0.06\par
+\noindent hhsize $\to$ educyr \hfill 0.06\par
+\noindent urban [lnmed = 6.120297] $\to$ farm \hfill 0.96\par
+\noindent urban [lnexp12m = 6.120297] $\to$ farm \hfill 0.96\par
+\noindent commune $\to$ farm \hfill 0.68\par
+\noindent hhsize [age = 42] $\to$ farm \hfill 0.62\par
+\noindent urban $\to$ farm \hfill 0.60\par
+\noindent educyr $\to$ farm \hfill 0.22\par
+\noindent sex $\to$ farm \hfill 0.19\par
+\noindent lnexp12m $\to$ farm \hfill 0.15\par
+\noindent lnmed $\to$ farm \hfill 0.14\par
+\noindent age $\to$ hhsize \hfill 0.10\par
+\noindent commune $\to$ hhsize \hfill 0.06\par
+\noindent urban $\to$ hhsize \hfill 0.05\par
+\noindent lnmed $\to$ lnexp12m \hfill 1.00\par
+\noindent commune $\to$ lnexp12m \hfill 0.02\par
+\noindent lnexp12m $\to$ lnmed \hfill 1.00\par
+\noindent educyr $\to$ sex \hfill 0.24\par
+\noindent hhsize $\to$ sex \hfill 0.20\par
+\noindent commune $\to$ sex \hfill 0.18\par
+\noindent commune $\to$ urban \hfill 1.00\par
+\noindent farm [lnmed = 6.120297] $\to$ urban \hfill 0.96\par
+\noindent farm [lnexp12m = 6.120297] $\to$ urban \hfill 0.96\par
+\noindent farm $\to$ urban \hfill 0.60\par
+\noindent educyr $\to$ urban \hfill 0.24\par
+\noindent lnexp12m $\to$ urban \hfill 0.17\par
+\noindent lnmed $\to$ urban \hfill 0.16\par
+\end{multicols}
+
+\medskip\noindent\textbf{Ohlsson} (47 RDRs)\nopagebreak\vspace{-4pt}
+\begin{multicols}{3}\scriptsize\raggedright
+\noindent mcklass [duration = 0.484932] $\to$ agarald \hfill 0.15\par
+\noindent bonuskl [antskad = 1] $\to$ agarald \hfill 0.07\par
+\noindent fordald [duration = 0.50137] $\to$ agarald \hfill 0.05\par
+\noindent mcklass [fordald = 6] $\to$ agarald \hfill 0.04\par
+\noindent kon [fordald = 6] $\to$ agarald \hfill 0.03\par
+\noindent fordald [zon = 6] $\to$ agarald \hfill 0.03\par
+\noindent kon [zon = 6] $\to$ agarald \hfill 0.03\par
+\noindent kon [mcklass = 6] $\to$ agarald \hfill 0.02\par
+\noindent antskad [mcklass = 6] $\to$ agarald \hfill 0.02\par
+\noindent skadkost [mcklass = 6] $\to$ agarald \hfill 0.02\par
+\noindent duration $\to$ agarald \hfill 0.01\par
+\noindent bonuskl $\to$ agarald \hfill 0.01\par
+\noindent skadkost $\to$ antskad \hfill 1.00\par
+\noindent mcklass [duration = 0.934247] $\to$ bonuskl \hfill 0.28\par
+\noindent agarald [fordald = 9] $\to$ bonuskl \hfill 0.18\par
+\noindent agarald [fordald = 10] $\to$ bonuskl \hfill 0.17\par
+\noindent agarald [kon = K] $\to$ bonuskl \hfill 0.17\par
+\noindent agarald [fordald = 8] $\to$ bonuskl \hfill 0.17\par
+\noindent agarald [zon = 5] $\to$ bonuskl \hfill 0.16\par
+\noindent mcklass [zon = 6] $\to$ bonuskl \hfill 0.16\par
+\noindent agarald [zon = 6] $\to$ bonuskl \hfill 0.15\par
+\noindent mcklass [fordald = 11] $\to$ bonuskl \hfill 0.12\par
+\noindent agarald [mcklass = 5] $\to$ bonuskl \hfill 0.11\par
+\noindent duration $\to$ bonuskl \hfill 0.07\par
+\noindent agarald $\to$ bonuskl \hfill 0.07\par
+\noindent mcklass $\to$ bonuskl \hfill 0.06\par
+\noindent fordald $\to$ bonuskl \hfill 0.04\par
+\noindent fordald $\to$ duration \hfill 0.02\par
+\noindent mcklass [duration = 0.958904] $\to$ fordald \hfill 0.17\par
+\noindent mcklass [duration = 0.99726] $\to$ fordald \hfill 0.13\par
+\noindent bonuskl [duration = 0] $\to$ fordald \hfill 0.09\par
+\noindent mcklass [zon = 5] $\to$ fordald \hfill 0.07\par
+\noindent mcklass [kon = K] $\to$ fordald \hfill 0.05\par
+\noindent mcklass [bonuskl = 4] $\to$ fordald \hfill 0.04\par
+\noindent duration $\to$ fordald \hfill 0.02\par
+\noindent mcklass $\to$ fordald \hfill 0.02\par
+\noindent bonuskl [antskad = 1] $\to$ mcklass \hfill 0.24\par
+\noindent fordald [zon = 5] $\to$ mcklass \hfill 0.23\par
+\noindent fordald [kon = K] $\to$ mcklass \hfill 0.19\par
+\noindent fordald [bonuskl = 3] $\to$ mcklass \hfill 0.16\par
+\noindent fordald [bonuskl = 2] $\to$ mcklass \hfill 0.15\par
+\noindent fordald [duration = 1] $\to$ mcklass \hfill 0.14\par
+\noindent fordald [bonuskl = 1] $\to$ mcklass \hfill 0.13\par
+\noindent fordald $\to$ mcklass \hfill 0.11\par
+\noindent bonuskl [duration = 1] $\to$ mcklass \hfill 0.08\par
+\noindent antskad, duration $\to$ skadkost \hfill 0.71\par
+\noindent antskad $\to$ skadkost \hfill 0.57\par
+\end{multicols}

@@ -1,0 +1,19 @@
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrr@{\hspace{6pt}}rrr@{\hspace{6pt}}rr@{\hspace{6pt}}r@{\hspace{6pt}}rrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Hypergr.} & \multicolumn{5}{c}{Time per request (ms)} & Offline & \multicolumn{3}{c}{Memory (KB)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-8}\cmidrule(lr){9-9}\cmidrule(l){10-12}
+ & & & \multicolumn{3}{c}{$\delta = 0$} & \multicolumn{2}{c}{$\delta = 5\%$} & (s) & & & \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-8}
+ & $|V|$ & $|E|$ & Min & E & G & E & G & E & Min & E & G \\
+\midrule
+HealthIns & 10 & 32 & 26.7 & 19.7 & 18.2 & 176 & 29.0 & 0.9 & 426 & 69.6 & 448 \\
+PoliceSh. & 10 & 34 & 20.0 & 16.1 & 18.2 & 222 & 26.3 & 1.0 & 422 & 67.1 & 496 \\
+GSSvocab & 8 & 52 & 53.0 & 32.0 & 53.9 & 214 & 82.4 & 10.6 & 516 & 151 & 788 \\
+Comics & 8 & 47 & 35.0 & 22.5 & 25.9 & 140 & 42.9 & 1.6 & 450 & 85.8 & 527 \\
+GSS7402 & 7 & 15 & 12.2 & 9.7 & 10.1 & 59.6 & 13.4 & 0.1 & 394 & 28.8 & 409 \\
+VietNamH & 9 & 44 & 24.5 & 18.6 & 31.5 & 399 & 48.8 & 2.2 & 432 & 64.8 & 647 \\
+Ohlsson & 9 & 41 & 38.1 & 23.7 & 23.4 & 83.7 & 30.6 & 1.2 & 439 & 75.7 & 457 \\
+\bottomrule
+\end{tabular}
