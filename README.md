@@ -1,8 +1,4 @@
-# DiffDel / DSeal: evaluation artifact
-
-This repository produces every number, table and figure of the evaluation (Sec. 6 and App. E) for seven Rdatasets
-tables. The stored results are those of the Dec 10 run (K = 8 sampled databases), so everything in `paper/sub/` can be
-rebuilt in a few minutes without rerunning any experiment.
+# DiffSeal Evaluation
 
 ## Layout
 
@@ -28,8 +24,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-`gurobipy` needs a Gurobi licence; the size-limited licence that ships with the pip package is enough (masks have at
-most 9 cells). Keep the venv active when running the scripts below.
+`gurobipy` needs a Gurobi licence; the size-limited licence that ships with the pip package is enough for our datasets. Keep the venv active when running the scripts below.
 
 ## A. Rebuild the paper outputs from the stored results (a few minutes)
 
@@ -38,16 +33,9 @@ tools/reproduce_from_results.sh
 ```
 
 Reads `results/` and rewrites `paper/sub/{numbers.tex, numbers_rev.tex, tables/, figures/, data/}`. No database is
-needed. `p2_tables.py` asserts the claims the text makes, so a failing assertion means a number in the paper would be
-wrong.
+needed.
 
-To copy the outputs into the LaTeX sources of the paper (the text is not touched):
-
-```bash
-tools/export_to_paper.sh <paper directory> --figures
-```
-
-## B. Rerun the experiments (about 2 hours)
+## B. Rerun the experiments
 
 Needs, in addition, macOS with Homebrew MySQL 9.7 (`brew install mysql@9.7`). `tools/db.sh start` runs a private server
 on 127.0.0.1:3308 with its data in `.mysql/` (`tools/db.sh stop`, `tools/db.sh reset`).
@@ -61,8 +49,7 @@ The timing step (`e6_online.py`) should run with nothing else using the machine.
 `tools/run_logged.sh`, which writes `results/logs/<step>_<table>.log` and one line per step to
 `results/logs/runlog.csv`; a non-zero `exit` there marks a failed step (124 = time limit).
 
-`./run_from_worlds.sh` is the script of the stored Dec 10 run: like `./reproduce.sh`, but it keeps the stored catalogs
-and requests and starts from the sampled databases. It also reruns HoloClean, so it needs the setup of C.
+`./run_from_worlds.sh` is the script of the stored results.
 
 ## C. Full rerun, including HoloClean and the rediscovery of Σ (several hours)
 
