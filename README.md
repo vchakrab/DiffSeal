@@ -259,7 +259,6 @@ DiffSeal/
 ```
 
 ## Acknowledgements
-
-*Built with ❤️ for privacy protection research*
-
 Experiment scripts were generated with the help of Claude.
+Built with ❤️ for privacy protection research by the ISG Group @ UCI.
+
