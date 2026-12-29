@@ -1,6 +1,6 @@
 # DiffSeal Evaluation
 
-**The evaluation artifact of DiffSeal: every number, table and figure of the evaluation and its appendix, from seven public tables**
+**The evaluation artifact of DiffSeal.
 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/)
 [![MySQL 9.7](https://img.shields.io/badge/MySQL-9.7-orange.svg)](https://formulae.brew.sh/formula/mysql@9.7)
