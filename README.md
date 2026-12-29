@@ -9,7 +9,7 @@
 
 **The main paper (12 pages + references) is available at:** *link to be added*
 
-**The appendix is available at:** *link to be added*
+**The full paper with the appendix is available at:** *link to be added*
 
 The baseline Min used in this project is described in [this paper](https://www.vldb.org/pvldb/vol18/p3435-chakraborty.pdf).
 The codebase of that project is available [here](https://github.com/HPI-Information-Systems/P2E2-Erasure).
