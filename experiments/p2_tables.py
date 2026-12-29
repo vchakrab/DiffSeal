@@ -126,8 +126,11 @@ put('OrdWorseMax', (ob[['schema', 'random']].max(axis=1) - ob['one-pass'])[worse
 
 # ---------------------------------------------------------------- Exp versus Gum: overheads, fallback
 R = pd.concat([pd.read_csv(f'{F}/online/{d}_req.csv').assign(name=n) for d, n in zip(SIX, NAMES)], ignore_index=True)
+# reported time: without the instantiation of the request (t_inst: the same MySQL query for every mechanism, whose time
+# depends on how long MySQL sat idle before it), and for ExpD also without the work on the K sampled databases (t_sampled)
+R['t_rep'] = R.t_total - R.t_inst - np.where(R.mech == 'ExpD', R.t_sampled, 0.0)
 g = R.groupby(['name', 'mech'], sort=False)
-OV = pd.DataFrame(dict(requests=g.size(), z=g.z.mean(), time_ms=1000 * g.t_total.mean(), time_p95_ms=1000 * g.t_total.quantile(0.95), instantiate_ms=1000 * g.t_inst.mean(),
+OV = pd.DataFrame(dict(requests=g.size(), z=g.z.mean(), time_ms=1000 * g.t_rep.mean(), time_p95_ms=1000 * g.t_rep.quantile(0.95), time_full_ms=1000 * g.t_total.mean(), instantiate_ms=1000 * g.t_inst.mean(),
                        candidates_ms=1000 * g.t_cand.mean(), sampled_ms=1000 * g.t_sampled.mean(), release_ms=1000 * g.t_release.mean(), update_ms=1000 * g.t_update.mean(),
                        offline_s_per_attribute=g.offline_s.mean(), evals_hmax=g.n_hmax.mean(), evals_sampled=g.n_sampled.mean(), evals_D=g.n_D.mean())).reset_index()
 # memory per request (x_space.py): peak of the memory allocated while a request is answered; Exp also stores its offline table
@@ -159,16 +162,16 @@ for m in ('Min', 'Exp', 'Gum', 'ExpD', 'GumD'):
     v = [ov(n, m) for n in NAMES]; put(f'{m}TimeSixMin', ft(min(v))); put(f'{m}TimeSixMax', ft(max(v)))
     v = [ov(n, m) for n in THREE]; put(f'{m}TimeMin', ft(min(v))); put(f'{m}TimeMax', ft(max(v)))
 for n in NAMES:                                              # statements of the text
-    assert max(ov(n, 'Exp'), ov(n, 'Gum')) < ov(n, 'GumD') < ov(n, 'ExpD')    # Exp vs Min and Exp vs Gum (delta = 0) not asserted: within ~1-2 ms, dominated by MySQL instantiation (2026-11-27)
+    assert max(ov(n, 'Exp'), ov(n, 'Gum')) < ov(n, 'GumD') and ov(n, 'Exp') < ov(n, 'ExpD')    # ExpD vs GumD not compared: ExpD's reported time excludes the sampled databases. Exp vs Min and Exp vs Gum (delta = 0) not asserted
 put('OffSixMin', min(ov(n, 'Exp', 'offline_s_per_attribute') for n in NAMES)); put('OffSixMax', max(ov(n, 'Exp', 'offline_s_per_attribute') for n in NAMES))
 sp = {n: ov(n, 'ExpD') / ov(n, 'GumD') for n in NAMES}       # delta > 0: Gum against Exp
-put('SpeedMin', min(sp[n] for n in THREE), '{:.0f}'); put('SpeedMax', max(sp[n] for n in THREE), '{:.0f}'); put('SpeedSixMin', min(sp.values()), '{:.0f}'); put('SpeedSixMax', max(sp.values()), '{:.0f}')
+put('SpeedMin', min(sp[n] for n in THREE), '{:.1f}'); put('SpeedMax', max(sp[n] for n in THREE), '{:.1f}'); put('SpeedSixMin', min(sp.values()), '{:.1f}'); put('SpeedSixMax', max(sp.values()), '{:.1f}')
 put('GumOverMinMin', min(ov(n, 'Gum') / ov(n, 'Min') for n in NAMES), '{:.0f}'); put('GumOverMinMax', max(ov(n, 'Gum') / ov(n, 'Min') for n in NAMES), '{:.0f}')
 put('OffAttrMax', R[R.mech == 'Exp'].offline_s.max()); put('OffAttrMin', R[R.mech == 'Exp'].offline_s.min())
 put('GumEvalsMin', min(ov(n, 'Gum', 'evals_hmax') for n in NAMES), '{:.0f}'); put('GumEvalsMax', max(ov(n, 'Gum', 'evals_hmax') for n in NAMES), '{:.0f}')
 put('GumSampledMin', min(ov(n, 'GumD', 'evals_sampled') for n in NAMES), '{:.0f}'); put('GumSampledMax', max(ov(n, 'GumD', 'evals_sampled') for n in NAMES), '{:.0f}')
 put('ExpSampledMin', min(ov(n, 'ExpD', 'evals_sampled') for n in NAMES), '{:,.0f}'); put('ExpSampledMax', max(ov(n, 'ExpD', 'evals_sampled') for n in NAMES), '{:,.0f}')
-put('ExpSampledShare', 100 * min(ov(n, 'ExpD', 'sampled_ms') / ov(n, 'ExpD') for n in NAMES), '{:.0f}')
+put('ExpSampledShare', 100 * min(ov(n, 'ExpD', 'sampled_ms') / ov(n, 'ExpD', 'time_full_ms') for n in NAMES), '{:.0f}')   # share of ExpD's full time
 for n in THREE:
     for m in ('Exp', 'Gum'):
         for a, k in ((1.1, 'A'), (1.25, 'B'), (1.6, 'C')):
