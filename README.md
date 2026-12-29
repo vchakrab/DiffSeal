@@ -1,5 +1,5 @@
 # DiffSeal Evaluation
-
+**[Star this repository]([https://](https://github.com/vchakrab/DiffSeal))** if you find this research useful!
 **The evaluation artifact of DiffSeal.**
 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/)
@@ -260,5 +260,7 @@ DiffSeal/
 ```
 
 ## Acknowledgements
+
+*Built with ❤️ for privacy protection research*
 
 Experiment scripts were generated with the help of Claude.
