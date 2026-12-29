@@ -1,0 +1,26 @@
+{
+ "name": "rd_openintrocomics",
+ "source": "comics (R package openintro, data set comics; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/comics.html)",
+ "cite": "rdatasets",
+ "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/comics.csv",
+ "sha256": "e3e2403392a17b1d363a315f3ea8788201c16f5fb7c91e21ba50f050ecdf9636",
+ "rows": 21821,
+ "attributes": 8,
+ "cells": 174568,
+ "rdrs": 31,
+ "conditional": 0,
+ "rdr_source": "discovered (exhaustive, |LHS|<=2)",
+ "gold": 0,
+ "gold_retained": 0,
+ "gamma_frac": 0.0,
+ "columns": [
+  "id",
+  "align",
+  "hair",
+  "gender",
+  "alive",
+  "appearances",
+  "first_appear",
+  "publisher"
+ ]
+}

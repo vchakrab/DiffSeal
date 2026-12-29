@@ -60,3 +60,9 @@ coverage.xml
 
 # Jupyter
 .ipynb_checkpoints
+
+# Local state of the evaluation (rebuilt by the scripts; see README.md)
+.mysql/
+hc_work/
+variants/
+legacy/

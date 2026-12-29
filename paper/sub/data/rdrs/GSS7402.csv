@@ -1,0 +1,22 @@
+premise,head,condition,weight,support,accuracy,base_rate
+education,age,kids = 0,0.1052,2127,0.1017,0.0157
+education,age,year = 1978,0.0597,877,0.0532,0.018
+education,age,siblings = 1,0.056,1445,0.0559,0.0197
+"education, kids",age,,0.0347,9103,0.0455,0.0184
+education,age,,0.0217,9120,0.0341,0.0193
+kids,age,,0.0183,9120,0.0319,0.0204
+education,city16,,0.1843,9120,0.5936,0.5244
+siblings,city16,,0.1293,9118,0.5838,0.5439
+immigrant,city16,,0.1202,9120,0.5928,0.5588
+ethnicity,city16,,0.1187,9120,0.5806,0.5458
+age,city16,,0.1045,9120,0.5727,0.5444
+age,kids,siblings = 1,0.2336,1445,0.3664,0.2269
+age,kids,,0.1288,9120,0.3224,0.242
+education,kids,,0.0759,9120,0.2889,0.2494
+city16,kids,,0.0479,9120,0.2651,0.2465
+education,siblings,,0.0434,9120,0.183,0.1618
+city16,year,siblings = 11,0.3548,140,0.3286,0.132
+education,year,age = 41,0.2901,166,0.3042,0.1738
+lowincome16,year,ethnicity = other,0.1961,1785,0.2868,0.1556
+lowincome16,year,,0.0788,9120,0.212,0.1612
+education,year,,0.0491,9120,0.1986,0.1736

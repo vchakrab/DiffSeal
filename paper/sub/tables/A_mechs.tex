@@ -1,0 +1,19 @@
+\footnotesize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lrrrrrrrrrrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Hypergraph} & \multicolumn{8}{c}{Mask reduction MR (\%)} & \multicolumn{5}{c}{Time per request (ms)} & Offline & \multicolumn{3}{c}{Memory (KB)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-11}\cmidrule(lr){12-16}\cmidrule(lr){17-17}\cmidrule(l){18-20}
+ & & & \multicolumn{2}{c}{$\alpha = 1.1$} & \multicolumn{4}{c}{$\alpha = 1.25$} & \multicolumn{2}{c}{$\alpha = 1.6$} & \multicolumn{3}{c}{$\delta = 0$} & \multicolumn{2}{c}{$\delta = 5\%$} & (s) & & & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(lr){10-11}\cmidrule(lr){12-14}\cmidrule(lr){15-16}
+Dataset & $|V|$ & $|E|$ & E & G & E & G & LB & VA & E & G & Min & E & G & E & G & E & Min & E & G \\
+\midrule
+HealthIns & 10 & 32 & 18.6 & 0.0 & 45.6 & 45.6 & 69.2 & 81.6 & 53.1 & 45.6 & 26.7 & 19.7 & 18.2 & 176 & 29.0 & 0.9 & 426 & 69.6 & 448 \\
+PoliceShootings & 10 & 34 & 35.6 & 35.6 & 57.1 & 49.9 & 59.7 & 80.3 & 64.1 & 57.1 & 20.0 & 16.1 & 18.2 & 222 & 26.3 & 1.0 & 422 & 67.1 & 496 \\
+GSSvocab & 8 & 52 & 27.2 & 21.4 & 32.9 & 27.2 & 36.8 & 46.0 & 44.2 & 38.5 & 53.0 & 32.0 & 53.9 & 214 & 82.4 & 10.6 & 516 & 151 & 788 \\
+Comics & 8 & 47 & 54.7 & 54.7 & 65.5 & 65.5 & 66.8 & 73.2 & 72.7 & 65.5 & 35.0 & 22.5 & 25.9 & 140 & 42.9 & 1.6 & 450 & 85.8 & 527 \\
+GSS7402 & 7 & 15 & 29.7 & 24.6 & 56.2 & 51.0 & 66.9 & 68.5 & 75.6 & 75.6 & 12.2 & 9.7 & 10.1 & 59.6 & 13.4 & 0.1 & 394 & 28.8 & 409 \\
+VietNamH & 9 & 44 & 39.4 & 32.6 & 61.0 & 57.9 & 63.4 & 66.4 & 73.1 & 73.1 & 24.5 & 18.6 & 31.5 & 399 & 48.8 & 2.2 & 432 & 64.8 & 647 \\
+Ohlsson & 9 & 41 & 30.7 & 26.0 & 49.4 & 32.6 & 64.4 & 67.7 & 60.0 & 53.6 & 38.1 & 23.7 & 23.4 & 83.7 & 30.6 & 1.2 & 439 & 75.7 & 457 \\
+\bottomrule
+\end{tabular}

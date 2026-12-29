@@ -1,7 +1,9 @@
-# Python package dependencies
-mysql-connector-python
-numpy
-pandas
-matplotlib
-scipy
-gurobipy
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+matplotlib==3.11.2
+PyYAML==6.0.3
+scikit-learn==1.9.1
+gurobipy==13.0.3  # Min ILP solver; needs a Gurobi licence (the size-limited pip licence suffices: z <= 9)
+mysql-connector-python==26.10.0   # MySQL instantiation (reproduce.sh, from step 0)
+pytest==9.2.0     # Min ILP unit tests (reproduce.sh)

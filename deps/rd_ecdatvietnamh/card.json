@@ -1,0 +1,27 @@
+{
+ "name": "rd_ecdatvietnamh",
+ "source": "Medical Expenses in Vietnam (household Level) (R package Ecdat, data set VietNamH; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/VietNamH.html)",
+ "cite": "rdatasets",
+ "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/VietNamH.csv",
+ "sha256": "363f2d187d829fb2b975cd4547b6a1056dfd65bbfa66db26a948ac2fd8141835",
+ "rows": 5999,
+ "attributes": 9,
+ "cells": 53991,
+ "rdrs": 33,
+ "conditional": 0,
+ "rdr_source": "discovered (exhaustive, |LHS|<=2)",
+ "gold": 0,
+ "gold_retained": 0,
+ "gamma_frac": 0.0,
+ "columns": [
+  "sex",
+  "age",
+  "educyr",
+  "farm",
+  "urban",
+  "hhsize",
+  "lnmed",
+  "lnexp12m",
+  "commune"
+ ]
+}

@@ -1,0 +1,79 @@
+# Single source of truth for every experiment. Change values here, then `make all`.
+datasets:            # gamma_frac = margin of the retention test (0 = significance only)
+  ncvoter:   {gamma_frac: 0.0}
+  chess:     {gamma_frac: 0.0}
+  airport:   {gamma_frac: 0.0}
+  nursery:   {gamma_frac: 0.0}
+  tictactoe: {gamma_frac: 0.0}
+  claims:    {gamma_frac: 0.1}
+  # candidates for the extended evaluation (see the evaluation-extension plan)
+  hospital:  {gamma_frac: 0.0}
+  adult:     {gamma_frac: 0.0}
+  mushroom:  {gamma_frac: 0.0}
+  flights:   {gamma_frac: 0.0}
+  dblp10k:   {gamma_frac: 0.0}
+  connect4:  {gamma_frac: 0.0}
+  krkp:      {gamma_frac: 0.0}
+  beers:     {gamma_frac: 0.0}
+  movies:    {gamma_frac: 0.0}
+  rayyan:    {gamma_frac: 0.0}
+  # the same tables with the conditional catalog Sigma+ (Sigma + conditional RDRs)
+  hospital+: {gamma_frac: 0.0}
+  adult+:    {gamma_frac: 0.0}
+  mushroom+: {gamma_frac: 0.0}
+  flights+:  {gamma_frac: 0.0}
+  dblp10k+:  {gamma_frac: 0.0}
+  connect4+: {gamma_frac: 0.0}
+  krkp+:     {gamma_frac: 0.0}
+  beers+:    {gamma_frac: 0.0}
+  movies+:   {gamma_frac: 0.0}
+  rayyan+:   {gamma_frac: 0.0}
+  ncvoter+:  {gamma_frac: 0.0}
+  chess+:    {gamma_frac: 0.0}
+  airport+:  {gamma_frac: 0.0}
+  nursery+:  {gamma_frac: 0.0}
+  tictactoe+: {gamma_frac: 0.0}
+  claims+:   {gamma_frac: 0.1}
+  inspection: {gamma_frac: 0.0}
+  atom: {gamma_frac: 0.0}
+  car: {gamma_frac: 0.0}
+  balance: {gamma_frac: 0.0}
+  breast: {gamma_frac: 0.0}
+  titanic: {gamma_frac: 0.0}
+  irish: {gamma_frac: 0.0}
+  dmft: {gamma_frac: 0.0}
+  inspection+: {gamma_frac: 0.0}
+  atom+: {gamma_frac: 0.0}
+  car+: {gamma_frac: 0.0}
+  balance+: {gamma_frac: 0.0}
+  breast+: {gamma_frac: 0.0}
+  titanic+: {gamma_frac: 0.0}
+  irish+: {gamma_frac: 0.0}
+  dmft+: {gamma_frac: 0.0}
+paper_datasets: [ncvoter, claims, tictactoe]   # focus datasets of the paper version (Table 1 and Fig. 1 show all six)
+weights:
+  z: 1.959964
+  z_weight: 1.644854          # 95% two-sided Wilson bounds
+  max_lhs: 2           # RDRs over two tuples with <= 3 predicates (paper App. 11.1)
+  nE_min_abs: 30       # minimum premise support ...
+  nE_min_frac: 0.001   # ... or 0.1% of the rows, whichever is larger
+workload:
+  requests: 100        # deletion requests per dataset (paper: 100 per point)
+  seed: 0
+  P_min: 0.05          # target attributes with non-negligible background knowledge
+  P_max: 0.6           # ... and alpha*P < 1 for every alpha <= 1/P_max
+leakage:
+  enum_budget: 5000    # Alg. 1 enumeration budget; beyond it the recursive bound U is used (still >= Pr_Sigma)
+  lb_cutoff: 0.99      # if a certified lower bound exceeds this, L is reported as 1
+alpha_grid: [1.0, 1.01, 1.02, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.4, 1.5, 1.6]
+shares:     [0.0, 0.1, 0.25, 0.5, 0.75]        # fraction of ln(alpha) given to eps_m (range of the stored leakage tables)
+split_shares: [0.0, 0.1, 0.25, 0.5, 0.75, 1.0]   # Exp. 5: shares that are evaluated; share 1 gives alpha_L = 1, i.e., L0 = 0
+alpha_max: 1.6      # largest total threshold factor; every evaluated split satisfies alpha = e^{eps_m} * alpha_L <= alpha_max
+ablation_eps: [0.1, 1.0, 10.0]   # eps_m held fixed in the L0 ablation (Fig. 2); alpha_L sweeps alphaL_grid
+grid_alphaM: [1.0, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6]   # heat map: square grid
+grid_alphaL: [1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6]
+alphaL_grid: [1.01, 1.02, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.4, 1.5, 1.6]   # alpha_L > 1 (L0 > 0), kept only if valid
+default_point: {alpha: 1.25, share: 0.5}         # operating point of the default table and the overheads
+delta_star: 0.0      # default failure budget delta of Exp and Gum: the bound holds for every release
+delta_ext: 0.05      # failure budget of the settings with delta > 0 (Exps. 4 and 5, checks of the theorems)
+cal_lambda: 0.05     # size preference of the score of a universally certified mask: e^{-|M|/0.05} = e^{-20|M|} (Def. 5.2); fixed for every dataset

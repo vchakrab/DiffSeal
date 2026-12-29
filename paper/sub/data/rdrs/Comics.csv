@@ -1,0 +1,60 @@
+premise,head,condition,weight,support,accuracy,base_rate
+first_appear,align,appearances = 16,0.8242,56,0.7857,0.3945
+first_appear,align,appearances = 1,0.3847,4300,0.6233,0.4259
+"appearances, first_appear",align,,0.3163,10920,0.5837,0.4138
+appearances,align,id = Secret,0.2817,7353,0.5987,0.4683
+id,align,publisher = dc,0.2768,4337,0.5617,0.4289
+appearances,align,gender = Male,0.2,13194,0.5569,0.4651
+first_appear,align,,0.1956,17975,0.529,0.4308
+"alive, id",align,,0.1872,14703,0.5336,0.4442
+id,align,,0.1781,14705,0.5173,0.4305
+appearances,align,,0.1642,18528,0.5353,0.4597
+gender,align,,0.1543,18078,0.5267,0.4562
+hair,align,,0.1077,14005,0.4821,0.437
+first_appear,alive,,0.1021,20996,0.7449,0.7285
+alive,appearances,first_appear = Aug-88,0.6757,36,0.5556,0.1822
+first_appear,appearances,,0.1,20998,0.2515,0.1801
+id,first_appear,appearances = 1,0.0235,3963,0.02,0.0026
+id,first_appear,publisher = dc,0.0227,4626,0.0197,0.0026
+appearances,first_appear,align = Neutral,0.0195,2436,0.0145,0.0014
+publisher,first_appear,appearances = 1,0.0166,5562,0.0151,0.0033
+appearances,first_appear,alive = Deceased Characters,0.015,5012,0.0122,0.0014
+"appearances, id",first_appear,,0.0112,15635,0.0107,0.0019
+"appearances, publisher",first_appear,,0.0105,20854,0.0107,0.0022
+"id, publisher",first_appear,,0.0097,15994,0.0099,0.0026
+"align, appearances",first_appear,,0.0083,17798,0.008,0.0016
+"appearances, hair",first_appear,,0.0078,14707,0.0072,0.0014
+"align, publisher",first_appear,,0.007,18129,0.0076,0.0025
+"alive, publisher",first_appear,,0.0069,21144,0.0079,0.003
+"appearances, gender",first_appear,,0.006,20011,0.0064,0.0022
+id,first_appear,,0.0058,15994,0.0065,0.0027
+publisher,first_appear,,0.0037,21146,0.0053,0.0034
+hair,gender,,0.0964,15703,0.7121,0.6964
+first_appear,hair,,0.052,15309,0.2768,0.2515
+appearances,id,hair = Orange Hair,0.8547,42,0.8095,0.4533
+publisher,id,hair = Orange Hair,0.7818,55,0.7636,0.467
+first_appear,id,appearances = 11,0.7662,60,0.75,0.4438
+first_appear,id,appearances = 5,0.4815,515,0.6443,0.4336
+align,id,appearances = 10,0.4799,292,0.6301,0.4474
+align,id,appearances = 8,0.4177,386,0.6088,0.4586
+publisher,id,appearances = 10,0.4163,325,0.6,0.4568
+align,id,appearances = 7,0.3955,487,0.6037,0.4584
+align,id,publisher = dc,0.357,4337,0.6179,0.4429
+first_appear,id,publisher = dc,0.3338,4472,0.6089,0.4488
+align,id,appearances = 3,0.3285,1193,0.5951,0.4662
+"appearances, first_appear",id,,0.2763,9085,0.5706,0.4308
+"align, first_appear",id,,0.2735,13290,0.5778,0.4388
+first_appear,id,,0.2066,15811,0.5486,0.4485
+align,id,,0.1934,14705,0.538,0.4452
+publisher,id,,0.0863,16562,0.5008,0.4696
+hair,id,,0.0732,13141,0.4887,0.466
+first_appear,publisher,,1.0,20998,1.0,0.579
+hair,publisher,gender = Other,0.9676,36,0.9444,0.6891
+id,publisher,appearances = 1,0.5921,4169,0.8616,0.6997
+hair,publisher,appearances = 1,0.5795,3926,0.8571,0.6999
+id,publisher,align = Neutral,0.4989,2206,0.8246,0.6999
+hair,publisher,align = Bad,0.2223,6336,0.7475,0.7002
+"hair, id",publisher,,0.1864,13132,0.7404,0.698
+hair,publisher,gender = Male,0.1862,11065,0.741,0.7002
+hair,publisher,,0.1187,15997,0.7224,0.7
+id,publisher,,0.1078,16562,0.7193,0.7

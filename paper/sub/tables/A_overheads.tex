@@ -1,0 +1,17 @@
+\footnotesize
+\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{@{}lrrrrrrrrrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Time (ms), $\delta = 0$} & \multicolumn{2}{c}{Time (ms), $\delta = 5\%$} & \multicolumn{3}{c}{Leakage computations} & \multicolumn{3}{c}{Memory (KB), $\delta = 0$} & \multicolumn{2}{c}{Memory (KB), $\delta = 5\%$} & \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}\cmidrule(lr){15-16}
+Dataset & $z$ & Offline (s) & Min & E & G & E & G & $\mathcal{H}_{\max}$, G & Sampled, E & Sampled, G & Min & E & G & E & G & Offline table \\
+\midrule
+HealthIns & 9.0 & 0.86 & 26.7 & 19.7 & 18.2 & 176 & 29.0 & 25 & 4{,}096 & 48 & 426 & 69.6 & 448 & 407 & 586 & 4.0 \\
+PoliceShootings & 9.0 & 1.04 & 20.0 & 16.1 & 18.2 & 222 & 26.3 & 24 & 4{,}096 & 56 & 422 & 67.1 & 496 & 443 & 597 & 4.0 \\
+GSSvocab & 7.0 & 10.58 & 53.0 & 32.0 & 53.9 & 214 & 82.4 & 19 & 1{,}024 & 52 & 516 & 151 & 788 & 667 & 1{,}092 & 1.0 \\
+Comics & 7.0 & 1.55 & 35.0 & 22.5 & 25.9 & 140 & 42.9 & 19 & 1{,}024 & 51 & 450 & 85.8 & 527 & 492 & 864 & 1.0 \\
+GSS7402 & 6.1 & 0.09 & 12.2 & 9.7 & 10.1 & 59.6 & 13.4 & 16 & 1{,}499 & 31 & 394 & 28.8 & 409 & 264 & 551 & 1.5 \\
+VietNamH & 8.0 & 2.19 & 24.5 & 18.6 & 31.5 & 399 & 48.8 & 22 & 2{,}048 & 64 & 432 & 64.8 & 647 & 746 & 743 & 2.0 \\
+Ohlsson & 8.0 & 1.18 & 38.1 & 23.7 & 23.4 & 83.7 & 30.6 & 22 & 2{,}048 & 49 & 439 & 75.7 & 457 & 1{,}067 & 1{,}465 & 2.0 \\
+\bottomrule
+\end{tabular}

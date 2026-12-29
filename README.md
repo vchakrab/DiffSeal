@@ -1,136 +1,82 @@
-**The main paper (12 pages + references) is available at: `DiffDel/DiffDel-Final.pdf`.**
+# DiffDel / DSeal: evaluation artifact
 
-**The appendix is available at: `DiffDel/DiffDel-Appendix.pdf`.**
+This repository produces every number, table and figure of the evaluation (Sec. 6 and App. E) for seven Rdatasets
+tables. The stored results are those of the Dec 10 run (K = 8 sampled databases), so everything in `paper/sub/` can be
+rebuilt in a few minutes without rerunning any experiment.
 
-# Figures and Plots Used in the Paper are Available in the Repository Folders Listed Below:
-- **`data/release_data/`** — raw experiment results used in the paper
-- **`fig/release_figures/`** — all figures as they appear in the paper
----
+## Layout
 
-# Quick Start Guide
+| Path | What it holds |
+|---|---|
+| `config.yaml` | every parameter: α grids, δ (0 and 5%), seeds, number of requests, λ, MySQL port |
+| `data/raw/rd_*.csv` | the seven input tables (Rdatasets, unchanged); `results/screen/six.txt` lists them |
+| `src/dseal/` | the library: model, leakage, mechanisms (Min, Exp, Gum), sampled databases, MySQL instantiation |
+| `experiments/` | one script per experiment (`e*`, `x_*`) and per output step (`p0`–`p2b`) |
+| `figures/p3_figures.py` | every figure |
+| `deps/` | weighted RDR catalogs per table (output of `e0_catalogs.py`) |
+| `results/` | stored outputs: `raw/`, `worlds/`, `final/`, `holoclean/`, `sigma_variants/`, `logs/runlog.csv` |
+| `paper/sub/` | generated `numbers.tex`, `numbers_rev.tex` (one `\ev<Name>` macro per number), `tables/`, `figures/`, `data/` |
+| `tools/` | MySQL server, step logger, export to the paper, HoloClean setup |
+| `tests/` | unit tests of the Min ILP |
 
-1. Clone the repository to your machine.
+## Setup
 
-Our implementation depends on the following requirements, which `install.sh` will install for you automatically. We provide compatibility with Linux-based machines for installations, but for our experiments, we ran them on macOS. 
-
-# Requirements
-
-- **Python 3.10+**
-- **MySQL** (e.g., MySQL v9.4.0) — set up automatically by `install.sh`
-- **Gurobi** installed and licensed (e.g., Gurobi v13.0) — required by `min.py`, activated automatically by `install.sh`
-- **LaTeX** — required by `graph.py` for figure rendering (`text.usetex = True`); needs `latex`, `dvipng`, and `ghostscript` on your PATH — installed automatically by `install.sh`
-- **Python packages** (installed automatically into a virtual environment via `requirements.txt`):
-  - `mysql-connector-python` — MySQL driver
-  - `numpy`, `pandas`, `scipy` — data processing
-  - `matplotlib` — figure generation
-  - `gurobipy` — Gurobi Python bindings
-
-2. **Run the setup script:**
-   ```bash
-   chmod +x install.sh
-   ./install.sh
-   ```
-   This single script works on both macOS and Linux, starting from a clean machine with nothing pre-installed. It will:
-   - Install any missing prerequisites (`git`, `curl`, Python 3, build tools)
-   - Install and start MySQL, then prompt you to set the root password (press Enter to accept the default `my_password`, which matches what's already configured in `config.py`)
-   - Walk you through getting a free Gurobi license and prompt you to paste your license key, then activate it automatically (leave blank to skip and use the default trial license instead)
-   - Install LaTeX (`dvipng`, `ghostscript`) for figure rendering
-   - Create a Python virtual environment (`venv/`) and install all dependencies from `requirements.txt`
-   - Finish with a pass/fail check confirming git, Python, pip, `gurobipy`, MySQL, and LaTeX are all working
-
-   It's safe to re-run `./install.sh` at any time — every step skips automatically if it's already done.
-
-3. **Activate the virtual environment** in any new terminal session before running the project:
-   ```bash
-   source venv/bin/activate
-   ```
-
-4. **Run**: `python3 main.py`
-That's it. `main.py` will load all datasets, run all experiments, and generate all figures automatically. 
-To see results from the paper as they appear, look at `data/release_data` and `fig/release_figures`. 
----
-
-# Running
-
-`main.py` does the following in order:
-
-1. Verifies MySQL is reachable (prints a helpful error if not)
-2. Creates and populates all five databases from the CSVs in `csv_files/`
-3. Runs all experiments with default parameters
-4. Generates all figures into `fig/`. The graphing code assumes that the full experiment has ran and will produce an error if the full set of default parameters has not run and isn't present in  `/data/`.
-
-### Default experiment parameters (in `collect_data.py`):
-```python
-EM_VALUES  = [0, 0.1, 0.5, 0.75, 1, 1.5, 2, 2.5, 5, 10]
-L0_VALUES  = [0.025, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
-```
+Python 3.13 (the stored results were produced with 3.13.9 and the versions in `requirements.txt`):
 
 ```bash
-python main.py
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
----
+`gurobipy` needs a Gurobi licence; the size-limited licence that ships with the pip package is enough (masks have at
+most 9 cells). Keep the venv active when running the scripts below.
 
-# Troubleshooting
- 
-**`main.py` reports that MySQL is running but credentials are wrong**
- 
-This usually means the root password wasn't set correctly during `install.sh` — for example, if `mysql_native_password` isn't available on your MySQL version. Reset it explicitly:
- 
-- **Linux:**
+## A. Rebuild the paper outputs from the stored results (a few minutes)
+
 ```bash
-  sudo mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'my_password'; FLUSH PRIVILEGES;"
+tools/reproduce_from_results.sh
 ```
-- **macOS:**
+
+Reads `results/` and rewrites `paper/sub/{numbers.tex, numbers_rev.tex, tables/, figures/, data/}`. No database is
+needed. `p2_tables.py` asserts the claims the text makes, so a failing assertion means a number in the paper would be
+wrong.
+
+To copy the outputs into the LaTeX sources of the paper (the text is not touched):
+
 ```bash
-  mysql -u root -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'my_password'; FLUSH PRIVILEGES;"
+tools/export_to_paper.sh <paper directory> --figures
 ```
- 
-Then confirm it worked:
+
+## B. Rerun the experiments (about 2 hours)
+
+Needs, in addition, macOS with Homebrew MySQL 9.7 (`brew install mysql@9.7`). `tools/db.sh start` runs a private server
+on 127.0.0.1:3308 with its data in `.mysql/` (`tools/db.sh stop`, `tools/db.sh reset`).
+
 ```bash
-mysql -u root -pmy_password -e "SELECT 1;"
+./reproduce.sh            # everything, from the input tables (RDR discovery included)
+./reproduce.sh results    # skip the rebuild of the base tables (about 15 minutes) and start from results/raw
 ```
 
----
+The timing step (`e6_online.py`) should run with nothing else using the machine. Every step goes through
+`tools/run_logged.sh`, which writes `results/logs/<step>_<table>.log` and one line per step to
+`results/logs/runlog.csv`; a non-zero `exit` there marks a failed step (124 = time limit).
 
-# Reproducibility Artifacts
+`./run_from_worlds.sh` is the script of the stored Dec 10 run: like `./reproduce.sh`, but it keeps the stored catalogs
+and requests and starts from the sampled databases. It also reruns HoloClean, so it needs the setup of C.
 
-Pre-collected data and pre-generated figures are already included if you want to skip the full run:
+## C. Full rerun, including HoloClean and the rediscovery of Σ (several hours)
 
-- **`data/release_data/`** — raw experiment results used in the paper
-- **`fig/release_figures/`** — all figures as they appear in the paper
-
-# Dependency Weight Artifacts
-
-Figure 7 (dependency weight assignment) is documented in **`csv_files/compute_dc_weights.py`**.
-The `csv_files` folder also contains pre-computed results for gamma_frac = 0.25 and gamma_frac = 0.5.
-
----
-
-# Project Structure
-
-```
-DiffDel/
-├── config.py                      # MySQL credentials (pre-configured)
-├── main.py                        # Entry point — run this
-├── collect_data.py                # Experiment orchestration
-├── exp.py / gum.py / min.py       # Core mechanisms
-├── graph.py                       # Figure generation
-│
-├── DataGeneration/
-│   ├── populate_all_datasets.py   # Called automatically by main.py
-│   ├── insert_data_into_adult.py
-│   ├── insert_data_into_airport.py
-│   ├── insert_data_into_flight.py
-│   ├── insert_data_into_hospital.py
-│   └── insert_data_into_tax.py
-│
-├── csv_files/                     # Source CSVs (included)
-├── DCandDelset/dc_configs/        # Denial constraint definitions per dataset
-├── weights/weights_corrected/     # Pre-computed DC weights per dataset
-└── data/release_data/             # Pre-collected experiment results
+```bash
+tools/holoclean/setup.sh hc_work    # Python 3.8 x86_64 venv (needs uv; Rosetta on Apple silicon), see the script for PostgreSQL
+./run_all_final.sh
 ```
 
-# Acknowledgements
+`run_all_final.sh` runs `./reproduce.sh`, HoloClean on every table, `tools/revision.sh` (Σ rediscovered for each
+variant, into `variants/`) and then rebuilds every table, number and figure from the fresh outputs.
+`./finish_with_stored_sigma.sh` (started alongside) replaces the rediscovery of Σ by the stored variants in
+`results/sigma_variants/`.
 
-Experiment scripts were generated with the help of Claude.
+## Local state
+
+`.mysql/`, `hc_work/`, `variants/` and `legacy/` are not tracked: the scripts above rebuild the first three, and
+`legacy/` holds earlier code and runs (`legacy/MOVE_LOG.tsv` records how they were moved there).

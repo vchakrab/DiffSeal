@@ -1,0 +1,985 @@
+{
+ "rd_aercps1988": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/CPS1988.csv",
+  "file": "rd_aercps1988.csv",
+  "sha256": "ef5ee9cbf3674f9cf242549517cf7801bffc5e98c1006055c9fdefebaf386251",
+  "na": [
+   "NA"
+  ],
+  "source": "Determinants of Wages Data (CPS 1988) (R package AER, data set CPS1988; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/CPS1988.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aerdoctorvisits": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/DoctorVisits.csv",
+  "file": "rd_aerdoctorvisits.csv",
+  "sha256": "156452d7b7e2d5c8758517f33c19dd15443f5ab180bdefabae6da94413bd0bad",
+  "na": [
+   "NA"
+  ],
+  "source": "Australian Health Service Utilization Data (R package AER, data set DoctorVisits; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/DoctorVisits.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aerfertility": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/Fertility.csv",
+  "file": "rd_aerfertility.csv",
+  "sha256": "ca9be592b79dddbc2f49ff80f45d0dbe31aac4afb57ff88dec57376c3f3e3452",
+  "na": [
+   "NA"
+  ],
+  "source": "Fertility and Women's Labor Supply (R package AER, data set Fertility; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/Fertility.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aerfertility2": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/Fertility2.csv",
+  "file": "rd_aerfertility2.csv",
+  "sha256": "d037045571bd7e96c31a2f96fd6e854fcace0c1e67a18c9ea3316c84fc0c86d9",
+  "na": [
+   "NA"
+  ],
+  "source": "Fertility and Women's Labor Supply (R package AER, data set Fertility2; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/Fertility2.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aergss7402": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/GSS7402.csv",
+  "file": "rd_aergss7402.csv",
+  "sha256": "ee9165a6c4a4cfa2858daf9e9564527ad031255284a3ce0c68969775979c96bf",
+  "na": [
+   "NA"
+  ],
+  "source": "US General Social Survey 1974-2002 (R package AER, data set GSS7402; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/GSS7402.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aerhealthinsurance": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/HealthInsurance.csv",
+  "file": "rd_aerhealthinsurance.csv",
+  "sha256": "04b0608b161da60a3421690f76e7ed8067b21700760717788fba6a4ac288ccbc",
+  "na": [
+   "NA"
+  ],
+  "source": "Medical Expenditure Panel Survey Data (R package AER, data set HealthInsurance; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/HealthInsurance.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aersmokeban": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/SmokeBan.csv",
+  "file": "rd_aersmokeban.csv",
+  "sha256": "fcc29a76369ea6c5c18ace3d61e88d1d558a5e18d7bff2516683ddd6b5391d10",
+  "na": [
+   "NA"
+  ],
+  "source": "Do Workplace Smoking Bans Reduce Smoking? (R package AER, data set SmokeBan; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/SmokeBan.html)",
+  "cite": "rdatasets"
+ },
+ "rd_agridatbelamkaraugmented": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/agridat/belamkar.augmented.csv",
+  "file": "rd_agridatbelamkaraugmented.csv",
+  "sha256": "ffbe4b6536b1058ab31ef650a3c746fa26f95dfe770b278aa309fa1bbb78160f",
+  "na": [
+   "NA"
+  ],
+  "source": "Multi-environment trial of wheat with Augmented design (R package agridat, data set belamkar.augmented; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/agridat/belamkar.augmented.html)",
+  "cite": "rdatasets"
+ },
+ "rd_bayesrulesmoma": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/bayesrules/moma.csv",
+  "file": "rd_bayesrulesmoma.csv",
+  "sha256": "adf81e12af777eff71b5e4e31b76331fdb79cade857317075e7231fed54e13a3",
+  "na": [
+   "NA"
+  ],
+  "source": "Museum of Modern Art (MoMA) data (R package bayesrules, data set moma; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/bayesrules/moma.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardataarrests": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/Arrests.csv",
+  "file": "rd_cardataarrests.csv",
+  "sha256": "c6982b28e80bf1acc1c77e6ea2614e20671e169381655d39a34e0cf788591720",
+  "na": [
+   "NA"
+  ],
+  "source": "Arrests for Marijuana Possession (R package carData, data set Arrests; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/Arrests.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardataces11": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/CES11.csv",
+  "file": "rd_cardataces11.csv",
+  "sha256": "42cab9306f829925f058cb5c19d7605583d47dc59bcc65852bce909c604d8bad",
+  "na": [
+   "NA"
+  ],
+  "source": "2011 Canadian National Election Study, With Attitude Toward Abortion (R package carData, data set CES11; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/CES11.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardatachile": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/Chile.csv",
+  "file": "rd_cardatachile.csv",
+  "sha256": "2f825754d58d18414f97ba8190c37b3bd9d2de1983d04bfa106e03327abd7e70",
+  "na": [
+   "NA"
+  ],
+  "source": "Voting Intentions in the 1988 Chilean Plebiscite (R package carData, data set Chile; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/Chile.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardatagssvocab": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/GSSvocab.csv",
+  "file": "rd_cardatagssvocab.csv",
+  "sha256": "5f3df1ca8b0a6c81f78108c99fa3a43b8467ff5b6a78766f5da9d3fe421e9566",
+  "na": [
+   "NA"
+  ],
+  "source": "Data from the General Social Survey (GSS) from the National Opinion Research Center of the University of Chicago. (R package carData, data set GSSvocab; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/GSSvocab.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardatakosteckidillon": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/KosteckiDillon.csv",
+  "file": "rd_cardatakosteckidillon.csv",
+  "sha256": "107b32cdf44d965567a8a0ca8271809e3e994993d9e988be468bad4a0efded51",
+  "na": [
+   "NA"
+  ],
+  "source": "Treatment of Migraine Headaches (R package carData, data set KosteckiDillon; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/KosteckiDillon.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardatawvs": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/carData/WVS.csv",
+  "file": "rd_cardatawvs.csv",
+  "sha256": "ee96c2776bb382061678f8e7cab50ee7ce4e11f74e77b19d6685635e647631f3",
+  "na": [
+   "NA"
+  ],
+  "source": "World Values Surveys (R package carData, data set WVS; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/carData/WVS.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardiodatasetsmuscatinecoronaryriskdf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/CardioDataSets/muscatine_coronary_risk_df.csv",
+  "file": "rd_cardiodatasetsmuscatinecoronaryriskdf.csv",
+  "sha256": "9e2e6cc35b0b0f40d31297a090ede39b26499034d6afcf457023ae720be5a43c",
+  "na": [
+   "NA"
+  ],
+  "source": "Muscatine pediatric CRF (R package CardioDataSets, data set muscatine_coronary_risk_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/CardioDataSets/muscatine_coronary_risk_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_cardiodatasetsscottishcvddf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/CardioDataSets/scottish_CVD_df.csv",
+  "file": "rd_cardiodatasetsscottishcvddf.csv",
+  "sha256": "fbc9c31c99dceb6efa205b64e615ff851a53705d6858fbd5fa1f8320f7b560fb",
+  "na": [
+   "NA"
+  ],
+  "source": "Scottish Health Survey CVD (R package CardioDataSets, data set scottish_CVD_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/CardioDataSets/scottish_CVD_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_causaldatamortgages": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/causaldata/mortgages.csv",
+  "file": "rd_causaldatamortgages.csv",
+  "sha256": "3001d3ffea8b5a298fc786a296a65875fcba2ca78d62e6bb14464ee83abe1871",
+  "na": [
+   "NA"
+  ],
+  "source": "Data from \"How do Mortgage Subsidies Affect Home Ownership? Evidence from the Mid-Century GI Bills\" (R package causaldata, data set mortgages; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/causaldata/mortgages.html)",
+  "cite": "rdatasets"
+ },
+ "rd_countazpro": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/COUNT/azpro.csv",
+  "file": "rd_countazpro.csv",
+  "sha256": "96fe9300283f632ab29db701e87377656f53bf2ff61be57bae4f82d6f051e303",
+  "na": [
+   "NA"
+  ],
+  "source": "azpro (R package COUNT, data set azpro; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/COUNT/azpro.html)",
+  "cite": "rdatasets"
+ },
+ "rd_countmdvis": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/COUNT/mdvis.csv",
+  "file": "rd_countmdvis.csv",
+  "sha256": "c7d6e3ff818eb0c3da7b0a09ce7609677b875adf2868c8e730420ac14ef81347",
+  "na": [
+   "NA"
+  ],
+  "source": "mdvis (R package COUNT, data set mdvis; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/COUNT/mdvis.html)",
+  "cite": "rdatasets"
+ },
+ "rd_crimedatasetspoliceshootingstbldf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/crimedatasets/police_shootings_tbl_df.csv",
+  "file": "rd_crimedatasetspoliceshootingstbldf.csv",
+  "sha256": "ebabb045b0914547988847f902648ddaba4163259f3e85770b90f9f55e2f515c",
+  "na": [
+   "NA"
+  ],
+  "source": "Fatal Police Shootings data (R package crimedatasets, data set police_shootings_tbl_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/crimedatasets/police_shootings_tbl_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_crimedatasetsvehicletheftstbldf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/crimedatasets/vehiclethefts_tbl_df.csv",
+  "file": "rd_crimedatasetsvehicletheftstbldf.csv",
+  "sha256": "70e7167d6d82539bd7a20f045c9d20452f18f8236a7345a47e346c367a8da210",
+  "na": [
+   "NA"
+  ],
+  "source": "NYC Vehicle Thefts (2014-2017) (R package crimedatasets, data set vehiclethefts_tbl_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/crimedatasets/vehiclethefts_tbl_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_daagcricketer": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/DAAG/cricketer.csv",
+  "file": "rd_daagcricketer.csv",
+  "sha256": "530c85394739c67106fb2863783e6cd7b62bf0476766556a3baae3d3a6cf350a",
+  "na": [
+   "NA"
+  ],
+  "source": "Lifespans of UK 1st class cricketers born 1840-1960 (R package DAAG, data set cricketer; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/cricketer.html)",
+  "cite": "rdatasets"
+ },
+ "rd_daagmonica": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/DAAG/monica.csv",
+  "file": "rd_daagmonica.csv",
+  "sha256": "6320f83611748d9d39c3177120e0e8859790a8398d379a480f28da24f0baee85",
+  "na": [
+   "NA"
+  ],
+  "source": "WHO Monica Data (R package DAAG, data set monica; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/monica.html)",
+  "cite": "rdatasets"
+ },
+ "rd_dragracerrpdrcontep": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/dragracer/rpdr_contep.csv",
+  "file": "rd_dragracerrpdrcontep.csv",
+  "sha256": "c08845277497faf2d69ea15b1dcec7eaa653e05f9304b36d6aac0548976159bb",
+  "na": [
+   "NA"
+  ],
+  "source": "RuPaul's Drag Race Episode-Contestant Data (R package dragracer, data set rpdr_contep; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/dragracer/rpdr_contep.html)",
+  "cite": "rdatasets"
+ },
+ "rd_dslabstrumptweets": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/dslabs/trump_tweets.csv",
+  "file": "rd_dslabstrumptweets.csv",
+  "sha256": "005d9235e3d2d6a948e5d3dc7ff2e02127ea9718ea5ee2ca9ab83d8c2168ceeb",
+  "na": [
+   "NA"
+  ],
+  "source": "Trump Tweets from2009 to 2017 (R package dslabs, data set trump_tweets; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/dslabs/trump_tweets.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatcomputers": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Computers.csv",
+  "file": "rd_ecdatcomputers.csv",
+  "sha256": "9cfb2d536ea8071941ee43b4765ed857585eefe0db662b1faedf41cd671e7301",
+  "na": [
+   "NA"
+  ],
+  "source": "Prices of Personal Computers (R package Ecdat, data set Computers; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Computers.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdathdma": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Hdma.csv",
+  "file": "rd_ecdathdma.csv",
+  "sha256": "0495c860eded48049e8dd6fd3efb1eaf1c11d06a9b76054cab2da95bef45bdd0",
+  "na": [
+   "NA"
+  ],
+  "source": "The Boston HMDA Data Set (R package Ecdat, data set Hdma; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Hdma.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdathi": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/HI.csv",
+  "file": "rd_ecdathi.csv",
+  "sha256": "a87562a8482c2366a91f02c9f2a87e75b711abd1182681ed812f4343a0151983",
+  "na": [
+   "NA"
+  ],
+  "source": "Health Insurance and Hours Worked By Wives (R package Ecdat, data set HI; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/HI.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatmales": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Males.csv",
+  "file": "rd_ecdatmales.csv",
+  "sha256": "3ba3ff675e9140290ce7aa840e4b3f335a5248906a4a8992ef57da7ba68e4494",
+  "na": [
+   "NA"
+  ],
+  "source": "Wages and Education of Young Males (R package Ecdat, data set Males; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Males.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatstar": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Star.csv",
+  "file": "rd_ecdatstar.csv",
+  "sha256": "2a029cf43fad58cfc477d8dd1ae431a370e01cf92ef608ede5f421e1c4b93be1",
+  "na": [
+   "NA"
+  ],
+  "source": "Effects on Learning of Small Class Sizes (R package Ecdat, data set Star; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Star.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatsumhes": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/SumHes.csv",
+  "file": "rd_ecdatsumhes.csv",
+  "sha256": "c4196e8083d474bad9c63fa4ee285db1aa23e1dc848d2d88b049dbb63beba3ab",
+  "na": [
+   "NA"
+  ],
+  "source": "The Penn Table (R package Ecdat, data set SumHes; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/SumHes.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdattreatment": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Treatment.csv",
+  "file": "rd_ecdattreatment.csv",
+  "sha256": "1dcc793cdb69fb718a92da5b4cad8718282b079628b9fcdedd41765cdc4373d7",
+  "na": [
+   "NA"
+  ],
+  "source": "Evaluating Treatment Effect of Training on Earnings (R package Ecdat, data set Treatment; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Treatment.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatvietnamh": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/VietNamH.csv",
+  "file": "rd_ecdatvietnamh.csv",
+  "sha256": "363f2d187d829fb2b975cd4547b6a1056dfd65bbfa66db26a948ac2fd8141835",
+  "na": [
+   "NA"
+  ],
+  "source": "Medical Expenses in Vietnam (household Level) (R package Ecdat, data set VietNamH; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/VietNamH.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ecdatwages": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Ecdat/Wages.csv",
+  "file": "rd_ecdatwages.csv",
+  "sha256": "abe2c57bbd05fda31e80de7670e4302484272124657ecfc69b0e96997653b362",
+  "na": [
+   "NA"
+  ],
+  "source": "Panel Data of Individual Wages (R package Ecdat, data set Wages; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Wages.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightclassicrockrawdata": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/classic_rock_raw_data.csv",
+  "file": "rd_fivethirtyeightclassicrockrawdata.csv",
+  "sha256": "2c141ef66920687b0d120c11b3f423cd17c17039eb12a5780b05fbd5bd86cdbc",
+  "na": [
+   "NA"
+  ],
+  "source": "Why Classic Rock Isn't What It Used To Be (R package fivethirtyeight, data set classic_rock_raw_data; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/classic_rock_raw_data.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightclassicrocksonglist": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/classic_rock_song_list.csv",
+  "file": "rd_fivethirtyeightclassicrocksonglist.csv",
+  "sha256": "7f0b944d73ab7d1898c9b1a3ee7be42585d2a0dd733ef4588092761c0cfc7774",
+  "na": [
+   "NA"
+  ],
+  "source": "Why Classic Rock Isn't What It Used To Be (R package fivethirtyeight, data set classic_rock_song_list; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/classic_rock_song_list.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightcongressage": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/congress_age.csv",
+  "file": "rd_fivethirtyeightcongressage.csv",
+  "sha256": "4393d4c0bcd704812dff7d3ebfefe9f1caada9e186713bfc51999dd4f7847d60",
+  "na": [
+   "NA"
+  ],
+  "source": "Both Republicans And Democrats Have an Age Problem (R package fivethirtyeight, data set congress_age; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/congress_age.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightpolicedeaths": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/police_deaths.csv",
+  "file": "rd_fivethirtyeightpolicedeaths.csv",
+  "sha256": "6de9ed9119fe358b0b355c0d546f748c302b996b2e9af6961550c67928805806",
+  "na": [
+   "NA"
+  ],
+  "source": "The Dallas Shooting Was Among The Deadliest For Police In U.S. History (R package fivethirtyeight, data set police_deaths; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/police_deaths.html)",
+  "cite": "rdatasets"
+ },
+ "rd_gtpizzaplace": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/gt/pizzaplace.csv",
+  "file": "rd_gtpizzaplace.csv",
+  "sha256": "243425c7184d31b35b09ae72c468154b1fb3434ec5d4f5cd32c8beb89d1b8801",
+  "na": [
+   "NA"
+  ],
+  "source": "A year of pizza sales from a pizza place (R package gt, data set pizzaplace; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/gt/pizzaplace.html)",
+  "cite": "rdatasets"
+ },
+ "rd_islrwage": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/ISLR/Wage.csv",
+  "file": "rd_islrwage.csv",
+  "sha256": "f4856202eeb7b716ee2929c11051a06a58982ca51141055104b004d59c93c326",
+  "na": [
+   "NA"
+  ],
+  "source": "Mid-Atlantic Wage Data (R package ISLR, data set Wage; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Wage.html)",
+  "cite": "rdatasets"
+ },
+ "rd_lahmanallstarfull": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Lahman/AllstarFull.csv",
+  "file": "rd_lahmanallstarfull.csv",
+  "sha256": "b37a7579fcc67e237adf09a2146c615cd7c92eb7634b87d8e8728d9bad02c83e",
+  "na": [
+   "NA"
+  ],
+  "source": "AllstarFull table (R package Lahman, data set AllstarFull; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Lahman/AllstarFull.html)",
+  "cite": "rdatasets"
+ },
+ "rd_lahmanawardsplayers": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Lahman/AwardsPlayers.csv",
+  "file": "rd_lahmanawardsplayers.csv",
+  "sha256": "c3e767e56047c24b3130c2be01274eedcdc55dee3ced287fccddc4184ff4ac1b",
+  "na": [
+   "NA"
+  ],
+  "source": "AwardsPlayers table (R package Lahman, data set AwardsPlayers; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Lahman/AwardsPlayers.html)",
+  "cite": "rdatasets"
+ },
+ "rd_lahmanhalloffame": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Lahman/HallOfFame.csv",
+  "file": "rd_lahmanhalloffame.csv",
+  "sha256": "1dee6bcd83481fb18e35ef6c0046d39a7da0423115b835621b0b01a2ba80c220",
+  "na": [
+   "NA"
+  ],
+  "source": "Hall of Fame Voting Data (R package Lahman, data set HallOfFame; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Lahman/HallOfFame.html)",
+  "cite": "rdatasets"
+ },
+ "rd_lme4insteval": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/lme4/InstEval.csv",
+  "file": "rd_lme4insteval.csv",
+  "sha256": "13498ab015df1c2c2af465d13965cca0e91868029b0e4328557b3c709cddf476",
+  "na": [
+   "NA"
+  ],
+  "source": "University Lecture/Instructor Evaluations by Students at ETH (R package lme4, data set InstEval; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/lme4/InstEval.html)",
+  "cite": "rdatasets"
+ },
+ "rd_lme4verbagg": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/lme4/VerbAgg.csv",
+  "file": "rd_lme4verbagg.csv",
+  "sha256": "4d3c3a0c4497e5a87b873038996a9878136b188ec5bef3b873dcb4858c18b75b",
+  "na": [
+   "NA"
+  ],
+  "source": "Verbal Aggression item responses (R package lme4, data set VerbAgg; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/lme4/VerbAgg.html)",
+  "cite": "rdatasets"
+ },
+ "rd_massaids2": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MASS/Aids2.csv",
+  "file": "rd_massaids2.csv",
+  "sha256": "b2b25ba213a2a840420b2ee8dad86abc020c1abde44aeddd1f26f8ce6865cc19",
+  "na": [
+   "NA"
+  ],
+  "source": "Australian AIDS Survival Data (R package MASS, data set Aids2; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/MASS/Aids2.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mldatarstrokeclassification": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MLDataR/stroke_classification.csv",
+  "file": "rd_mldatarstrokeclassification.csv",
+  "sha256": "07b22a4d724799f1ccd8ed5cb297e8b2408a03d1f301eb34f45ac05f6cc93b45",
+  "na": [
+   "NA"
+  ],
+  "source": "Stroke Classification dataset (R package MLDataR, data set stroke_classification; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/MLDataR/stroke_classification.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevchem97": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/Chem97.csv",
+  "file": "rd_mlmrevchem97.csv",
+  "sha256": "3a8379992f43dab30bbb1631f63a7fc406f7356d4cb2f35c73c850704b484dcc",
+  "na": [
+   "NA"
+  ],
+  "source": "Scores on A-level Chemistry in 1997 (R package mlmRev, data set Chem97; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/Chem97.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevegsingle": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/egsingle.csv",
+  "file": "rd_mlmrevegsingle.csv",
+  "sha256": "8015a2222197dfdaab6bae8f6c45f3a12679a2829f55b5aee19a8e6a7faa6462",
+  "na": [
+   "NA"
+  ],
+  "source": "US Sustaining Effects study (R package mlmRev, data set egsingle; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/egsingle.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevexam": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/Exam.csv",
+  "file": "rd_mlmrevexam.csv",
+  "sha256": "9c87dc2a85401f0589bdb1c1e95049bd86648f80ab00c73b388f6b7079e711ac",
+  "na": [
+   "NA"
+  ],
+  "source": "Exam scores from inner London (R package mlmRev, data set Exam; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/Exam.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevguimmun": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/guImmun.csv",
+  "file": "rd_mlmrevguimmun.csv",
+  "sha256": "1b9a2f7cb7b674609430c88edd6a8cd89cd872dbdc28686c156b82061b000998",
+  "na": [
+   "NA"
+  ],
+  "source": "Immunization in Guatemala (R package mlmRev, data set guImmun; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/guImmun.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevhsb82": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/Hsb82.csv",
+  "file": "rd_mlmrevhsb82.csv",
+  "sha256": "d820cf853af77e3163ffb828361defb25ac005f0074703c61fd35cad5cbd6b37",
+  "na": [
+   "NA"
+  ],
+  "source": "High School and Beyond - 1982 (R package mlmRev, data set Hsb82; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/Hsb82.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevscotssec": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/ScotsSec.csv",
+  "file": "rd_mlmrevscotssec.csv",
+  "sha256": "dd6d41b25a829dfd8bf194f786b90caa671db05609ee886c63eb64de5f390b6f",
+  "na": [
+   "NA"
+  ],
+  "source": "Scottish secondary school scores (R package mlmRev, data set ScotsSec; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/ScotsSec.html)",
+  "cite": "rdatasets"
+ },
+ "rd_modeldatataxi": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/modeldata/taxi.csv",
+  "file": "rd_modeldatataxi.csv",
+  "sha256": "62ef3cda977571d7fc198b51c9b80050b6c5a65443bfa04161a5eb463c253d66",
+  "na": [
+   "NA"
+  ],
+  "source": "Chicago taxi data set (R package modeldata, data set taxi; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/modeldata/taxi.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mstateebmt2": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mstate/ebmt2.csv",
+  "file": "rd_mstateebmt2.csv",
+  "sha256": "c5c6709f54768101d1719c46144aad444c47eb0dbe196eeee00e244dd1912240",
+  "na": [
+   "NA"
+  ],
+  "source": "Data from the European Society for Blood and Marrow Transplantation (EBMT) (R package mstate, data set ebmt2; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mstate/ebmt2.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mstateebmt3": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mstate/ebmt3.csv",
+  "file": "rd_mstateebmt3.csv",
+  "sha256": "911b107a4cd6996bca9986beebedb60bf26f0d3a1be7e1d5fe9d0ecb91045d5f",
+  "na": [
+   "NA"
+  ],
+  "source": "Data from the European Society for Blood and Marrow Transplantation (EBMT) (R package mstate, data set ebmt3; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mstate/ebmt3.html)",
+  "cite": "rdatasets"
+ },
+ "rd_nlmemathachieve": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/nlme/MathAchieve.csv",
+  "file": "rd_nlmemathachieve.csv",
+  "sha256": "4d27c8692c3757f34ea9b2f6ecd0f5e86aa43f978c84bebd66a932501d51d15f",
+  "na": [
+   "NA"
+  ],
+  "source": "Mathematics achievement scores (R package nlme, data set MathAchieve; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/nlme/MathAchieve.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintroacs12": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/acs12.csv",
+  "file": "rd_openintroacs12.csv",
+  "sha256": "e3065a8e290ca0bdf5ff0b0bc498251e15cd34b6dc1ce562e68f63460e54f82c",
+  "na": [
+   "NA"
+  ],
+  "source": "American Community Survey, 2012 (R package openintro, data set acs12; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/acs12.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintrocomics": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/comics.csv",
+  "file": "rd_openintrocomics.csv",
+  "sha256": "e3e2403392a17b1d363a315f3ea8788201c16f5fb7c91e21ba50f050ecdf9636",
+  "na": [
+   "NA"
+  ],
+  "source": "comics (R package openintro, data set comics; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/comics.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintromilitary": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/military.csv",
+  "file": "rd_openintromilitary.csv",
+  "sha256": "80f4dc66daf8c8025e69033ed69484f2ff554a3c1d6eda89b33d68d714dc343b",
+  "na": [
+   "NA"
+  ],
+  "source": "US Military Demographics (R package openintro, data set military; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/military.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintromnpoliceuseofforce": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/mn_police_use_of_force.csv",
+  "file": "rd_openintromnpoliceuseofforce.csv",
+  "sha256": "d80adff451ce358a947c2412b918a4fefd76e89c5947a5a5a90434d27d9cee54",
+  "na": [
+   "NA"
+  ],
+  "source": "Minneapolis police use of force data. (R package openintro, data set mn_police_use_of_force; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/mn_police_use_of_force.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintropewenergy2018": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/pew_energy_2018.csv",
+  "file": "rd_openintropewenergy2018.csv",
+  "sha256": "4dd4863cb7f295e13399f5afffd8e5d76ece50a277b292019066fbab0371074d",
+  "na": [
+   "NA"
+  ],
+  "source": "Pew Survey on Energy Sources in 2018 (R package openintro, data set pew_energy_2018; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/pew_energy_2018.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintroseattlepets": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/seattlepets.csv",
+  "file": "rd_openintroseattlepets.csv",
+  "sha256": "0ea6993a5639de81bb1bf48d0dd25e384ba6c943e0a05b3950591d30098d3383",
+  "na": [
+   "NA"
+  ],
+  "source": "Names of pets in Seattle (R package openintro, data set seattlepets; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/seattlepets.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintroyrbss": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/yrbss.csv",
+  "file": "rd_openintroyrbss.csv",
+  "sha256": "35a423b60beda0697f7c9f572676ef00bbdc2647c4a3fe93f39c9fcec5b3a8d2",
+  "na": [
+   "NA"
+  ],
+  "source": "Youth Risk Behavior Surveillance System (YRBSS) (R package openintro, data set yrbss; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/yrbss.html)",
+  "cite": "rdatasets"
+ },
+ "rd_stat2datasuicidechina": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Stat2Data/SuicideChina.csv",
+  "file": "rd_stat2datasuicidechina.csv",
+  "sha256": "6a152609c56d800bdf3b17d13aeeb7569dedfb4dfba6a52a1fbc2a94fc4c39e8",
+  "na": [
+   "NA"
+  ],
+  "source": "Suicide Attempts in Shandong, China (R package Stat2Data, data set SuicideChina; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Stat2Data/SuicideChina.html)",
+  "cite": "rdatasets"
+ },
+ "rd_stat2datayouthrisk": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Stat2Data/YouthRisk.csv",
+  "file": "rd_stat2datayouthrisk.csv",
+  "sha256": "98f30494fad450f0764ffa44fe5d0cf43dd42b59f555bb4130b73ef684e78db6",
+  "na": [
+   "NA"
+  ],
+  "source": "Annual survey of health-risk youth behaviors (R package Stat2Data, data set YouthRisk; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Stat2Data/YouthRisk.html)",
+  "cite": "rdatasets"
+ },
+ "rd_stevedatadee04": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/stevedata/Dee04.csv",
+  "file": "rd_stevedatadee04.csv",
+  "sha256": "a191d55dee15bfa6e390d4c8018bbcba26f14864b039eebf045c4b893557f812",
+  "na": [
+   "NA"
+  ],
+  "source": "Are There Civics Returns to Education? (R package stevedata, data set Dee04; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/stevedata/Dee04.html)",
+  "cite": "rdatasets"
+ },
+ "rd_survivalnwtco": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/nwtco.csv",
+  "file": "rd_survivalnwtco.csv",
+  "sha256": "2484933ed730f05f73fbce6af476a205fb29fef1b7ad75cd966a1a835161fa7a",
+  "na": [
+   "NA"
+  ],
+  "source": "Data from the National Wilm's Tumor Study (R package survival, data set nwtco; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/survival/nwtco.html)",
+  "cite": "rdatasets"
+ },
+ "rd_tsibbledatapbs": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/tsibbledata/PBS.csv",
+  "file": "rd_tsibbledatapbs.csv",
+  "sha256": "dc328fae2819fbc6c9706e78e854361dfa5af6b37ff060f42a0b168cb405ad7a",
+  "na": [
+   "NA"
+  ],
+  "source": "Monthly Medicare Australia prescription data (R package tsibbledata, data set PBS; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/tsibbledata/PBS.html)",
+  "cite": "rdatasets"
+ },
+ "rd_agridatbeallwebworms": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/agridat/beall.webworms.csv",
+  "file": "rd_agridatbeallwebworms.csv",
+  "sha256": "c525414237e4515af6d4e60c019e220c9e0f3d6b2c70114308c38417e4b41d78",
+  "na": [
+   "NA"
+  ],
+  "source": "Counts of webworms in a beet field, with insecticide treatments. (R package agridat, data set beall.webworms; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/agridat/beall.webworms.html)",
+  "cite": "rdatasets"
+ },
+ "rd_agridatbuntaranwheat": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/agridat/buntaran.wheat.csv",
+  "file": "rd_agridatbuntaranwheat.csv",
+  "sha256": "e761cf7bf03aa694fc22e8a12c046ca68363293f72ef35efb590bcbc48fb84f0",
+  "na": [
+   "NA"
+  ],
+  "source": "Multi-environment trial of wheat in Sweden in 2016. (R package agridat, data set buntaran.wheat; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/agridat/buntaran.wheat.html)",
+  "cite": "rdatasets"
+ },
+ "rd_agridatgauchsoy": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/agridat/gauch.soy.csv",
+  "file": "rd_agridatgauchsoy.csv",
+  "sha256": "a307af86c11077438dc60b764e9b7ade4ebceef0dc54c55f64030d301b5bd6cd",
+  "na": [
+   "NA"
+  ],
+  "source": "Multi-environment trial of soybeans in New York, 1977 to 1988 (R package agridat, data set gauch.soy; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/agridat/gauch.soy.html)",
+  "cite": "rdatasets"
+ },
+ "rd_agridatkeenpotatodamage": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/agridat/keen.potatodamage.csv",
+  "file": "rd_agridatkeenpotatodamage.csv",
+  "sha256": "97fc21a75cec3aaa47d1b7dd970aee2d3fd395a154ad4a421ac5fa616400dbd5",
+  "na": [
+   "NA"
+  ],
+  "source": "Damage to potato tubers from lifting rods. (R package agridat, data set keen.potatodamage; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/agridat/keen.potatodamage.html)",
+  "cite": "rdatasets"
+ },
+ "rd_aloneloadouts": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/alone/loadouts.csv",
+  "file": "rd_aloneloadouts.csv",
+  "sha256": "8f192b97a0d6eb93006646f59923770262be9f4c4037041384c526ccef6eda32",
+  "na": [
+   "NA"
+  ],
+  "source": "Loadouts (R package alone, data set loadouts; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/alone/loadouts.html)",
+  "cite": "rdatasets"
+ },
+ "rd_countazcabgptca": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/COUNT/azcabgptca.csv",
+  "file": "rd_countazcabgptca.csv",
+  "sha256": "43b8131d88ea941cbcea4f7f6a32c3bb54d4a7ccad1fc096eb193e1bf0997c3c",
+  "na": [
+   "NA"
+  ],
+  "source": "azcabgptca (R package COUNT, data set azcabgptca; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/COUNT/azcabgptca.html)",
+  "cite": "rdatasets"
+ },
+ "rd_countmedpar": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/COUNT/medpar.csv",
+  "file": "rd_countmedpar.csv",
+  "sha256": "eca725579b5d339323fbb3021fb4b1c7a22e2d7c0e232787ae2f17696a150115",
+  "na": [
+   "NA"
+  ],
+  "source": "medpar (R package COUNT, data set medpar; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/COUNT/medpar.html)",
+  "cite": "rdatasets"
+ },
+ "rd_crimedatasetscybersecuritybreachesdf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/crimedatasets/CyberSecurityBreaches_df.csv",
+  "file": "rd_crimedatasetscybersecuritybreachesdf.csv",
+  "sha256": "72e3f72a7558ae59a24a2eb8b524e8b4a4f5ff2e42333ee8472a5cba2f6adbe1",
+  "na": [
+   "NA"
+  ],
+  "source": "Cybersecurity Breaches Reported to US Health Department (R package crimedatasets, data set CyberSecurityBreaches_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/crimedatasets/CyberSecurityBreaches_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_daagmifem": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/DAAG/mifem.csv",
+  "file": "rd_daagmifem.csv",
+  "sha256": "476c7a4317cdd8bbaf460d1a2eca39554f8c335e70bbfd4664cfa7cd1ef5155b",
+  "na": [
+   "NA"
+  ],
+  "source": "WHO Monica Data (R package DAAG, data set mifem; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/mifem.html)",
+  "cite": "rdatasets"
+ },
+ "rd_daagscience": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/DAAG/science.csv",
+  "file": "rd_daagscience.csv",
+  "sha256": "f28ed89c20423a121e9691e59181634cfa96bfc5dc027eb84acfa261a895c996",
+  "na": [
+   "NA"
+  ],
+  "source": "School Science Survey Data (R package DAAG, data set science; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/science.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightcommasurvey": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/comma_survey.csv",
+  "file": "rd_fivethirtyeightcommasurvey.csv",
+  "sha256": "47401e017c238204deb2f99a107fb470bc322529dbf9af8f4f85658d3855b08d",
+  "na": [
+   "NA"
+  ],
+  "source": "Elitist, Superfluous, Or Popular? We Polled Americans on the Oxford Comma (R package fivethirtyeight, data set comma_survey; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/comma_survey.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightendorsements2020": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/endorsements_2020.csv",
+  "file": "rd_fivethirtyeightendorsements2020.csv",
+  "sha256": "b4c0a86e4f32ebbcff3f95f41cab913e74cc1a709bf874eed3ea82fa19fba83e",
+  "na": [
+   "NA"
+  ],
+  "source": "The 2020 Endorsement Primary - Which Democratic candidates are receiving the most support from prominent members of their party? (R package fivethirtyeight, data set endorsements_2020; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/endorsements_2020.html)",
+  "cite": "rdatasets"
+ },
+ "rd_fivethirtyeightsanandreas": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/fivethirtyeight/san_andreas.csv",
+  "file": "rd_fivethirtyeightsanandreas.csv",
+  "sha256": "564a2a5902ea7e0f8ea87e6c370ef6613505a2d1184c29934c0b8233744ec13d",
+  "na": [
+   "NA"
+  ],
+  "source": "The Rock Isn't Alone: Lots Of People Are Worried About 'The Big One' (R package fivethirtyeight, data set san_andreas; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/fivethirtyeight/san_andreas.html)",
+  "cite": "rdatasets"
+ },
+ "rd_folioshipwrecks": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/folio/shipwrecks.csv",
+  "file": "rd_folioshipwrecks.csv",
+  "sha256": "0f4c72686fb0c450d3646608d0cef2922bbdf52aa8078690b39d01e1eee969b7",
+  "na": [
+   "NA"
+  ],
+  "source": "Mediterranean Shipwrecks (R package folio, data set shipwrecks; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/folio/shipwrecks.html)",
+  "cite": "rdatasets"
+ },
+ "rd_gtfilms": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/gt/films.csv",
+  "file": "rd_gtfilms.csv",
+  "sha256": "17052bab2b27b2fb8d51518d59a5b3f9a6da4b685addb4cd503f56f473ca32b4",
+  "na": [
+   "NA"
+  ],
+  "source": "Feature films in competition at the Cannes Film Festival (R package gt, data set films; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/gt/films.html)",
+  "cite": "rdatasets"
+ },
+ "rd_meddatasetssmokingtbldf": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/MedDataSets/smoking_tbl_df.csv",
+  "file": "rd_meddatasetssmokingtbldf.csv",
+  "sha256": "c58f2cb7064ca095cc169d65a9f69303bbb8eb9ee5fc4097788283b9f4e04e81",
+  "na": [
+   "NA"
+  ],
+  "source": "UK Smoking Data (R package MedDataSets, data set smoking_tbl_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/MedDataSets/smoking_tbl_df.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevcontraception": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/Contraception.csv",
+  "file": "rd_mlmrevcontraception.csv",
+  "sha256": "dd76de5f4f1fb57081b01ef0f81581cd928ad545d13feb8bf7d337d71e690034",
+  "na": [
+   "NA"
+  ],
+  "source": "Contraceptive use in Bangladesh (R package mlmRev, data set Contraception; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/Contraception.html)",
+  "cite": "rdatasets"
+ },
+ "rd_mlmrevsocatt": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/mlmRev/Socatt.csv",
+  "file": "rd_mlmrevsocatt.csv",
+  "sha256": "98c77e87fbc9006310d87af9f8710071b540589d79887d58b8486a7eae6a30f7",
+  "na": [
+   "NA"
+  ],
+  "source": "Social Attitudes Survey (R package mlmRev, data set Socatt; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/mlmRev/Socatt.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintrobirths14": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/births14.csv",
+  "file": "rd_openintrobirths14.csv",
+  "sha256": "0b4ded0985bd058badcc5c0c3afe15f47d42aff5303135f9988b18c409608636",
+  "na": [
+   "NA"
+  ],
+  "source": "US births (R package openintro, data set births14; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/births14.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintrolahomes": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/LAhomes.csv",
+  "file": "rd_openintrolahomes.csv",
+  "sha256": "0d5b3349e1f0851166d5aa50f81ee3855f1a60e6bb526a81ce84c734e1a3a3dc",
+  "na": [
+   "NA"
+  ],
+  "source": "LAhomes (R package openintro, data set LAhomes; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/LAhomes.html)",
+  "cite": "rdatasets"
+ },
+ "rd_openintroncbirths": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/openintro/ncbirths.csv",
+  "file": "rd_openintroncbirths.csv",
+  "sha256": "fa6a01416a3b808514c91dff4ab58863f08cfd80dcf54bd8dd459639aa946cff",
+  "na": [
+   "NA"
+  ],
+  "source": "North Carolina births, 1000 cases (R package openintro, data set ncbirths; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/openintro/ncbirths.html)",
+  "cite": "rdatasets"
+ },
+ "rd_ordinalsoup": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/ordinal/soup.csv",
+  "file": "rd_ordinalsoup.csv",
+  "sha256": "1a6903d32ab9eb99675e45c1f1cb880b37d9b01d610879175b48bf5fda3493ad",
+  "na": [
+   "NA"
+  ],
+  "source": "Discrimination study of packet soup (R package ordinal, data set soup; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/ordinal/soup.html)",
+  "cite": "rdatasets"
+ },
+ "rd_psclpoliticalinformation": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/pscl/politicalInformation.csv",
+  "file": "rd_psclpoliticalinformation.csv",
+  "sha256": "0f4455d55164a82f44da4a67b80624695bfa3a43a1213c11c6c2e15652e7253e",
+  "na": [
+   "NA"
+  ],
+  "source": "Interviewer ratings of respondent levels of political information (R package pscl, data set politicalInformation; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/pscl/politicalInformation.html)",
+  "cite": "rdatasets"
+ },
+ "rd_stat2datamarathon": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Stat2Data/Marathon.csv",
+  "file": "rd_stat2datamarathon.csv",
+  "sha256": "55642528fb91e0856a29285c25794d9e186f23d845d043c6734034a3f0e87685",
+  "na": [
+   "NA"
+  ],
+  "source": "Daily Training for a Marathon Runner (R package Stat2Data, data set Marathon; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Stat2Data/Marathon.html)",
+  "cite": "rdatasets"
+ },
+ "rd_stat2datatitanic": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Stat2Data/Titanic.csv",
+  "file": "rd_stat2datatitanic.csv",
+  "sha256": "d52382da265ccfc481fcf606cd9b6feb5e371aac15921c0069f446a4fc870d5c",
+  "na": [
+   "NA"
+  ],
+  "source": "Passengers on the Titanic (R package Stat2Data, data set Titanic; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/Stat2Data/Titanic.html)",
+  "cite": "rdatasets"
+ },
+ "rd_vcdextratitanicp": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/vcdExtra/Titanicp.csv",
+  "file": "rd_vcdextratitanicp.csv",
+  "sha256": "baf589a2402e99dada823579abff6f6d24146ba4e8d96b0a9b0c559ebd566867",
+  "na": [
+   "NA"
+  ],
+  "source": "Passengers on the Titanic (R package vcdExtra, data set Titanicp; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/vcdExtra/Titanicp.html)",
+  "cite": "rdatasets"
+ },
+ "rd_wooldridgejtrain98": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/wooldridge/jtrain98.csv",
+  "file": "rd_wooldridgejtrain98.csv",
+  "sha256": "a4c633779af45ba174b9788286d01b37594d5c11f083440463ac3167e3c76477",
+  "na": [
+   "NA"
+  ],
+  "source": "jtrain98 (R package wooldridge, data set jtrain98; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/wooldridge/jtrain98.html)",
+  "cite": "rdatasets"
+ },
+ "rd_insurancedatadataohlsson": {
+  "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/insuranceData/dataOhlsson.csv",
+  "file": "rd_insurancedatadataohlsson.csv",
+  "sha256": "782c34d4cf4ccc72b2b70a48db0faf0cdcf59a4d459099e11399cbff6edc253d",
+  "na": [
+   "NA"
+  ],
+  "drop": [
+   "rownames"
+  ],
+  "source": "Motorcycle insurance policies and claims of a Swedish insurer (R package insuranceData, data set dataOhlsson; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/insuranceData/dataOhlsson.html)",
+  "cite": "rdatasets"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "rd_aerhealthinsurance+",
+ "source": "Medical Expenditure Panel Survey Data (R package AER, data set HealthInsurance; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/AER/HealthInsurance.html)",
+ "cite": "rdatasets",
+ "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/AER/HealthInsurance.csv",
+ "sha256": "04b0608b161da60a3421690f76e7ed8067b21700760717788fba6a4ac288ccbc",
+ "rows": 8802,
+ "attributes": 11,
+ "cells": 96822,
+ "rdrs": 36,
+ "conditional": 26,
+ "rdr_source": "discovered (exhaustive, |LHS|<=2)",
+ "gold": 0,
+ "gold_retained": 0,
+ "gamma_frac": 0.0,
+ "columns": [
+  "health",
+  "age",
+  "limit",
+  "gender",
+  "insurance",
+  "married",
+  "selfemp",
+  "family",
+  "region",
+  "ethnicity",
+  "education"
+ ]
+}

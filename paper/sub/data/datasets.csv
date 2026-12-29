@@ -1,0 +1,8 @@
+dataset,name,content,package,rows,attrs,rdrs,conditional,targets,density,zone,min_mask,cells,edges_max,edges_D
+rd_aerhealthinsurance+,HealthIns,Health insurance survey,AER,8802,11,41,26,3,2.0629999999999997,9.0,4.52,10.0,32.0,20.63
+rd_crimedatasetspoliceshootingstbldf+,PoliceShootings,Fatal police shootings,crimedatasets,6421,12,38,20,2,1.286,9.0,7.0,10.0,34.0,12.86
+rd_cardatagssvocab+,GSSvocab,General Social Survey,carData,28867,8,103,73,6,4.22,7.0,6.11,8.0,52.0,33.76
+rd_openintrocomics+,Comics,Comic characters,openintro,21821,8,59,28,4,3.94375,7.0,6.0,8.0,47.0,31.55
+rd_aergss7402+,GSS7402,Women in the GSS,AER,9120,9,21,7,4,1.3083333333333331,6.11,3.9,7.11,14.87,10.83
+rd_ecdatvietnamh+,VietNamH,Household survey,Ecdat,5999,9,46,13,4,3.574444444444444,8.0,8.0,9.0,44.0,32.17
+rd_insurancedatadataohlsson+,Ohlsson,Motorcycle insurance,insuranceData,64548,9,47,34,4,1.7211111111111108,8.0,4.27,9.0,41.0,15.49

@@ -1,0 +1,30 @@
+{
+ "name": "rd_crimedatasetspoliceshootingstbldf",
+ "source": "Fatal Police Shootings data (R package crimedatasets, data set police_shootings_tbl_df; file from the Rdatasets collection; documentation: https://vincentarelbundock.github.io/Rdatasets/doc/crimedatasets/police_shootings_tbl_df.html)",
+ "cite": "rdatasets",
+ "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/crimedatasets/police_shootings_tbl_df.csv",
+ "sha256": "ebabb045b0914547988847f902648ddaba4163259f3e85770b90f9f55e2f515c",
+ "rows": 6421,
+ "attributes": 12,
+ "cells": 77052,
+ "rdrs": 18,
+ "conditional": 0,
+ "rdr_source": "discovered (exhaustive, |LHS|<=2)",
+ "gold": 0,
+ "gold_retained": 0,
+ "gamma_frac": 0.0,
+ "columns": [
+  "date",
+  "manner_of_death",
+  "armed",
+  "age",
+  "gender",
+  "race",
+  "city",
+  "state",
+  "signs_of_mental_illness",
+  "threat_level",
+  "flee",
+  "body_camera"
+ ]
+}
